@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:41:39.746Z",
+  "generatedAt": "2026-11-29T01:03:32.359Z",
   "items": [
     {
       "id": "WS:HLWS506",
@@ -39,19 +39,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
     },
     {
-      "id": "PQ:45227",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
-    },
-    {
       "id": "PQ:45297",
       "contentType": "question",
       "house": "Commons",
@@ -63,6 +50,19 @@
       "dateAnswered": "2026-11-27",
       "context": "What steps her Department intends to take to ensure the phone ban in schools does not affect the safety of students as they travel to school.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45297"
+    },
+    {
+      "id": "PQ:45227",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-11-27",
+      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
     },
     {
       "id": "PQ:45069",
@@ -104,19 +104,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
     },
     {
-      "id": "PQ:HL5567",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "Wales Office",
-      "memberName": "Baroness Wilcox of Newport",
-      "memberParty": "Lab",
-      "title": "Transport: Wales",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-11-26",
-      "context": "What assessment they have made of the impact of transport connectivity within Wales on its economic growth.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5567"
-    },
-    {
       "id": "PQ:44548",
       "contentType": "question",
       "house": "Commons",
@@ -128,6 +115,19 @@
       "dateAnswered": "2026-11-27",
       "context": "Innovation, Science and Trade, whether the Competitions and Markets Authority received representations from Greater Manchester Combined Authority in relation to broadband mergers,…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44548"
+    },
+    {
+      "id": "PQ:HL5567",
+      "contentType": "question",
+      "house": "Lords",
+      "label": "Wales Office",
+      "memberName": "Baroness Wilcox of Newport",
+      "memberParty": "Lab",
+      "title": "Transport: Wales",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-11-26",
+      "context": "What assessment they have made of the impact of transport connectivity within Wales on its economic growth.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5567"
     },
     {
       "id": "WS:HLWS487",
@@ -245,6 +245,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43762"
     },
     {
+      "id": "PQ:43286",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Shivani Raja",
+      "memberParty": "Con",
+      "title": "Schools: Mobile Phones",
+      "date": "2026-11-16",
+      "dateAnswered": "2026-11-24",
+      "context": "What financial support her Department plans to provide to secondary schools in (a) Leicester East, (b) the East Midlands, and (c) England to meet the capital and administrative…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43286"
+    },
+    {
       "id": "PQ:HL5341",
       "contentType": "question",
       "house": "Lords",
@@ -282,19 +295,6 @@
       "dateAnswered": "2026-11-19",
       "context": "What steps the National Wealth Fund are taking through its investment in Northern Ireland's rural broadband development to assist the expansion of rural based SMEs.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43815"
-    },
-    {
-      "id": "PQ:43286",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Shivani Raja",
-      "memberParty": "Con",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-24",
-      "context": "What financial support her Department plans to provide to secondary schools in (a) Leicester East, (b) the East Midlands, and (c) England to meet the capital and administrative…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43286"
     },
     {
       "id": "PQ:42874",
