@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T06:35:55.946Z",
+  "generatedAt": "2026-11-30T20:52:44.057Z",
   "items": [
     {
       "id": "WS:HLWS506",
@@ -24,6 +24,58 @@
       "date": "2026-11-24",
       "context": "My hon. Friend the Parliamentary Under-Secretary of State for Victims, Violence Against Women and Girls and International Justice (Alex Davies-Jones) and I are today pleased to…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS497"
+    },
+    {
+      "id": "PQ:45880",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Jim Shannon",
+      "memberParty": "DUP",
+      "title": "Barrett's Oesophagus and Oesophageal Cancer: Diagnosis",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-11-30",
+      "context": "What steps the Government is taking to support the NHS rollout of capsule sponge tests, including Cytosponge and EndoSign, for the early detection of Barrett’s oesophagus and…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45880"
+    },
+    {
+      "id": "PQ:45606",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Sarah Russell",
+      "memberParty": "Lab",
+      "title": "Special Educational Needs: Foetal Alcohol Spectrum Disorder",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-11-30",
+      "context": "What engagement she has had with organisations supporting children with foetal alcohol syndrome as part of her Department's SEND reforms.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45606"
+    },
+    {
+      "id": "PQ:45601",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Sarah Russell",
+      "memberParty": "Lab",
+      "title": "Special Educational Needs: Foetal Alcohol Spectrum Disorder",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-11-30",
+      "context": "Whether supporting children with foetal alcohol syndrome is in the scope of the Department's SEND reforms.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45601"
+    },
+    {
+      "id": "PQ:45607",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Sarah Russell",
+      "memberParty": "Lab",
+      "title": "Foetal Alcohol Spectrum Disorder",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-11-30",
+      "context": "What steps she is taking to help improve the support available to families with babies or children affected by foetal alcohol syndrome.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45607"
     },
     {
       "id": "PQ:45195",
@@ -115,19 +167,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Innovation, Science and Trade, whether the Competitions and Markets Authority received representations from Greater Manchester Combined Authority in relation to broadband mergers,…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44548"
-    },
-    {
-      "id": "PQ:HL5567",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "Wales Office",
-      "memberName": "Baroness Wilcox of Newport",
-      "memberParty": "Lab",
-      "title": "Transport: Wales",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-11-26",
-      "context": "What assessment they have made of the impact of transport connectivity within Wales on its economic growth.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5567"
     },
     {
       "id": "WS:HLWS487",
@@ -349,71 +388,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42860"
     },
     {
-      "id": "PQ:42873",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Gavin Williamson",
-      "memberParty": "Con",
-      "title": "Mobile Phones: Infrastructure",
-      "date": "2026-11-12",
-      "dateAnswered": "2026-11-20",
-      "context": "Culture, Media and Sport, what comparative assessment she has made of the approach taken in (a) other European countries to valuing payments to landowners for hosting mobile…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42873"
-    },
-    {
-      "id": "PQ:41793",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Dr Ellie Chowns",
-      "memberParty": "Green",
-      "title": "Mobile Phones: Rural Areas",
-      "date": "2026-11-10",
-      "dateAnswered": "2026-11-16",
-      "context": "Culture, Media and Sport, with reference to email correspondence of 19 May 2026 and DSIT case reference MC2026-00022556, on mobile phone coverage in the village of Titley, what…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41793"
-    },
-    {
-      "id": "PQ:40371",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Tom Gordon",
-      "memberParty": "LD",
-      "title": "Diabetes: Medical Devices",
-      "date": "2026-11-03",
-      "dateAnswered": "2026-11-16",
-      "context": "What progress her Department has made on the rollout of hybrid closed loop technology to fulfil the NHS five-year implementation strategy.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40371"
-    },
-    {
-      "id": "PQ:40573",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Pippa Heylings",
-      "memberParty": "LD",
-      "title": "Mobile Phones: Contracts",
-      "date": "2026-11-03",
-      "dateAnswered": "2026-11-16",
-      "context": "Culture, Media and Sport, whether she has had discussions with Ofcom on reports of consumers being entered into long-term mobile phone contracts without a clear understanding of…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40573"
-    },
-    {
-      "id": "PQ:40501",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Jamie Stone",
-      "memberParty": "LD",
-      "title": "Broadband",
-      "date": "2026-11-03",
-      "dateAnswered": "2026-11-12",
-      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of premises being excluded from Ofcom's revised second copper retirement threshold on the likelihood…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-03/40501"
-    },
-    {
       "id": "PQ:HL4785",
       "contentType": "question",
       "house": "Lords",
@@ -425,71 +399,6 @@
       "dateAnswered": "2026-11-16",
       "context": "What minimum mobile connectivity standards, including latency, apply to sites designated as AI Growth Zones, Investment Zones, and freeports; and which governmental body is…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/HL4785"
-    },
-    {
-      "id": "PQ:HL4784",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Clement-Jones",
-      "memberParty": "LD",
-      "title": "Mobile Market Review",
-      "date": "2026-11-02",
-      "dateAnswered": "2026-11-16",
-      "context": "Whether they expect the conclusions of the Mobile Market Review to include standards or targets for mobile network quality, including speed, latency, and reliability, in addition…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/HL4784"
-    },
-    {
-      "id": "PQ:HL4786",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Clement-Jones",
-      "memberParty": "LD",
-      "title": "Mobile Phones: Standards",
-      "date": "2026-11-02",
-      "dateAnswered": "2026-11-16",
-      "context": "What assessment they have made of differences in mobile network performance, as distinct from coverage, between urban and rural areas and between the English regions; and what…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/HL4786"
-    },
-    {
-      "id": "PQ:HL4783",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Clement-Jones",
-      "memberParty": "LD",
-      "title": "Mobile Phones: Standards",
-      "date": "2026-11-02",
-      "dateAnswered": "2026-11-16",
-      "context": "What assessment they have made of the United Kingdom's ranking among OECD member states for mobile network performance; and what ranking they expect the United Kingdom to hold by…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/HL4783"
-    },
-    {
-      "id": "PQ:HL4708",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Bridges of Headley",
-      "memberParty": "Con",
-      "title": "Voice over Internet Protocol: Emergencies",
-      "date": "2026-10-29",
-      "dateAnswered": "2026-11-12",
-      "context": "What assessment they have made of the ability of digital landlines and mobile networks to maintain access to emergency services during nationwide power failures lasting (1) 24…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-29/HL4708"
-    },
-    {
-      "id": "PQ:38784",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Mr Richard Holden",
-      "memberParty": "Con",
-      "title": "Transpennine Express: Wifi",
-      "date": "2026-10-28",
-      "dateAnswered": "2026-11-16",
-      "context": "Pursuant to the Answer of 19 October 2026 to Question 34158, how much funding was secured for the low earth orbit satellite connectivity on mainline trains programme following the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/38784"
     },
     {
       "id": "WS:HLWS368",
@@ -514,19 +423,6 @@
       "date": "2026-10-12",
       "context": "On Monday 5 October 2026, BT Group PLC announced it had acquired TalkTalk Telecom Group out of administration in a rescue deal. As has been widely reported, TalkTalk had been…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS358"
-    },
-    {
-      "id": "PQ:30475",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Dr Ben Spencer",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-10-09",
-      "dateAnswered": "2026-11-11",
-      "context": "Culture, Media and Sport, what steps the Government is taking to help increase the supply of MTP/MPO Trunk Cables, Ultra-Dense Ribbon Fibre, Single-Mode Fibre, Multimode Fibre and…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/30475"
     },
     {
       "id": "PQ:24650",
