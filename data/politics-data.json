@@ -1,6 +1,19 @@
 {
-  "generatedAt": "2026-11-30T20:52:44.057Z",
+  "generatedAt": "2026-12-01T14:40:25.021Z",
   "items": [
+    {
+      "id": "PQ:46525",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Steve Darling",
+      "memberParty": "LD",
+      "title": "Lumo: Torbay",
+      "date": "2026-11-25",
+      "dateAnswered": "2026-12-01",
+      "context": "What assessment she has made of the potential contribution of Lumo’s proposed Paignton–London services to improving connectivity between towns and cities across the South West.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46525"
+    },
     {
       "id": "WS:HLWS506",
       "contentType": "statement",
@@ -26,17 +39,17 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS497"
     },
     {
-      "id": "PQ:45880",
+      "id": "PQ:45897",
       "contentType": "question",
       "house": "Commons",
       "label": "Department of Health and Social Care",
-      "memberName": "Jim Shannon",
-      "memberParty": "DUP",
-      "title": "Barrett's Oesophagus and Oesophageal Cancer: Diagnosis",
+      "memberName": "Carla Lockhart",
+      "memberParty": "Ind",
+      "title": "Foetal Valproate Spectrum Disorder: Northern Ireland",
       "date": "2026-11-24",
-      "dateAnswered": "2026-11-30",
-      "context": "What steps the Government is taking to support the NHS rollout of capsule sponge tests, including Cytosponge and EndoSign, for the early detection of Barrett’s oesophagus and…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45880"
+      "dateAnswered": "2026-12-01",
+      "context": "What estimate her Department has made of the number of children in Northern Ireland affected by prenatal exposure to Sodium Valproate; and whether her Department holds Northern…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45897"
     },
     {
       "id": "PQ:45606",
@@ -78,6 +91,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45607"
     },
     {
+      "id": "PQ:45578",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Luke Akehurst",
+      "memberParty": "Lab",
+      "title": "Diabetes: Drugs",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-01",
+      "context": "What steps she plans to take to ensure (a) that the phased rollout of GLP-1s is equitable and (b) that people who need these medications most are able to access them.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45578"
+    },
+    {
+      "id": "PQ:45595",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Work and Pensions",
+      "memberName": "Mr Tanmanjeet Singh Dhesi",
+      "memberParty": "Lab",
+      "title": "Young Futures Hubs",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-01",
+      "context": "What recent progress he has made on the rollout of Youth Hubs.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45595"
+    },
+    {
       "id": "PQ:45195",
       "contentType": "question",
       "house": "Commons",
@@ -89,19 +128,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what steps her Department is taking to eliminate mobile phone not-spots in rural areas.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
-    },
-    {
-      "id": "PQ:45297",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Paul Davies",
-      "memberParty": "Lab",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "What steps her Department intends to take to ensure the phone ban in schools does not affect the safety of students as they travel to school.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45297"
     },
     {
       "id": "PQ:45227",
@@ -117,6 +143,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
     },
     {
+      "id": "PQ:45297",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Paul Davies",
+      "memberParty": "Lab",
+      "title": "Schools: Mobile Phones",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-11-27",
+      "context": "What steps her Department intends to take to ensure the phone ban in schools does not affect the safety of students as they travel to school.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45297"
+    },
+    {
       "id": "PQ:45069",
       "contentType": "question",
       "house": "Commons",
@@ -128,6 +167,19 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what progress her Department has made on reaching gigabit and 5G coverage in the East Grinstead and Uckfield Constituency by 2030.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
+    },
+    {
+      "id": "PQ:45095",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Danny Beales",
+      "memberParty": "Lab",
+      "title": "Mental Health Services: Hillingdon",
+      "date": "2026-11-19",
+      "dateAnswered": "2026-12-01",
+      "context": "What progress has been made on the rollout and funding of community mental health hubs in the London Borough of Hillingdon.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45095"
     },
     {
       "id": "PQ:44541",
@@ -284,19 +336,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43762"
     },
     {
-      "id": "PQ:43286",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Shivani Raja",
-      "memberParty": "Con",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-24",
-      "context": "What financial support her Department plans to provide to secondary schools in (a) Leicester East, (b) the East Midlands, and (c) England to meet the capital and administrative…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43286"
-    },
-    {
       "id": "PQ:HL5341",
       "contentType": "question",
       "house": "Lords",
@@ -334,6 +373,19 @@
       "dateAnswered": "2026-11-19",
       "context": "What steps the National Wealth Fund are taking through its investment in Northern Ireland's rural broadband development to assist the expansion of rural based SMEs.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43815"
+    },
+    {
+      "id": "PQ:43286",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Shivani Raja",
+      "memberParty": "Con",
+      "title": "Schools: Mobile Phones",
+      "date": "2026-11-16",
+      "dateAnswered": "2026-11-24",
+      "context": "What financial support her Department plans to provide to secondary schools in (a) Leicester East, (b) the East Midlands, and (c) England to meet the capital and administrative…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43286"
     },
     {
       "id": "PQ:42874",
