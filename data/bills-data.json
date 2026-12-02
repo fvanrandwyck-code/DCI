@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:00:24.376Z",
+  "generatedAt": "2026-12-02T00:03:32.180Z",
   "bills": [
     {
       "billId": 4035,
@@ -12,7 +12,7 @@
       "currentStageIndex": 10,
       "nextMilestone": "Sitting scheduled for 7 December 2026.",
       "lastStageActivityDate": "2026-11-24",
-      "lastConfirmedAt": "2026-12-01T04:00:24.376Z",
+      "lastConfirmedAt": "2026-12-02T00:03:32.180Z",
       "stages": [
         {
           "index": 0,
