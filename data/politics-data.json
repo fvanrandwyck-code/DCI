@@ -1,19 +1,6 @@
 {
-  "generatedAt": "2026-12-01T14:40:25.021Z",
+  "generatedAt": "2026-12-02T13:36:57.219Z",
   "items": [
-    {
-      "id": "PQ:46525",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Steve Darling",
-      "memberParty": "LD",
-      "title": "Lumo: Torbay",
-      "date": "2026-11-25",
-      "dateAnswered": "2026-12-01",
-      "context": "What assessment she has made of the potential contribution of Lumo’s proposed Paignton–London services to improving connectivity between towns and cities across the South West.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46525"
-    },
     {
       "id": "WS:HLWS506",
       "contentType": "statement",
@@ -91,32 +78,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45607"
     },
     {
-      "id": "PQ:45578",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Luke Akehurst",
-      "memberParty": "Lab",
-      "title": "Diabetes: Drugs",
-      "date": "2026-11-23",
-      "dateAnswered": "2026-12-01",
-      "context": "What steps she plans to take to ensure (a) that the phased rollout of GLP-1s is equitable and (b) that people who need these medications most are able to access them.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45578"
-    },
-    {
-      "id": "PQ:45595",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Work and Pensions",
-      "memberName": "Mr Tanmanjeet Singh Dhesi",
-      "memberParty": "Lab",
-      "title": "Young Futures Hubs",
-      "date": "2026-11-23",
-      "dateAnswered": "2026-12-01",
-      "context": "What recent progress he has made on the rollout of Youth Hubs.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45595"
-    },
-    {
       "id": "PQ:45195",
       "contentType": "question",
       "house": "Commons",
@@ -128,19 +89,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what steps her Department is taking to eliminate mobile phone not-spots in rural areas.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
-    },
-    {
-      "id": "PQ:45227",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
     },
     {
       "id": "PQ:45297",
@@ -156,6 +104,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45297"
     },
     {
+      "id": "PQ:45227",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-11-27",
+      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
+    },
+    {
       "id": "PQ:45069",
       "contentType": "question",
       "house": "Commons",
@@ -167,19 +128,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what progress her Department has made on reaching gigabit and 5G coverage in the East Grinstead and Uckfield Constituency by 2030.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
-    },
-    {
-      "id": "PQ:45095",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Danny Beales",
-      "memberParty": "Lab",
-      "title": "Mental Health Services: Hillingdon",
-      "date": "2026-11-19",
-      "dateAnswered": "2026-12-01",
-      "context": "What progress has been made on the rollout and funding of community mental health hubs in the London Borough of Hillingdon.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45095"
     },
     {
       "id": "PQ:44541",
@@ -221,6 +169,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44548"
     },
     {
+      "id": "PQ:44619",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Steve Darling",
+      "memberParty": "LD",
+      "title": "Great Western Main Line: WiFi",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-12-01",
+      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
+    },
+    {
       "id": "WS:HLWS487",
       "contentType": "statement",
       "house": "Lords",
@@ -243,19 +204,6 @@
       "date": "2026-11-17",
       "context": "My Noble Friend the Minister of State, Home Office (Lord Hanson of Flint) has today made the following Written Ministerial Statement:It has been just over a year since the…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
-    },
-    {
-      "id": "PQ:43931",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Caroline Voaden",
-      "memberParty": "LD",
-      "title": "Great Western Railway: Satellites",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-11-24",
-      "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
     },
     {
       "id": "PQ:44190",
@@ -284,17 +232,56 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44155"
     },
     {
-      "id": "PQ:43360",
+      "id": "PQ:44034",
       "contentType": "question",
       "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Tom Morrison",
+      "label": "DfT",
+      "memberName": "Rebecca Smith",
+      "memberParty": "Con",
+      "title": "Great Western Railway: WiFi",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
+    },
+    {
+      "id": "PQ:43931",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Caroline Voaden",
       "memberParty": "LD",
-      "title": "Hypermobility",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-23",
-      "context": "What steps she is taking to improve clinical awareness and training on Ehlers-Danlos syndromes and hypermobility spectrum disorders among GPs and other NHS clinicians.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43360"
+      "title": "Great Western Railway: Satellites",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
+    },
+    {
+      "id": "PQ:44049",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Mr Richard Holden",
+      "memberParty": "Con",
+      "title": "Great British Railways",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "Following the full rollout of GBR, what i.) number ii.) percentage of train services expected to be operated in the United Kingdom will a.) be badged as GBR b.) those of other…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44049"
+    },
+    {
+      "id": "PQ:44235",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Alison Griffiths",
+      "memberParty": "Con",
+      "title": "Air Routes: South West",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "What assessment her Department has made of the West of England’s international connectivity capability and if direct air connectivity between the South West and (a) North America…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44235"
     },
     {
       "id": "PQ:43308",
@@ -336,6 +323,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43762"
     },
     {
+      "id": "PQ:43286",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Shivani Raja",
+      "memberParty": "Con",
+      "title": "Schools: Mobile Phones",
+      "date": "2026-11-16",
+      "dateAnswered": "2026-11-24",
+      "context": "What financial support her Department plans to provide to secondary schools in (a) Leicester East, (b) the East Midlands, and (c) England to meet the capital and administrative…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43286"
+    },
+    {
       "id": "PQ:HL5341",
       "contentType": "question",
       "house": "Lords",
@@ -375,17 +375,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43815"
     },
     {
-      "id": "PQ:43286",
+      "id": "PQ:43360",
       "contentType": "question",
       "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Shivani Raja",
-      "memberParty": "Con",
-      "title": "Schools: Mobile Phones",
+      "label": "Department of Health and Social Care",
+      "memberName": "Tom Morrison",
+      "memberParty": "LD",
+      "title": "Hypermobility",
       "date": "2026-11-16",
-      "dateAnswered": "2026-11-24",
-      "context": "What financial support her Department plans to provide to secondary schools in (a) Leicester East, (b) the East Midlands, and (c) England to meet the capital and administrative…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43286"
+      "dateAnswered": "2026-11-23",
+      "context": "What steps she is taking to improve clinical awareness and training on Ehlers-Danlos syndromes and hypermobility spectrum disorders among GPs and other NHS clinicians.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43360"
     },
     {
       "id": "PQ:42874",
@@ -438,19 +438,6 @@
       "dateAnswered": "2026-11-19",
       "context": "Whether her Department has considered the potential merits of a UK-wide FASD Prevention and Response Programme to mitigate the prevalence of foetal alcohol spectrum disorder…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42860"
-    },
-    {
-      "id": "PQ:HL4785",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Clement-Jones",
-      "memberParty": "LD",
-      "title": "Mobile Phones: Standards",
-      "date": "2026-11-02",
-      "dateAnswered": "2026-11-16",
-      "context": "What minimum mobile connectivity standards, including latency, apply to sites designated as AI Growth Zones, Investment Zones, and freeports; and which governmental body is…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/HL4785"
     },
     {
       "id": "WS:HLWS368",
