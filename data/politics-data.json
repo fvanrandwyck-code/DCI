@@ -1,18 +1,44 @@
 {
-  "generatedAt": "2026-12-03T17:54:32.329Z",
+  "generatedAt": "2026-12-04T10:08:28.420Z",
   "items": [
     {
-      "id": "PQ:45897",
+      "id": "PQ:48100",
       "contentType": "question",
       "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Carla Lockhart",
-      "memberParty": "Ind",
-      "title": "Foetal Valproate Spectrum Disorder: Northern Ireland",
-      "date": "2026-11-24",
-      "dateAnswered": "2026-12-01",
-      "context": "What estimate her Department has made of the number of children in Northern Ireland affected by prenatal exposure to Sodium Valproate; and whether her Department holds Northern…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45897"
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
+    },
+    {
+      "id": "PQ:47056",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Charlotte Cane",
+      "memberParty": "LD",
+      "title": "Shared Rural Network",
+      "date": "2026-11-26",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, what assessment she has made of the adequacy of progress by each mobile network operator towards meeting the Shared Rural Network coverage obligations…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47056"
+    },
+    {
+      "id": "PQ:46769",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Communication: National Security",
+      "date": "2026-11-25",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, what assessment he has made of the resilience of UK communications networks against (a) cyber and (b) physical attacks.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
     },
     {
       "id": "WS:HLWS506",
@@ -37,6 +63,19 @@
       "date": "2026-11-24",
       "context": "My hon. Friend the Parliamentary Under-Secretary of State for Victims, Violence Against Women and Girls and International Justice (Alex Davies-Jones) and I are today pleased to…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS497"
+    },
+    {
+      "id": "PQ:45897",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Carla Lockhart",
+      "memberParty": "Ind",
+      "title": "Foetal Valproate Spectrum Disorder: Northern Ireland",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-12-01",
+      "context": "What estimate her Department has made of the number of children in Northern Ireland affected by prenatal exposure to Sodium Valproate; and whether her Department holds Northern…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45897"
     },
     {
       "id": "PQ:45606",
@@ -91,19 +130,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
     },
     {
-      "id": "PQ:45297",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Paul Davies",
-      "memberParty": "Lab",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "What steps her Department intends to take to ensure the phone ban in schools does not affect the safety of students as they travel to school.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45297"
-    },
-    {
       "id": "PQ:45227",
       "contentType": "question",
       "house": "Commons",
@@ -117,6 +143,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
     },
     {
+      "id": "PQ:45297",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Paul Davies",
+      "memberParty": "Lab",
+      "title": "Schools: Mobile Phones",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-11-27",
+      "context": "What steps her Department intends to take to ensure the phone ban in schools does not affect the safety of students as they travel to school.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45297"
+    },
+    {
       "id": "PQ:45069",
       "contentType": "question",
       "house": "Commons",
@@ -128,6 +167,19 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what progress her Department has made on reaching gigabit and 5G coverage in the East Grinstead and Uckfield Constituency by 2030.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
+    },
+    {
+      "id": "PQ:44619",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Steve Darling",
+      "memberParty": "LD",
+      "title": "Great Western Main Line: WiFi",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-12-01",
+      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
     },
     {
       "id": "PQ:44541",
@@ -169,17 +221,80 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44548"
     },
     {
-      "id": "PQ:44619",
+      "id": "WS:HLWS487",
+      "contentType": "statement",
+      "house": "Lords",
+      "label": "Home Office",
+      "memberName": "Lord Hanson of Flint",
+      "memberParty": "Lab",
+      "title": "Telecommunications Fraud Charter: One Year On",
+      "date": "2026-11-17",
+      "context": "It has been just over a year since the publication of the second Telecommunications Fraud Charter, a landmark agreement between Government and the telecommunications sector to…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HLWS487"
+    },
+    {
+      "id": "WS:HCWS478",
+      "contentType": "statement",
+      "house": "Commons",
+      "label": "Home Office",
+      "memberName": "Dan Jarvis",
+      "memberParty": "Lab",
+      "title": "Telecommunications Fraud Charter: One Year On",
+      "date": "2026-11-17",
+      "context": "My Noble Friend the Minister of State, Home Office (Lord Hanson of Flint) has today made the following Written Ministerial Statement:It has been just over a year since the…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
+    },
+    {
+      "id": "PQ:43931",
       "contentType": "question",
       "house": "Commons",
       "label": "DfT",
-      "memberName": "Steve Darling",
+      "memberName": "Caroline Voaden",
       "memberParty": "LD",
-      "title": "Great Western Main Line: WiFi",
-      "date": "2026-11-18",
+      "title": "Great Western Railway: Satellites",
+      "date": "2026-11-17",
       "dateAnswered": "2026-12-01",
-      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
+      "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
+    },
+    {
+      "id": "PQ:44049",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Mr Richard Holden",
+      "memberParty": "Con",
+      "title": "Great British Railways",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "Following the full rollout of GBR, what i.) number ii.) percentage of train services expected to be operated in the United Kingdom will a.) be badged as GBR b.) those of other…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44049"
+    },
+    {
+      "id": "PQ:44235",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Alison Griffiths",
+      "memberParty": "Con",
+      "title": "Air Routes: South West",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "What assessment her Department has made of the West of England’s international connectivity capability and if direct air connectivity between the South West and (a) North America…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44235"
+    },
+    {
+      "id": "PQ:44034",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Rebecca Smith",
+      "memberParty": "Con",
+      "title": "Great Western Railway: WiFi",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
       "id": "PQ:44190",
@@ -208,80 +323,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44155"
     },
     {
-      "id": "PQ:43931",
+      "id": "PQ:43360",
       "contentType": "question",
       "house": "Commons",
-      "label": "DfT",
-      "memberName": "Caroline Voaden",
+      "label": "Department of Health and Social Care",
+      "memberName": "Tom Morrison",
       "memberParty": "LD",
-      "title": "Great Western Railway: Satellites",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
-    },
-    {
-      "id": "PQ:44034",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Rebecca Smith",
-      "memberParty": "Con",
-      "title": "Great Western Railway: WiFi",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
-    },
-    {
-      "id": "WS:HLWS487",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "Home Office",
-      "memberName": "Lord Hanson of Flint",
-      "memberParty": "Lab",
-      "title": "Telecommunications Fraud Charter: One Year On",
-      "date": "2026-11-17",
-      "context": "It has been just over a year since the publication of the second Telecommunications Fraud Charter, a landmark agreement between Government and the telecommunications sector to…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HLWS487"
-    },
-    {
-      "id": "WS:HCWS478",
-      "contentType": "statement",
-      "house": "Commons",
-      "label": "Home Office",
-      "memberName": "Dan Jarvis",
-      "memberParty": "Lab",
-      "title": "Telecommunications Fraud Charter: One Year On",
-      "date": "2026-11-17",
-      "context": "My Noble Friend the Minister of State, Home Office (Lord Hanson of Flint) has today made the following Written Ministerial Statement:It has been just over a year since the…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
-    },
-    {
-      "id": "PQ:44049",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Mr Richard Holden",
-      "memberParty": "Con",
-      "title": "Great British Railways",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "Following the full rollout of GBR, what i.) number ii.) percentage of train services expected to be operated in the United Kingdom will a.) be badged as GBR b.) those of other…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44049"
-    },
-    {
-      "id": "PQ:44235",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Alison Griffiths",
-      "memberParty": "Con",
-      "title": "Air Routes: South West",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "What assessment her Department has made of the West of England’s international connectivity capability and if direct air connectivity between the South West and (a) North America…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44235"
+      "title": "Hypermobility",
+      "date": "2026-11-16",
+      "dateAnswered": "2026-11-23",
+      "context": "What steps she is taking to improve clinical awareness and training on Ehlers-Danlos syndromes and hypermobility spectrum disorders among GPs and other NHS clinicians.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43360"
     },
     {
       "id": "PQ:43308",
@@ -323,32 +375,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43762"
     },
     {
-      "id": "PQ:43286",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Shivani Raja",
-      "memberParty": "Con",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-24",
-      "context": "What financial support her Department plans to provide to secondary schools in (a) Leicester East, (b) the East Midlands, and (c) England to meet the capital and administrative…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43286"
-    },
-    {
-      "id": "PQ:43360",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Tom Morrison",
-      "memberParty": "LD",
-      "title": "Hypermobility",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-23",
-      "context": "What steps she is taking to improve clinical awareness and training on Ehlers-Danlos syndromes and hypermobility spectrum disorders among GPs and other NHS clinicians.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43360"
-    },
-    {
       "id": "PQ:HL5341",
       "contentType": "question",
       "house": "Lords",
@@ -386,6 +412,19 @@
       "dateAnswered": "2026-11-19",
       "context": "What steps the National Wealth Fund are taking through its investment in Northern Ireland's rural broadband development to assist the expansion of rural based SMEs.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43815"
+    },
+    {
+      "id": "PQ:43286",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Shivani Raja",
+      "memberParty": "Con",
+      "title": "Schools: Mobile Phones",
+      "date": "2026-11-16",
+      "dateAnswered": "2026-11-24",
+      "context": "What financial support her Department plans to provide to secondary schools in (a) Leicester East, (b) the East Midlands, and (c) England to meet the capital and administrative…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43286"
     },
     {
       "id": "PQ:42874",
