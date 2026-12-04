@@ -239,4 +239,12 @@ const MANUAL_ENTRIES = [
     context: 'Ofcom decided to update maritime spectrum licences as the first phase of its maritime modernisation programme, including adding VDES channels for UK-registered vessels from early 2027 and ending authorisation of legacy MOB AIS devices from 1 January 2032. Ofcom plans a General Notice in November 2026 and a final variation decision on some licences in February 2027.',
     url:     'https://www.ofcom.org.uk/spectrum/radio-equipment/review-of-uk-maritime-spectrum-licences',
   },
+  {
+    source:  'Ofcom',
+    type:    'Press release',
+    date:    '2026-12-01',
+    title:   'More than eight in 10 homes in Wales can now get full-fibre broadband',
+    context: 'Ofcom\'s Connected Nations 2026 findings show 1.3 million properties in Wales can now access full fibre, up from 1.1 million (78%) a year earlier, with rural coverage at 71%. Take-up among households with access is 57%, above the UK average of 51%.',
+    url:     'https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/more-than-eight-in-10-homes-in-wales-can-now-get-full-fibre-broadband',
+  },
 ];
