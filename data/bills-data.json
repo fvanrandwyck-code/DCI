@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:28:44.119Z",
+  "generatedAt": "2026-12-07T10:00:02.068Z",
   "bills": [
     {
       "billId": 4035,
@@ -10,9 +10,9 @@
       "currentStageName": "Consideration of Commons amendments and / or reasons",
       "currentStageHouse": "Lords",
       "currentStageIndex": 10,
-      "nextMilestone": "Sitting scheduled for 7 December 2026.",
-      "lastStageActivityDate": "2026-11-24",
-      "lastConfirmedAt": "2026-12-06T23:28:44.119Z",
+      "nextMilestone": "No sitting date scheduled yet.",
+      "lastStageActivityDate": "2026-12-07",
+      "lastConfirmedAt": "2026-12-07T10:00:02.068Z",
       "stages": [
         {
           "index": 0,
