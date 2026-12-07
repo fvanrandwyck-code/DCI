@@ -1,19 +1,6 @@
 {
-  "generatedAt": "2026-12-07T06:36:49.987Z",
+  "generatedAt": "2026-12-07T21:29:16.751Z",
   "items": [
-    {
-      "id": "PQ:48100",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
-    },
     {
       "id": "PQ:47788",
       "contentType": "question",
@@ -26,6 +13,19 @@
       "dateAnswered": "2026-12-04",
       "context": "Whether her Department has made an assessment of the success of the rollout of infrastructure related to the Zebra 2 electric buses grant to Gloucestershire County Council,…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47788"
+    },
+    {
+      "id": "PQ:48100",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
       "id": "PQ:47967",
@@ -632,30 +632,6 @@
       "date": "2026-03-24",
       "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Noble Friend, the Parliamentary Under-Secretary of State for Digital Economy,…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-03-24/HCWS1437"
-    },
-    {
-      "id": "WS:HLWS1328",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "DSIT",
-      "memberName": "Baroness Lloyd of Effra",
-      "memberParty": "Lab",
-      "title": "Draft Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services",
-      "date": "2026-02-11",
-      "context": "I am today laying before Parliament the government’s draft Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services.Digital…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-02-11/HLWS1328"
-    },
-    {
-      "id": "WS:HCWS1325",
-      "contentType": "statement",
-      "house": "Commons",
-      "label": "DSIT",
-      "memberName": "Kanishka Narayan",
-      "memberParty": "Lab",
-      "title": "Draft Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services",
-      "date": "2026-02-11",
-      "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Noble Friend, the Parliamentary Under-Secretary of State for Digital Economy,…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-02-11/HCWS1325"
     }
   ],
   "sittingStatus": [
