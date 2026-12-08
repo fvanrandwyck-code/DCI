@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-12-08T10:02:38.843Z",
+  "generatedAt": "2026-12-08T23:12:12.060Z",
   "items": [
+    {
+      "id": "PQ:HL6060",
+      "contentType": "question",
+      "house": "Lords",
+      "label": "Department for Environment, Food and Rural Affairs",
+      "memberName": "Lord Roborough",
+      "memberParty": "Con",
+      "title": "Bovine Tuberculosis: Vaccination",
+      "date": "2026-12-01",
+      "dateAnswered": "2026-12-08",
+      "context": "What assessment they have made of the impact of the UK-EU Sanitary and Phytosanitary Agreement on the rollout of the bovine TB vaccine and DIVA test in the UK.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/HL6060"
+    },
+    {
+      "id": "PQ:47951",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Adam Jogee",
+      "memberParty": "Lab",
+      "title": "Sugar: Nutrition",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
+    },
     {
       "id": "PQ:48100",
       "contentType": "question",
@@ -15,6 +41,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
+      "id": "PQ:47970",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
+    },
+    {
+      "id": "PQ:47554",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Work and Pensions",
+      "memberName": "Shivani Raja",
+      "memberParty": "Con",
+      "title": "Employment Schemes: Pilot Schemes",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "What evaluation his Department has conducted of the six regional pilots of the Jobs Guarantee scheme, including in the East Midlands, prior to announcing its nationwide rollout…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47554"
+    },
+    {
       "id": "PQ:47967",
       "contentType": "question",
       "house": "Commons",
@@ -26,19 +78,6 @@
       "dateAnswered": "2026-12-03",
       "context": "What role Atlantic Net will play in the protection of undersea energy connections and telecommunications infrastructure.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47967"
-    },
-    {
-      "id": "PQ:47788",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Max Wilkinson",
-      "memberParty": "LD",
-      "title": "Bus Services: Gloucestershire",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-04",
-      "context": "Whether her Department has made an assessment of the success of the rollout of infrastructure related to the Zebra 2 electric buses grant to Gloucestershire County Council,…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47788"
     },
     {
       "id": "PQ:47056",
@@ -67,19 +106,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
     },
     {
-      "id": "PQ:45897",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Carla Lockhart",
-      "memberParty": "Ind",
-      "title": "Foetal Valproate Spectrum Disorder: Northern Ireland",
-      "date": "2026-11-24",
-      "dateAnswered": "2026-12-01",
-      "context": "What estimate her Department has made of the number of children in Northern Ireland affected by prenatal exposure to Sodium Valproate; and whether her Department holds Northern…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45897"
-    },
-    {
       "id": "WS:HLWS506",
       "contentType": "statement",
       "house": "Lords",
@@ -102,6 +128,19 @@
       "date": "2026-11-24",
       "context": "My hon. Friend the Parliamentary Under-Secretary of State for Victims, Violence Against Women and Girls and International Justice (Alex Davies-Jones) and I are today pleased to…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS497"
+    },
+    {
+      "id": "PQ:45897",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Carla Lockhart",
+      "memberParty": "Ind",
+      "title": "Foetal Valproate Spectrum Disorder: Northern Ireland",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-12-01",
+      "context": "What estimate her Department has made of the number of children in Northern Ireland affected by prenatal exposure to Sodium Valproate; and whether her Department holds Northern…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45897"
     },
     {
       "id": "PQ:45606",
@@ -143,6 +182,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45607"
     },
     {
+      "id": "PQ:45195",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Broadband: Rural Areas",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-11-27",
+      "context": "Culture, Media and Sport, what steps her Department is taking to eliminate mobile phone not-spots in rural areas.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
+    },
+    {
+      "id": "PQ:45227",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-11-27",
+      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
+    },
+    {
       "id": "PQ:45268",
       "contentType": "question",
       "house": "Commons",
@@ -182,45 +247,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45173"
     },
     {
-      "id": "PQ:45195",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Broadband: Rural Areas",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, what steps her Department is taking to eliminate mobile phone not-spots in rural areas.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
-    },
-    {
-      "id": "PQ:45297",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Paul Davies",
-      "memberParty": "Lab",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "What steps her Department intends to take to ensure the phone ban in schools does not affect the safety of students as they travel to school.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45297"
-    },
-    {
-      "id": "PQ:45227",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
-    },
-    {
       "id": "PQ:45069",
       "contentType": "question",
       "house": "Commons",
@@ -232,19 +258,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what progress her Department has made on reaching gigabit and 5G coverage in the East Grinstead and Uckfield Constituency by 2030.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
-    },
-    {
-      "id": "PQ:HL5519",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Cameron of Lochiel",
-      "memberParty": "Con",
-      "title": "Voice over Internet Protocol: Scotland",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-12-02",
-      "context": "How many (1) residential properties, (2) business premises, and (3) public buildings, in Scotland have not migrated from the Public Switched Telephone Network to Voice over…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5519"
     },
     {
       "id": "PQ:44541",
@@ -286,6 +299,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
     },
     {
+      "id": "PQ:HL5519",
+      "contentType": "question",
+      "house": "Lords",
+      "label": "DCMS",
+      "memberName": "Lord Cameron of Lochiel",
+      "memberParty": "Con",
+      "title": "Voice over Internet Protocol: Scotland",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-12-02",
+      "context": "How many (1) residential properties, (2) business premises, and (3) public buildings, in Scotland have not migrated from the Public Switched Telephone Network to Voice over…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5519"
+    },
+    {
       "id": "WS:HLWS487",
       "contentType": "statement",
       "house": "Lords",
@@ -310,19 +336,6 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
     },
     {
-      "id": "PQ:43931",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Caroline Voaden",
-      "memberParty": "LD",
-      "title": "Great Western Railway: Satellites",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
-    },
-    {
       "id": "PQ:44034",
       "contentType": "question",
       "house": "Commons",
@@ -336,17 +349,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
-      "id": "PQ:43360",
+      "id": "PQ:43931",
       "contentType": "question",
       "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Tom Morrison",
+      "label": "DfT",
+      "memberName": "Caroline Voaden",
       "memberParty": "LD",
-      "title": "Hypermobility",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-23",
-      "context": "What steps she is taking to improve clinical awareness and training on Ehlers-Danlos syndromes and hypermobility spectrum disorders among GPs and other NHS clinicians.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43360"
+      "title": "Great Western Railway: Satellites",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
     },
     {
       "id": "PQ:43308",
@@ -412,45 +425,6 @@
       "dateAnswered": "2026-11-23",
       "context": "What discussions they have had or intend to have with manufacturers of fibre-based composite packaging, or \"tetrapak containers\", consisting of approximately 75 per cent fibre, 20…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/HL5340"
-    },
-    {
-      "id": "PQ:43815",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Treasury",
-      "memberName": "Mr Gregory Campbell",
-      "memberParty": "DUP",
-      "title": "Small Businesses: Northern Ireland",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-19",
-      "context": "What steps the National Wealth Fund are taking through its investment in Northern Ireland's rural broadband development to assist the expansion of rural based SMEs.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43815"
-    },
-    {
-      "id": "PQ:42874",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Gavin Williamson",
-      "memberParty": "Con",
-      "title": "Mobile Phones: Infrastructure",
-      "date": "2026-11-12",
-      "dateAnswered": "2026-11-20",
-      "context": "Culture, Media and Sport, what estimate she has made of the number of new mobile sites required between now and 2030 to achieve the Government’s 5G Standalone ambitions.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42874"
-    },
-    {
-      "id": "PQ:42871",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Gavin Williamson",
-      "memberParty": "Con",
-      "title": "Mobile Phones: Staffordshire",
-      "date": "2026-11-12",
-      "dateAnswered": "2026-11-20",
-      "context": "Culture, Media and Sport, what estimate her Department has made of the (a) change in the number of mobile masts and (b) number of notices to quit served to mobile operators in…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-12/42871"
     },
     {
       "id": "PQ:HL5202",
