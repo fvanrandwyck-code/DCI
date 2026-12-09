@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-08T16:56:50.957Z",
+  "generatedAt": "2026-12-09T02:48:42.445Z",
   "bills": [
     {
       "billId": 4035,
       "title": "Cyber Security and Resilience (Network and Information Systems) Bill",
       "url": "https://bills.parliament.uk/bills/4035",
       "status": "active",
-      "currentHouse": "Lords",
-      "currentStageName": "Consideration of Commons amendments and / or reasons",
-      "currentStageHouse": "Lords",
+      "currentHouse": "Commons",
+      "currentStageName": "Consideration of Lords amendments",
+      "currentStageHouse": "Commons",
       "currentStageIndex": 10,
       "nextMilestone": "No sitting date scheduled yet.",
       "lastStageActivityDate": "2026-12-07",
-      "lastConfirmedAt": "2026-12-08T16:56:50.957Z",
+      "lastConfirmedAt": "2026-12-09T02:48:42.445Z",
       "stages": [
         {
           "index": 0,
@@ -88,8 +88,8 @@
           "index": 10,
           "reached": true,
           "current": true,
-          "house": "Lords",
-          "name": "Consideration of Commons amendments and / or reasons"
+          "house": "Commons",
+          "name": "Consideration of Lords amendments"
         },
         {
           "index": 11,
