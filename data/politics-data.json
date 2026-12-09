@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:12:12.060Z",
+  "generatedAt": "2026-12-09T10:01:11.830Z",
   "items": [
     {
       "id": "PQ:HL6060",
@@ -13,32 +13,6 @@
       "dateAnswered": "2026-12-08",
       "context": "What assessment they have made of the impact of the UK-EU Sanitary and Phytosanitary Agreement on the rollout of the bovine TB vaccine and DIVA test in the UK.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/HL6060"
-    },
-    {
-      "id": "PQ:47951",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Adam Jogee",
-      "memberParty": "Lab",
-      "title": "Sugar: Nutrition",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-08",
-      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
-    },
-    {
-      "id": "PQ:48100",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
       "id": "PQ:47970",
@@ -65,6 +39,32 @@
       "dateAnswered": "2026-12-08",
       "context": "What evaluation his Department has conducted of the six regional pilots of the Jobs Guarantee scheme, including in the East Midlands, prior to announcing its nationwide rollout…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47554"
+    },
+    {
+      "id": "PQ:47951",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Adam Jogee",
+      "memberParty": "Lab",
+      "title": "Sugar: Nutrition",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
+    },
+    {
+      "id": "PQ:48100",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
       "id": "PQ:47967",
@@ -286,19 +286,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
     },
     {
-      "id": "PQ:44619",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Steve Darling",
-      "memberParty": "LD",
-      "title": "Great Western Main Line: WiFi",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-12-01",
-      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
-    },
-    {
       "id": "PQ:HL5519",
       "contentType": "question",
       "house": "Lords",
@@ -310,6 +297,19 @@
       "dateAnswered": "2026-12-02",
       "context": "How many (1) residential properties, (2) business premises, and (3) public buildings, in Scotland have not migrated from the Public Switched Telephone Network to Voice over…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5519"
+    },
+    {
+      "id": "PQ:44619",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Steve Darling",
+      "memberParty": "LD",
+      "title": "Great Western Main Line: WiFi",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-12-01",
+      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
     },
     {
       "id": "WS:HLWS487",
