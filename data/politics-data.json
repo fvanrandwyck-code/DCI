@@ -1,18 +1,31 @@
 {
-  "generatedAt": "2026-12-09T10:01:11.830Z",
+  "generatedAt": "2026-12-10T02:30:52.741Z",
   "items": [
     {
-      "id": "PQ:HL6060",
+      "id": "PQ:48590",
       "contentType": "question",
-      "house": "Lords",
-      "label": "Department for Environment, Food and Rural Affairs",
-      "memberName": "Lord Roborough",
-      "memberParty": "Con",
-      "title": "Bovine Tuberculosis: Vaccination",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "David Taylor",
+      "memberParty": "Lab",
+      "title": "Telecommunications: Infrastructure",
       "date": "2026-12-01",
-      "dateAnswered": "2026-12-08",
-      "context": "What assessment they have made of the impact of the UK-EU Sanitary and Phytosanitary Agreement on the rollout of the bovine TB vaccine and DIVA test in the UK.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/HL6060"
+      "dateAnswered": "2026-12-09",
+      "context": "Culture, Media and Sport, what progress her Department has made on stakeholder engagement regarding the commencement of Section 70 of the Product Security and Telecommunications…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48590"
+    },
+    {
+      "id": "PQ:48477",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Jess Asato",
+      "memberParty": "Lab",
+      "title": "Internet: Crime",
+      "date": "2026-12-01",
+      "dateAnswered": "2026-12-09",
+      "context": "Culture, Media and Sport, what steps she is taking with Ofcom to tackle the prevalence of Com Networks on social media and gaming platforms.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48477"
     },
     {
       "id": "PQ:47970",
@@ -26,32 +39,6 @@
       "dateAnswered": "2026-12-08",
       "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
-    },
-    {
-      "id": "PQ:47554",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Work and Pensions",
-      "memberName": "Shivani Raja",
-      "memberParty": "Con",
-      "title": "Employment Schemes: Pilot Schemes",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-08",
-      "context": "What evaluation his Department has conducted of the six regional pilots of the Jobs Guarantee scheme, including in the East Midlands, prior to announcing its nationwide rollout…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47554"
-    },
-    {
-      "id": "PQ:47951",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Adam Jogee",
-      "memberParty": "Lab",
-      "title": "Sugar: Nutrition",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-08",
-      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
     },
     {
       "id": "PQ:48100",
@@ -78,6 +65,19 @@
       "dateAnswered": "2026-12-03",
       "context": "What role Atlantic Net will play in the protection of undersea energy connections and telecommunications infrastructure.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47967"
+    },
+    {
+      "id": "PQ:47951",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Adam Jogee",
+      "memberParty": "Lab",
+      "title": "Sugar: Nutrition",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
     },
     {
       "id": "PQ:47056",
@@ -128,6 +128,19 @@
       "date": "2026-11-24",
       "context": "My hon. Friend the Parliamentary Under-Secretary of State for Victims, Violence Against Women and Girls and International Justice (Alex Davies-Jones) and I are today pleased to…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS497"
+    },
+    {
+      "id": "PQ:45903",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Carla Lockhart",
+      "memberParty": "Ind",
+      "title": "Defence: Northern Ireland",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-12-09",
+      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
     },
     {
       "id": "PQ:45897",
@@ -182,32 +195,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45607"
     },
     {
-      "id": "PQ:45195",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Broadband: Rural Areas",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, what steps her Department is taking to eliminate mobile phone not-spots in rural areas.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
-    },
-    {
-      "id": "PQ:45227",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
-    },
-    {
       "id": "PQ:45268",
       "contentType": "question",
       "house": "Commons",
@@ -247,6 +234,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45173"
     },
     {
+      "id": "PQ:45195",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Broadband: Rural Areas",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-11-27",
+      "context": "Culture, Media and Sport, what steps her Department is taking to eliminate mobile phone not-spots in rural areas.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
+    },
+    {
+      "id": "PQ:45227",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-11-27",
+      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
+    },
+    {
       "id": "PQ:45069",
       "contentType": "question",
       "house": "Commons",
@@ -258,32 +271,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what progress her Department has made on reaching gigabit and 5G coverage in the East Grinstead and Uckfield Constituency by 2030.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
-    },
-    {
-      "id": "PQ:44541",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Dame Caroline Dinenage",
-      "memberParty": "Con",
-      "title": "Broadband: Competition",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, what discussions she has had with Ofcom regarding a) consolidation in the full fibre market, b) the impact on competition and c) the preferred number of…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44541"
-    },
-    {
-      "id": "PQ:44532",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Dame Caroline Dinenage",
-      "memberParty": "Con",
-      "title": "Broadband: Infrastructure",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact on (a) future private investment in full-fibre infrastructure and (b) their ability to…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
     },
     {
       "id": "PQ:HL5519",
@@ -312,6 +299,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
     },
     {
+      "id": "PQ:44541",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Dame Caroline Dinenage",
+      "memberParty": "Con",
+      "title": "Broadband: Competition",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-11-27",
+      "context": "Culture, Media and Sport, what discussions she has had with Ofcom regarding a) consolidation in the full fibre market, b) the impact on competition and c) the preferred number of…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44541"
+    },
+    {
+      "id": "PQ:44532",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Dame Caroline Dinenage",
+      "memberParty": "Con",
+      "title": "Broadband: Infrastructure",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-11-27",
+      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact on (a) future private investment in full-fibre infrastructure and (b) their ability to…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
+    },
+    {
       "id": "WS:HLWS487",
       "contentType": "statement",
       "house": "Lords",
@@ -336,17 +349,17 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
     },
     {
-      "id": "PQ:44034",
+      "id": "PQ:44052",
       "contentType": "question",
       "house": "Commons",
       "label": "DfT",
-      "memberName": "Rebecca Smith",
+      "memberName": "Mr Richard Holden",
       "memberParty": "Con",
-      "title": "Great Western Railway: WiFi",
+      "title": "Great British Railways",
       "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
+      "dateAnswered": "2026-12-09",
+      "context": "Whether the Office of Road and Rail will remain decision maker on track access in the United Kingdom following the rollout of GBR.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44052"
     },
     {
       "id": "PQ:43931",
@@ -362,69 +375,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
     },
     {
-      "id": "PQ:43308",
+      "id": "PQ:44034",
       "contentType": "question",
       "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Charlie Dewhirst",
+      "label": "DfT",
+      "memberName": "Rebecca Smith",
       "memberParty": "Con",
-      "title": "Telecommunications: Emergencies",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-24",
-      "context": "Culture, Media and Sport, what telecommunications backup systems exist.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43308"
-    },
-    {
-      "id": "PQ:43767",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "James Wild",
-      "memberParty": "Con",
-      "title": "Telecommunications",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-24",
-      "context": "Culture, Media and Sport, if she will make an assessment of the potential merits of establishing a supplier of last resort mechanism for the telecoms sector.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43767"
-    },
-    {
-      "id": "PQ:43762",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "James Naish",
-      "memberParty": "Lab",
-      "title": "Broadband: Lincolnshire and Nottinghamshire",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-24",
-      "context": "Culture, Media and Sport, when a new contractor for the Nottinghamshire and West Lincolnshire full fibre contract will be decided by BDUK.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/43762"
-    },
-    {
-      "id": "PQ:HL5341",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "Department for Environment, Food and Rural Affairs",
-      "memberName": "Lord Blencathra",
-      "memberParty": "Con",
-      "title": "Packaging: Recycling",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-23",
-      "context": "What plans they have to implement a ban on all fibre-based composite packaging until the manufacturers have constructed recycling facilities in the UK to separate and recycle…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/HL5341"
-    },
-    {
-      "id": "PQ:HL5340",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "Department for Environment, Food and Rural Affairs",
-      "memberName": "Lord Blencathra",
-      "memberParty": "Con",
-      "title": "Packaging: Recycling",
-      "date": "2026-11-16",
-      "dateAnswered": "2026-11-23",
-      "context": "What discussions they have had or intend to have with manufacturers of fibre-based composite packaging, or \"tetrapak containers\", consisting of approximately 75 per cent fibre, 20…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-16/HL5340"
+      "title": "Great Western Railway: WiFi",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
       "id": "PQ:HL5202",
