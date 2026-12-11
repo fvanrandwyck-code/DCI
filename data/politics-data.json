@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:59:31.156Z",
+  "generatedAt": "2026-12-11T22:38:35.389Z",
   "items": [
     {
       "id": "PQ:50208",
@@ -106,17 +106,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48477"
     },
     {
-      "id": "PQ:47951",
+      "id": "PQ:47970",
       "contentType": "question",
       "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Adam Jogee",
-      "memberParty": "Lab",
-      "title": "Sugar: Nutrition",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
       "date": "2026-11-30",
       "dateAnswered": "2026-12-08",
-      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
+      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
     },
     {
       "id": "PQ:48100",
@@ -132,19 +132,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
-      "id": "PQ:47970",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-08",
-      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
-    },
-    {
       "id": "PQ:47967",
       "contentType": "question",
       "house": "Commons",
@@ -156,6 +143,19 @@
       "dateAnswered": "2026-12-03",
       "context": "What role Atlantic Net will play in the protection of undersea energy connections and telecommunications infrastructure.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47967"
+    },
+    {
+      "id": "PQ:47951",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Adam Jogee",
+      "memberParty": "Lab",
+      "title": "Sugar: Nutrition",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
     },
     {
       "id": "PQ:47389",
@@ -184,19 +184,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47056"
     },
     {
-      "id": "PQ:46769",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Communication: National Security",
-      "date": "2026-11-25",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, what assessment he has made of the resilience of UK communications networks against (a) cyber and (b) physical attacks.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
-    },
-    {
       "id": "PQ:HL5872",
       "contentType": "question",
       "house": "Lords",
@@ -221,6 +208,19 @@
       "dateAnswered": "2026-12-10",
       "context": "Whether they are testing proposals that would make landlords’ home addresses, email addresses or telephone numbers accessible to (1) tenants, and (2) prospective tenants as part…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/HL5871"
+    },
+    {
+      "id": "PQ:46769",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Communication: National Security",
+      "date": "2026-11-25",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, what assessment he has made of the resilience of UK communications networks against (a) cyber and (b) physical attacks.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
     },
     {
       "id": "WS:HLWS506",
@@ -414,6 +414,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/38784"
     },
     {
+      "id": "PQ:35380",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Alex Brewer",
+      "memberParty": "LD",
+      "title": "Digital Technology: Recycling",
+      "date": "2026-10-15",
+      "dateAnswered": "2026-10-22",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of refurbished digital devices on reducing digital exclusion; and what steps her Department is…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-15/35380"
+    },
+    {
       "id": "PQ:34158",
       "contentType": "question",
       "house": "Commons",
@@ -451,6 +464,45 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS358"
     },
     {
+      "id": "PQ:31421",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Tom Morrison",
+      "memberParty": "LD",
+      "title": "General Practitioners: Digital Technology",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-11-11",
+      "context": "What data her Department holds on digital exclusion among people aged 75 and over in relation to accessing general practice; and whether she plans to publish updated figures on…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31421"
+    },
+    {
+      "id": "PQ:31435",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Martin Wrigley",
+      "memberParty": "LD",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-10-19",
+      "context": "Culture, Media and Sport, what plans her Department has to ensure that future digital inclusion programmes are not dependent on software licences from a single provider.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31435"
+    },
+    {
+      "id": "PQ:32061",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Anneliese Dodds",
+      "memberParty": "Lab",
+      "title": "Broadband: Rented Housing",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-10-19",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of renters being excluded from proposed measures to facilitate access to full fibre broadband on the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32061"
+    },
+    {
       "id": "PQ:29533",
       "contentType": "question",
       "house": "Commons",
@@ -475,6 +527,110 @@
       "dateAnswered": "2026-09-16",
       "context": "Culture, Media and Sport, what steps her Department is taking to improve the resilience of mobile networks during power outages in rural communities.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-09/28544"
+    },
+    {
+      "id": "PQ:27448",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Smith",
+      "memberParty": "Con",
+      "title": "Digital Inclusion Innovation Fund",
+      "date": "2026-09-07",
+      "dateAnswered": "2026-09-16",
+      "context": "Culture, Media and Sport, what proportion of Digital Inclusion Innovation Fund funding allocated to each region in England.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-07/27448"
+    },
+    {
+      "id": "PQ:27447",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Smith",
+      "memberParty": "Con",
+      "title": "Digital Inclusion Innovation Fund: Rural Areas",
+      "date": "2026-09-07",
+      "dateAnswered": "2026-09-16",
+      "context": "Culture, Media and Sport, what proportion of successful Digital Inclusion Innovation Fund grant applicants were located in rural areas.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-07/27447"
+    },
+    {
+      "id": "PQ:26963",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Gill Furniss",
+      "memberParty": "Lab",
+      "title": "Digital Technology: Older People",
+      "date": "2026-09-03",
+      "dateAnswered": "2026-09-11",
+      "context": "Culture, Media and Sport, what steps she is taking to ensure that older demographics in particular are safeguarded from the impacts of digital exclusion.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26963"
+    },
+    {
+      "id": "PQ:24390",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Callum Anderson",
+      "memberParty": "Lab",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Culture, Media and Sport, what steps she is taking to strengthen the role of public libraries in providing digital skills to people experiencing digital exclusion.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/24390"
+    },
+    {
+      "id": "PQ:24393",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Callum Anderson",
+      "memberParty": "Lab",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Culture, Media and Sport, what assessment she has made of the level of digital exclusion in Buckingham and Bletchley constituency.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/24393"
+    },
+    {
+      "id": "PQ:24392",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Callum Anderson",
+      "memberParty": "Lab",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Culture, Media and Sport, what further data she plans to collect to identify geographical disparities in digital exclusion (i) nationwide and (ii) in Buckingham and Bletchley…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/24392"
+    },
+    {
+      "id": "PQ:24389",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Callum Anderson",
+      "memberParty": "Lab",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Culture, Media and Sport, what assessment she has made of the effectiveness of locally delivered digital inclusion programmes in Buckingham and Bletchley constituency.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/24389"
+    },
+    {
+      "id": "PQ:24388",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Callum Anderson",
+      "memberParty": "Lab",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Culture, Media and Sport, what steps she is taking to target digital inclusion support at areas with the highest levels of digital exclusion in Buckingham and Bletchley…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/24388"
     },
     {
       "id": "PQ:22640",
@@ -529,6 +685,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22641"
     },
     {
+      "id": "PQ:901169",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Deirdre Costigan",
+      "memberParty": "Lab",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-08-27",
+      "dateAnswered": "2026-09-03",
+      "context": "Culture, Media and Sport, what steps her Department is taking to improve digital inclusion in Ealing Southall constituency.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-27/901169"
+    },
+    {
       "id": "WS:HLWS254",
       "contentType": "statement",
       "house": "Lords",
@@ -577,6 +746,19 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-07-14/HCWS229"
     },
     {
+      "id": "PQ:17697",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DSIT",
+      "memberName": "Dan Norris",
+      "memberParty": "Ind",
+      "title": "Digital Technology: Older People",
+      "date": "2026-07-10",
+      "dateAnswered": "2026-07-20",
+      "context": "Innovation and Technology, what assessment she has made of trends in the level of digital exclusion among older people.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17697"
+    },
+    {
       "id": "PQ:17696",
       "contentType": "question",
       "house": "Commons",
@@ -590,6 +772,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17696"
     },
     {
+      "id": "PQ:16453",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DSIT",
+      "memberName": "Cat Smith",
+      "memberParty": "Lab",
+      "title": "LightAware",
+      "date": "2026-07-07",
+      "dateAnswered": "2026-07-15",
+      "context": "Innovation and Technology, if she will meet with LightAware to discuss digital exclusion for light-sensitive people.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-07/16453"
+    },
+    {
+      "id": "PQ:16230",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DSIT",
+      "memberName": "Dr Ellie Chowns",
+      "memberParty": "Green",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-07-06",
+      "dateAnswered": "2026-07-14",
+      "context": "Innovation and Technology, what steps she is taking to (a) improve rural digital inclusion and (b) to address the specific needs of older people.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-06/16230"
+    },
+    {
       "id": "PQ:15381",
       "contentType": "question",
       "house": "Commons",
@@ -601,6 +809,19 @@
       "dateAnswered": "2026-07-10",
       "context": "If she will publish a route-by-route timetable for eliminating mobile connectivity blackspots on the rail network.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-02/15381"
+    },
+    {
+      "id": "PQ:8351",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Maya Ellis",
+      "memberParty": "Lab",
+      "title": "Digital Technology: Disadvantaged",
+      "date": "2026-06-09",
+      "dateAnswered": "2026-06-16",
+      "context": "What steps his Department is taking to prevent digital exclusion from increasing health inequalities in the context of the Health Bill.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8351"
     },
     {
       "id": "PQ:8006",
@@ -829,6 +1050,30 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-10/119534"
     },
     {
+      "id": "WS:HLWS1328",
+      "contentType": "statement",
+      "house": "Lords",
+      "label": "DSIT",
+      "memberName": "Baroness Lloyd of Effra",
+      "memberParty": "Lab",
+      "title": "Draft Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services",
+      "date": "2026-02-11",
+      "context": "I am today laying before Parliament the government’s draft Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services.Digital…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-02-11/HLWS1328"
+    },
+    {
+      "id": "WS:HCWS1325",
+      "contentType": "statement",
+      "house": "Commons",
+      "label": "DSIT",
+      "memberName": "Kanishka Narayan",
+      "memberParty": "Lab",
+      "title": "Draft Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services",
+      "date": "2026-02-11",
+      "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Noble Friend, the Parliamentary Under-Secretary of State for Digital Economy,…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-02-11/HCWS1325"
+    },
+    {
       "id": "PQ:110902",
       "contentType": "question",
       "house": "Commons",
@@ -942,6 +1187,30 @@
       "date": "2025-06-02",
       "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Honourable Friend, the Minister of State for Data Protection and Telecoms, Sir Chris…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-06-02/HLWS668"
+    },
+    {
+      "id": "WS:HCWS471",
+      "contentType": "statement",
+      "house": "Commons",
+      "label": "DSIT",
+      "memberName": "Chris Bryant",
+      "memberParty": "Lab",
+      "title": "Digital Inclusion Action Plan – First Steps: An update on Government’s approach to Digital Inclusion",
+      "date": "2025-02-26",
+      "context": "Today, the Government has laid before Parliament the Digital Inclusion Action Plan - First Steps, which includes a call for evidence on the government’s proposed focus areas.It is…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-02-26/HCWS471"
+    },
+    {
+      "id": "WS:HLWS466",
+      "contentType": "statement",
+      "house": "Lords",
+      "label": "DSIT",
+      "memberName": "Baroness Jones of Whitchurch",
+      "memberParty": "Lab",
+      "title": "Digital Inclusion Action Plan – First Steps: An update on Government’s approach to Digital Inclusion",
+      "date": "2025-02-26",
+      "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Honourable Friend, the Minister of State for Data Protection and Telecoms, Chris…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-02-26/HLWS466"
     }
   ],
   "sittingStatus": [
