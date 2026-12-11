@@ -1242,7 +1242,15 @@ function matchesPQRelevance(item) {
   if (/\b(transport|rail|railways?|road|roads|ports?|crossings?|bus|buses|aviation|airports?|freight|fixed links?)\b/.test(text)) {
     text = text.replace(/connectivity/g, ' ');
   }
-  text = text.replace(/spectrum disorders?/g, ' ');
+  text = text.replace(/(autism|autistic|placenta accreta) spectrum|full[- ]spectrum|spectrum (disorders?|conditions?)/g, ' ');
+  // Other non-telecoms senses (Dec 2026, from the live Questions feed):
+  // "dietary fibre", ANPR camera "network coverage", and "telephone
+  // numbers" listed among someone's personal contact details.
+  text = text.replace(/dietary fib(re|er)|fib(re|er) (intake|consumption|content|diets?)|high(er)?[- ]fib(re|er)/g, ' ');
+  text = text.replace(/fib(re|er)-based|(glass|synthetic|textile|mixed)[- ]fib(re|er)s?|fib(re|er) fpv/g, ' ');
+  if (/\b(nutrition|diets?|dietary|bowel|food)\b/.test(text)) text = text.replace(/fib(re|er)s?\b(?! broadband| optic| network)/g, ' ');
+  if (/\banpr\b|number plate|\bcctv\b|cameras?\b/.test(text)) text = text.replace(/network coverage/g, ' ');
+  if (/e-?mail address|home address|contact details/.test(text)) text = text.replace(/telephone numbers?/g, ' ');
   if (/\b(theft|thefts|stolen|robbery|children|social media)\b/.test(text)) {
     text = text.replace(/mobile (?:phones?|telephones?)/g, ' ');
   }
