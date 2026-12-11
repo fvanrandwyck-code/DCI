@@ -11,6 +11,7 @@
   --ink:      #12181F;
   --teal:     #0F6E56;
   --hairline: #D7DBDD;
+  --muted:    #6B6B6B;  /* small grey text — 4.96:1 on --paper, meets WCAG AA */
 
   --sans:  'IBM Plex Sans',  system-ui, sans-serif;
   --serif: 'Source Serif 4', Georgia, serif;
@@ -121,7 +122,7 @@ footer .footer-inner {
   font-size: 0.65rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #999;
+  color: var(--muted);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -132,7 +133,7 @@ footer .footer-inner {
 .footer-linkedin {
   display: flex;
   align-items: center;
-  color: #999;
+  color: var(--muted);
 }
 
 .footer-linkedin:hover {
@@ -237,7 +238,7 @@ hr {
   text-transform: none;
   letter-spacing: normal;
   font-weight: 400;
-  color: #888;
+  color: var(--muted);
 }
 
 .home-item {
@@ -253,7 +254,7 @@ hr {
   font-size: 0.7rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #888;
+  color: var(--muted);
   margin-bottom: 1.5rem;
 }
 
@@ -291,7 +292,7 @@ hr {
   font-weight: 500;
   font-size: 0.68rem;
   letter-spacing: 0.04em;
-  color: #777;
+  color: var(--muted);
   margin-bottom: 1.75rem;
   line-height: 1.6;
 }
@@ -315,7 +316,7 @@ hr {
   font-family: var(--mono);
   font-weight: 500;
   font-size: 0.68rem;
-  color: #999;
+  color: var(--muted);
   text-transform: uppercase;
   letter-spacing: 0.07em;
   margin-bottom: 0.35rem;
@@ -330,7 +331,7 @@ hr {
 }
 
 .feed-item-meta .type-tag {
-  color: #999;
+  color: var(--muted);
 }
 
 .feed-item h3 {
@@ -404,7 +405,7 @@ hr {
   font-weight: 500;
   font-size: 0.7rem;
   letter-spacing: 0.04em;
-  color: #aaa;
+  color: var(--muted);
 }
 
 /* ── Deadline bar ─────────────────────────────────────────────────────────────
@@ -442,7 +443,7 @@ hr {
   font-size: 0.65rem;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  color: #999;
+  color: var(--muted);
   white-space: nowrap;
 }
 
@@ -559,7 +560,7 @@ hr {
   font-size: 0.65rem;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  color: #999;
+  color: var(--muted);
 }
 
 /* ── Analysis page ────────────────────────────────────────────────────────── */
@@ -585,7 +586,7 @@ hr {
   font-size: 0.68rem;
   letter-spacing: 0.07em;
   text-transform: uppercase;
-  color: #999;
+  color: var(--muted);
   margin-bottom: 0.4rem;
 }
 
@@ -615,7 +616,7 @@ hr {
   font-weight: 500;
   font-size: 0.7rem;
   letter-spacing: 0.04em;
-  color: #aaa;
+  color: var(--muted);
   border: 1px dashed var(--hairline);
   padding: 2rem;
   text-align: center;
