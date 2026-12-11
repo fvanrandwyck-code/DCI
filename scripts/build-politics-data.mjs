@@ -23,7 +23,7 @@
 // never overwrites good data. The GitHub Action only commits if this
 // script exits successfully.
 
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, appendFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import vm from 'node:vm';
@@ -51,10 +51,11 @@ const MIN_RAW_ITEMS = 20;
 // whole fetch before accepting a low count as a real failure.
 async function fetchRawItems(context) {
   const rawItems = [];
-  await Promise.all([
+  const [pqFailures, wsFailures] = await Promise.all([
     context.fetchParliamentaryQuestionsStreaming(newItems => rawItems.push(...newItems)),
     context.fetchWrittenStatementsStreaming(newItems => rawItems.push(...newItems)),
   ]);
+  rawItems.failedSearches = [...pqFailures, ...wsFailures];
   return rawItems;
 }
 
@@ -117,6 +118,20 @@ async function main() {
     `[build] Wrote ${items.length} items, ${sittingStatus.length} sitting statuses, ` +
     `${committeeEvents.length} committee events to ${OUTPUT_PATH}`
   );
+
+  // A keyword search that still failed after split-and-retry means some
+  // questions/statements may be missing. Like refresh-bills-data.yml's
+  // held_back signal: don't fail this script (so the data that DID arrive
+  // is still committed), but tell the workflow, whose last step then turns
+  // the run red so GitHub emails a failure notification.
+  const failedSearches = rawItems.failedSearches || [];
+  for (const f of failedSearches) console.log(`::warning::Search still failed after retry: ${f}`);
+  if (process.env.GITHUB_OUTPUT) {
+    appendFileSync(process.env.GITHUB_OUTPUT, `search_failed=${failedSearches.length > 0}\n`);
+  }
+  if (failedSearches.length > 0) {
+    console.warn(`[build] ${failedSearches.length} search(es) still failed after retry — see ::warning:: annotations.`);
+  }
 }
 
 main().catch(err => {

@@ -26,6 +26,7 @@ jobs:
           node-version: 24
 
       - name: Build Politics data
+        id: build
         run: node scripts/build-politics-data.mjs
 
       - name: Commit and push if changed
@@ -41,3 +42,12 @@ jobs:
             git rebase origin/main
             git push
           fi
+
+      # Runs AFTER the commit/push above, so whatever data did arrive still
+      # reaches main — this step only turns the run red (GitHub's failure
+      # email) when a keyword search still failed after split-and-retry.
+      - name: Fail job if any search still failed
+        if: steps.build.outputs.search_failed == 'true'
+        run: |
+          echo "One or more Parliament searches still failed after retry — see the ::warning:: annotations above."
+          exit 1

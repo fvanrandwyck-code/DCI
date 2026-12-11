@@ -727,7 +727,7 @@ async function fetchChunkWithSplitFallback(fetchChunk, chunk, label) {
   try {
     return await fetchChunk(chunk);
   } catch (err) {
-    if (chunk.length < 2) throw err;
+    if (chunk.length < 2) throw new Error(`"${chunk[0]}": ${err.message}`);
     const mid = Math.ceil(chunk.length / 2);
     console.warn(`[DCI] ${label} (${chunk.join(', ')}) failed (${err.message}) — retrying as two smaller searches.`);
     const halves = await Promise.allSettled([
@@ -737,7 +737,14 @@ async function fetchChunkWithSplitFallback(fetchChunk, chunk, label) {
     const failed = halves.filter(h => h.status === 'rejected');
     if (failed.length === halves.length) throw failed[0].reason;
     for (const h of failed) console.warn(`[DCI] ${label} part fetch failed:`, h.reason);
-    return halves.filter(h => h.status === 'fulfilled').flatMap(h => h.value);
+    const items = halves.filter(h => h.status === 'fulfilled').flatMap(h => h.value);
+    // Some keywords were still lost: record that on the result so the
+    // build script can flag the run, while keeping what did succeed.
+    items.partialFailures = [
+      ...halves.flatMap(h => (h.status === 'fulfilled' && h.value.partialFailures) || []),
+      ...failed.map(h => `${label} part: ${h.reason && h.reason.message}`),
+    ];
+    return items;
   }
 }
 
@@ -768,12 +775,16 @@ function fetchParliamentaryQuestionsStreaming(onChunk) {
           }
           newItems.sort((a, b) => b.date.localeCompare(a.date));
           if (newItems.length > 0) onChunk(newItems);
+          return items.partialFailures && items.partialFailures.length
+            ? items.partialFailures.join('; ')
+            : null;
         })
         .catch(err => {
           console.warn(`[DCI] PQ chunk ${i} (${chunk.join(', ')}) fetch failed:`, err);
+          return `PQ chunk ${i} (${chunk.join(', ')}): ${err.message}`;
         })
     )
-  );
+  ).then(results => results.filter(Boolean)); // resolves to a list of failed searches (empty if none)
 }
 
 // ── Written Ministerial Statements ──────────────────────────────────────────
@@ -841,12 +852,16 @@ function fetchWrittenStatementsStreaming(onChunk) {
           }
           newItems.sort((a, b) => b.date.localeCompare(a.date));
           if (newItems.length > 0) onChunk(newItems);
+          return items.partialFailures && items.partialFailures.length
+            ? items.partialFailures.join('; ')
+            : null;
         })
         .catch(err => {
           console.warn(`[DCI] WS chunk ${i} (${chunk.join(', ')}) fetch failed:`, err);
+          return `WS chunk ${i} (${chunk.join(', ')}): ${err.message}`;
         })
     )
-  );
+  ).then(results => results.filter(Boolean)); // resolves to a list of failed searches (empty if none)
 }
 
 // PQ-specific relevance filter — NOT used by matchesKeyword() or any
