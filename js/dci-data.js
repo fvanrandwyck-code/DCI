@@ -1134,7 +1134,7 @@ async function fetchUpcomingCommitteeEvents() {
     console.warn('[DCI] Chamber business fetch failed:', err);
   }
 
-  const relevant = items.filter(matchesPQRelevance);
+  const relevant = items.filter(item => isAlwaysIncludedQuestions(item) || matchesPQRelevance(item));
   relevant.sort((a, b) => a.date.localeCompare(b.date)); // ascending — nearest upcoming first
   return relevant;
 }
@@ -1155,6 +1155,21 @@ const CHAMBER_CATEGORIES = new Set([
   'Oral questions', 'Urgent question', 'Urgent Question Repeat', 'Private Notice Question',
   'Ministerial statement', 'Statement',
 ]);
+
+// Departmental oral questions for the departments that hold telecoms
+// policy are always shown, whatever their title — the calendar only gives
+// the department name (e.g. "Digital, Culture, Media and Sport (including
+// Topical Questions)"), so the relevance filter would never match them.
+// Matched by the start of the title, so the bracketed part can vary.
+const ALWAYS_INCLUDED_QUESTIONS = [
+  'Digital, Culture, Media and Sport',
+  'Business, Innovation, Science and Trade',
+];
+
+function isAlwaysIncludedQuestions(item) {
+  return item.category === 'Oral questions' &&
+    ALWAYS_INCLUDED_QUESTIONS.some(dept => item.title.startsWith(dept));
+}
 
 function mapChamberEventToItem(e) {
   const clean = str => (str || '').replace(/\\n/g, ' ').replace(/\s+/g, ' ').trim();
