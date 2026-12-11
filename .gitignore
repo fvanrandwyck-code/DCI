@@ -1,0 +1,11 @@
+# Files listed here stay on your Mac and are never saved to GitHub or published.
+
+# Private planning notes (removed from the site on 11 Dec 2026)
+dci-project-summary.md
+newsletter-about-page.md
+
+# Put any other private notes in a folder called "notes"
+notes/
+
+# Hidden files macOS creates in folders
+.DS_Store
