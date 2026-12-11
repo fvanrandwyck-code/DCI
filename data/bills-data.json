@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:49:18.176Z",
+  "generatedAt": "2026-12-11T06:42:00.131Z",
   "bills": [
     {
       "billId": 4035,
@@ -7,12 +7,12 @@
       "url": "https://bills.parliament.uk/bills/4035",
       "status": "active",
       "currentHouse": "Commons",
-      "currentStageName": "Consideration of Lords amendments",
+      "currentStageName": "Consideration of Lords message",
       "currentStageHouse": "Commons",
       "currentStageIndex": 10,
-      "nextMilestone": "No sitting date scheduled yet.",
+      "nextMilestone": "Sitting scheduled for 14 December 2026.",
       "lastStageActivityDate": "2026-12-07",
-      "lastConfirmedAt": "2026-12-10T09:49:18.176Z",
+      "lastConfirmedAt": "2026-12-11T06:42:00.131Z",
       "stages": [
         {
           "index": 0,
@@ -89,7 +89,7 @@
           "reached": true,
           "current": true,
           "house": "Commons",
-          "name": "Consideration of Lords amendments"
+          "name": "Consideration of Lords message"
         },
         {
           "index": 11,
