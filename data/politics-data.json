@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:49:11.710Z",
+  "generatedAt": "2026-12-11T21:53:28.425Z",
   "items": [
     {
       "id": "PQ:50208",
@@ -223,19 +223,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/HL5871"
     },
     {
-      "id": "PQ:45903",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Carla Lockhart",
-      "memberParty": "Ind",
-      "title": "Defence: Northern Ireland",
-      "date": "2026-11-24",
-      "dateAnswered": "2026-12-09",
-      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
-    },
-    {
       "id": "WS:HLWS506",
       "contentType": "statement",
       "house": "Lords",
@@ -258,6 +245,19 @@
       "date": "2026-11-24",
       "context": "My hon. Friend the Parliamentary Under-Secretary of State for Victims, Violence Against Women and Girls and International Justice (Alex Davies-Jones) and I are today pleased to…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS497"
+    },
+    {
+      "id": "PQ:45903",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Carla Lockhart",
+      "memberParty": "Ind",
+      "title": "Defence: Northern Ireland",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-12-09",
+      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
     },
     {
       "id": "PQ:45195",
@@ -351,6 +351,30 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
     },
     {
+      "id": "WS:HLWS487",
+      "contentType": "statement",
+      "house": "Lords",
+      "label": "Home Office",
+      "memberName": "Lord Hanson of Flint",
+      "memberParty": "Lab",
+      "title": "Telecommunications Fraud Charter: One Year On",
+      "date": "2026-11-17",
+      "context": "It has been just over a year since the publication of the second Telecommunications Fraud Charter, a landmark agreement between Government and the telecommunications sector to…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HLWS487"
+    },
+    {
+      "id": "WS:HCWS478",
+      "contentType": "statement",
+      "house": "Commons",
+      "label": "Home Office",
+      "memberName": "Dan Jarvis",
+      "memberParty": "Lab",
+      "title": "Telecommunications Fraud Charter: One Year On",
+      "date": "2026-11-17",
+      "context": "My Noble Friend the Minister of State, Home Office (Lord Hanson of Flint) has today made the following Written Ministerial Statement:It has been just over a year since the…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
+    },
+    {
       "id": "PQ:43931",
       "contentType": "question",
       "house": "Commons",
@@ -375,30 +399,6 @@
       "dateAnswered": "2026-12-01",
       "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
-    },
-    {
-      "id": "WS:HLWS487",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "Home Office",
-      "memberName": "Lord Hanson of Flint",
-      "memberParty": "Lab",
-      "title": "Telecommunications Fraud Charter: One Year On",
-      "date": "2026-11-17",
-      "context": "It has been just over a year since the publication of the second Telecommunications Fraud Charter, a landmark agreement between Government and the telecommunications sector to…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HLWS487"
-    },
-    {
-      "id": "WS:HCWS478",
-      "contentType": "statement",
-      "house": "Commons",
-      "label": "Home Office",
-      "memberName": "Dan Jarvis",
-      "memberParty": "Lab",
-      "title": "Telecommunications Fraud Charter: One Year On",
-      "date": "2026-11-17",
-      "context": "My Noble Friend the Minister of State, Home Office (Lord Hanson of Flint) has today made the following Written Ministerial Statement:It has been just over a year since the…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
     },
     {
       "id": "PQ:HL4778",
