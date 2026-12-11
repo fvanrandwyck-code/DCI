@@ -329,6 +329,30 @@ function buildBillStatusLine(bill) {
   return `Status | ${statusText}. ${bill.nextMilestone}`;
 }
 
+// ── Manual entries ─────────────────────────────────────────────────────────────
+//
+// Converts js/manual-entries.js (loaded before this script) into the same
+// item shape as the automated sources. Used by the main feed and by the
+// Open Consultations box.
+//
+function getManualItems() {
+  return (typeof MANUAL_ENTRIES !== 'undefined' ? MANUAL_ENTRIES : []).map(e => {
+    const meta = TAG_META[e.source] || { group: e.source, label: e.source };
+    return {
+      id:       'manual:' + e.url,
+      source:   e.source,
+      group:    meta.group,
+      label:    meta.label,
+      type:     e.type || '',
+      date:     e.date,
+      title:    e.title,
+      context:  e.context || '',
+      url:      e.url,
+      deadline: e.deadline || null,
+    };
+  });
+}
+
 // ── Shared data loader ─────────────────────────────────────────────────────────
 //
 // Fetches all sources in parallel, merges manual entries, deduplicates by URL,
@@ -361,23 +385,7 @@ async function loadAllItems() {
     }
   }
 
-  // Merge manual entries from manual-entries.js (loaded before this script).
-  const manualItems = (typeof MANUAL_ENTRIES !== 'undefined' ? MANUAL_ENTRIES : []).map(e => {
-    const meta = TAG_META[e.source] || { group: e.source, label: e.source };
-    return {
-      id:       'manual:' + e.url,
-      source:   e.source,
-      group:    meta.group,
-      label:    meta.label,
-      type:     e.type || '',
-      date:     e.date,
-      title:    e.title,
-      context:  e.context || '',
-      url:      e.url,
-      deadline: e.deadline || null,
-    };
-  });
-  items.push(...manualItems);
+  items.push(...getManualItems());
 
   // Deduplicate by URL (current dept wins over legacy, as orgs are ordered current-first),
   // then sort by date descending.
@@ -516,6 +524,18 @@ async function fetchOpenConsultationsItems() {
   }
 
   await fetchDeadlines(items);
+
+  // Add manual entries (e.g. Ofcom consultations from ofcom.org.uk) that have
+  // a deadline and are a consultation or call for evidence. Closed ones are
+  // dropped later by renderOpenConsultations.
+  const OPEN_TYPES = new Set(['Consultation', 'Call for evidence']);
+  for (const item of getManualItems()) {
+    if (item.deadline && OPEN_TYPES.has(item.type) && !seenUrls.has(item.url)) {
+      seenUrls.add(item.url);
+      items.push(item);
+    }
+  }
+
   return items;
 }
 
