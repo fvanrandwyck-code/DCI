@@ -44,7 +44,8 @@ function renderSittingStatus(statuses) {
 }
 
 function renderCommitteeEventHtml(item) {
-  const metaLine = [escapeHtml(item.house), 'Committee', formatDate(item.date), escapeHtml(item.committee)].join(' | ');
+  const metaLine = [escapeHtml(item.house), escapeHtml(item.category || 'Committee'), formatDate(item.date), escapeHtml(item.committee)]
+    .filter(Boolean).join(' | ');
   return `
     <article class="feed-item">
       <h3 class="${pqHouseClass(item.house)}"><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${escapeHtml(item.title)}</a></h3>
@@ -290,7 +291,7 @@ async function init() {
 
   const events = data.committeeEvents || [];
   document.getElementById('committee-events').innerHTML = events.length === 0
-    ? '<p class="no-results">No telecoms-relevant committee sessions scheduled in the next 30 days.</p>'
+    ? '<p class="no-results">No telecoms-relevant debates or committee sessions scheduled in the next 30 days.</p>'
     : events.map(renderCommitteeEventHtml).join('');
 
   await billsPromise;

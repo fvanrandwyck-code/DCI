@@ -1123,7 +1123,59 @@ async function fetchUpcomingCommitteeEvents() {
     }
   }
 
+  // Chamber business (both Houses, no committee filter) — added after a
+  // Westminster Hall debate ("4G and 5G licences and mobile service
+  // quality", 8 Dec 2026) was missed because only committee sessions were
+  // fetched. Failures here are logged and skipped, like the committee
+  // fetches above, so one bad request never empties the whole section.
+  try {
+    items.push(...await fetchChamberEvents(startDate, endDate));
+  } catch (err) {
+    console.warn('[DCI] Chamber business fetch failed:', err);
+  }
+
   const relevant = items.filter(matchesPQRelevance);
   relevant.sort((a, b) => a.date.localeCompare(b.date)); // ascending — nearest upcoming first
   return relevant;
+}
+
+// ── Chamber business (debates, questions, statements) ─────────────────────────
+//
+// Events from the same whatson-api calendar, fetched for the whole of
+// Parliament (no committeeId) and kept only if they are chamber business
+// in one of the categories below. Relevance is then decided by
+// matchesPQRelevance() on the event's title, same as committee sessions.
+// Bills are deliberately left out (Bills to Watch covers them), as are
+// private meetings, statutory instrument committees and rising times.
+const CHAMBER_TYPES = new Set(['Main Chamber', 'Westminster Hall', 'Grand Committee']);
+const CHAMBER_CATEGORIES = new Set([
+  'Westminster Hall debate',
+  'Debate', 'Short debate', 'General debate', 'Adjournment',
+  'Backbench Business', 'Opposition Day Debate',
+  'Oral questions', 'Urgent question', 'Urgent Question Repeat', 'Private Notice Question',
+  'Ministerial statement', 'Statement',
+]);
+
+function mapChamberEventToItem(e) {
+  const clean = str => (str || '').replace(/\\n/g, ' ').replace(/\s+/g, ' ').trim();
+  const members = (e.Members || []).map(m => m.Name).join(', ');
+  return {
+    id:        'CHB:' + e.Id,
+    house:     e.House,
+    category:  e.Category,
+    committee: members,              // shown at the end of the meta line
+    date:      (e.StartDate || '').slice(0, 10),
+    title:     clean(e.Description) || e.Category,
+    context:   '',
+    url:       `https://whatson.parliament.uk/event/cal${e.Id}`,
+  };
+}
+
+async function fetchChamberEvents(startDate, endDate) {
+  const res = await fetch(`${WHATSON_API_BASE}/events/list.json?startDate=${startDate}&endDate=${endDate}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const events = await res.json();
+  return events
+    .filter(e => !e.CancelledDate && CHAMBER_TYPES.has(e.Type) && CHAMBER_CATEGORIES.has(e.Category))
+    .map(mapChamberEventToItem);
 }
