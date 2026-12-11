@@ -1,8 +1,8 @@
 // ── State ──────────────────────────────────────────────────────────────────────
 
 const PQ_PAGE_SIZE = 20;
-let visibleItems  = [];  // full merged pool (questions + statements + past debates), append-only
-let activeFilter  = 'all'; // 'all' | 'question' | 'statement' | 'debate'
+let visibleItems  = [];  // full merged pool (questions + statements + past debates + committee reports), append-only
+let activeFilter  = 'all'; // 'all' | 'question' | 'statement' | 'debate' | 'report'
 let shownCount    = 0;   // position within the CURRENTLY FILTERED view
 
 // Items matching the active content-type filter — the underlying pool
@@ -22,8 +22,9 @@ function getFilteredItems() {
 function renderItemHtml(item) {
   const metaLine = buildPoliticsMetaLine(item);
   const { html: headlineText, className: headlineClass } = buildPoliticsHeadline(item);
-  // Debates have no single member, so colour the headline by House instead.
-  const h3Class = item.contentType === 'debate' ? pqHouseClass(item.house) : headlineClass;
+  // Debates and reports have no single member, so colour the headline by House instead.
+  const h3Class = (item.contentType === 'debate' || item.contentType === 'report')
+    ? pqHouseClass(item.house) : headlineClass;
 
   return `
     <article class="feed-item">
@@ -282,11 +283,11 @@ async function init() {
 
   renderFreshnessLabel(data.generatedAt);
 
-  // Past debates (Hansard) are merged into the same pool, newest first.
-  visibleItems = [...(data.items || []), ...(data.debates || [])]
+  // Past debates (Hansard) and committee reports are merged into the same pool, newest first.
+  visibleItems = [...(data.items || []), ...(data.debates || []), ...(data.reports || [])]
     .sort((a, b) => b.date.localeCompare(a.date));
   if (visibleItems.length === 0) {
-    container.innerHTML = '<p class="no-results">No telecoms-relevant parliamentary questions, statements or debates found.</p>';
+    container.innerHTML = '<p class="no-results">No telecoms-relevant parliamentary questions, statements, debates or reports found.</p>';
     shownCount = 0;
     updateLoadMoreButton();
   } else {

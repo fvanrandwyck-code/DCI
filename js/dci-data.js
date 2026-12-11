@@ -693,7 +693,9 @@ function buildPoliticsHeadline(item) {
 // glance in a merged feed; "Awaiting answer" only applies to questions —
 // statements are made, not answered, and never carry a dateAnswered field.
 function buildPoliticsMetaLine(item) {
-  const typeLabel = { statement: 'Statement', debate: 'Debate' }[item.contentType] || 'Question';
+  const typeLabel = item.contentType === 'report'
+    ? (item.isResponse ? 'Government response' : 'Report')
+    : ({ statement: 'Statement', debate: 'Debate' }[item.contentType] || 'Question');
   const parts = [escapeHtml(item.house), typeLabel, formatDate(item.date), escapeHtml(item.label)];
   if (item.contentType === 'question' && !item.dateAnswered) parts.push('Awaiting answer');
   return parts.join(' | ');
@@ -965,6 +967,174 @@ async function fetchPastDebates() {
   return { items, failedSearches };
 }
 
+// ── Committee reports ─────────────────────────────────────────────────────────
+//
+// Fourth content type in the Politics feed: published select committee
+// reports (all committees, both Houses and joint) and the government's
+// responses to them, from Parliament's Committees API. A report is shown if
+// its title passes matchesEventRelevance() or it is listed in
+// js/manual-reports.js; each shown report's government response(s) are
+// then added automatically. Report text can't be matched: report pages
+// are behind Cloudflare (HTTP 403) and the API often has no document.
+//
+// The API is slow for full history (~9 minutes for ~1,500 publications
+// since July 2024), so the build runs incrementally: it passes in the
+// reports from the previous data file and only fetches the last
+// REPORTS_RECENT_DAYS days — unless the previous file has no complete
+// history yet, in which case it fetches everything once.
+const COMMITTEES_API = 'https://committees-api.parliament.uk/api';
+const REPORT_TYPE_IDS = [1, 2, 12]; // Report, Government Response, Special Report
+const REPORTS_RECENT_DAYS = 60;
+const REPORTS_TAKE = 100;
+
+// "2nd Special Report - Subsea …: Government Response" → "Subsea …: Government Response"
+function cleanReportTitle(description) {
+  return (description || '').replace(/^\s*\d+\w*\s+/, '').replace(/^(Special\s+)?Report\s*[-–]\s*/i, '').trim();
+}
+
+function isResponsePublication(p) {
+  return (p.type && p.type.id === 2) || /government (and \w+ )?responses?|responses? from government/i.test(p.description || '');
+}
+
+// For the relevance check, ignore a response's "…: Government and Ofcom
+// Responses" / "Responses from Government, …, Ofcom" suffix — Ofcom being
+// one of the responders doesn't make the report about telecoms.
+function reportTitleForMatching(title) {
+  return title.replace(/:\s*(government|responses?)\b.*$/i, '');
+}
+
+function reportUrl(p, committee) {
+  if (p.additionalContentUrl) return p.additionalContentUrl;
+  const doc = (p.documents || [])[0];
+  if (doc && doc.documentId) return `https://committees.parliament.uk/publications/${p.id}/documents/${doc.documentId}/default/`;
+  return committee && committee.id ? `https://committees.parliament.uk/committee/${committee.id}/` : 'https://committees.parliament.uk/';
+}
+
+function mapReportToItem(p, committee, origin) {
+  const full = cleanReportTitle(p.description);
+  return {
+    id:          'REP:' + p.id,
+    contentType: 'report',
+    isResponse:  isResponsePublication(p),
+    origin,                                   // 'auto' | 'watched' | 'response'
+    house:       committee.house,             // 'Commons' | 'Lords' | 'Joint'
+    label:       committee.name,
+    memberName:  null,
+    memberParty: null,
+    title:       full.length > 200 ? full.slice(0, 197).trimEnd() + '…' : full,
+    matchTitle:  reportTitleForMatching(full),
+    date:        (p.publicationStartDate || '').slice(0, 10),
+    context:     '',
+    url:         reportUrl(p, committee),
+    parentId:    p.responseToPublicationId ? 'REP:' + p.responseToPublicationId : null,
+  };
+}
+
+function isRelevantReport(item) {
+  return matchesEventRelevance({ title: item.matchTitle || item.title, context: '' });
+}
+
+async function fetchJson(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+// previous: { reports, complete } from the last data file (or null).
+// watched:  [{ publicationId, context? }] from js/manual-reports.js.
+// Returns { items, complete, failedSearches }.
+async function fetchCommitteeReports(previous, watched) {
+  const failedSearches = [];
+  const typeParams = REPORT_TYPE_IDS.map(id => `PublicationTypeIds=${id}`).join('&');
+  const incremental = !!(previous && previous.complete && Array.isArray(previous.reports));
+  const from = incremental
+    ? new Date(Date.now() - REPORTS_RECENT_DAYS * 86400000).toISOString().slice(0, 10)
+    : PARLIAMENT_START;
+
+  // 1. Publications in the window, all committees.
+  const fetched = [];
+  let complete = true;
+  try {
+    for (let skip = 0; ; skip += REPORTS_TAKE) {
+      const data = await fetchJson(`${COMMITTEES_API}/Publications?${typeParams}&StartDate=${from}` +
+        `&SortOrder=PublicationDateDescending&Take=${REPORTS_TAKE}&Skip=${skip}`);
+      fetched.push(...(data.items || []));
+      if (skip + REPORTS_TAKE >= (data.totalResults || 0)) break;
+    }
+  } catch (err) {
+    console.warn('[DCI] Committee publications fetch failed:', err);
+    failedSearches.push(`Committee reports since ${from}: ${err.message}`);
+    complete = incremental; // a failed full download stays incomplete, so the next run retries it
+  }
+
+  const byId = new Map();
+  // Carry forward previous reports (re-checked against today's rules).
+  if (incremental) {
+    for (const item of previous.reports) {
+      if (item.origin === 'auto' && !isRelevantReport(item)) continue;
+      if (item.origin !== 'watched') byId.set(item.id, item);
+    }
+  }
+  // Automatic title matches from this run's window.
+  const rawById = new Map();
+  for (const p of fetched) {
+    rawById.set(p.id, p);
+    const item = mapReportToItem(p, p.committee || {}, 'auto');
+    if (isRelevantReport(item)) byId.set(item.id, item);
+  }
+
+  // 2. Hand-picked reports, looked up by ID.
+  const watchedIds = new Set();
+  for (const w of watched || []) {
+    try {
+      const p = rawById.get(w.publicationId) || await fetchJson(`${COMMITTEES_API}/Publications/${w.publicationId}`);
+      rawById.set(p.id, p);
+      const item = mapReportToItem(p, p.committee || {}, 'watched');
+      if (w.context) item.context = w.context;
+      byId.set(item.id, item);
+      watchedIds.add(item.id);
+    } catch (err) {
+      console.warn(`[DCI] Watched report ${w.publicationId} lookup failed:`, err);
+      failedSearches.push(`Watched report ${w.publicationId}: ${err.message}`);
+    }
+  }
+
+  // 3. Government responses to every shown report (looked up fresh, as a
+  // response can be published long after the report).
+  const reports = [...byId.values()].filter(i => !i.isResponse);
+  for (const report of reports) {
+    const pubId = Number(report.id.slice(4));
+    try {
+      const p = rawById.get(pubId) || await fetchJson(`${COMMITTEES_API}/Publications/${pubId}`);
+      const responses = (p.governmentResponses && p.governmentResponses.publication) || [];
+      const committee = p.committee || { name: report.label, house: report.house };
+      for (const r of responses) {
+        const item = mapReportToItem({ ...r, responseToPublicationId: pubId }, committee, 'response');
+        item.isResponse = true;
+        if (!byId.has(item.id) || byId.get(item.id).origin !== 'auto') byId.set(item.id, item);
+      }
+    } catch (err) {
+      console.warn(`[DCI] Government responses lookup for ${report.id} failed:`, err);
+      failedSearches.push(`Government responses for ${report.id}: ${err.message}`);
+    }
+  }
+
+  // Title each response after the report it answers, e.g. "Government
+  // response: Regulation of water, energy and broadband" rather than its
+  // own title (such as "Treasury minutes: …"), when that report is shown.
+  for (const item of byId.values()) {
+    const parent = item.isResponse && item.parentId && byId.get(item.parentId);
+    if (parent && !parent.isResponse) item.title = `Government response: ${parent.title}`;
+  }
+
+  // Drop responses whose report is no longer shown (e.g. removed from the list).
+  const shown = new Set(reports.map(r => r.id));
+  const items = [...byId.values()]
+    .filter(i => !i.isResponse || !i.parentId || shown.has(i.parentId) || isRelevantReport(i))
+    .sort((a, b) => b.date.localeCompare(a.date));
+  return { items, complete, failedSearches };
+}
+
 // PQ-specific relevance filter — NOT used by matchesKeyword() or any
 // gov.uk/Policy tracker source. Several KEYWORDS terms are too broad
 // against Parliament's unscoped full-text search to be useful alone —
@@ -1069,7 +1239,7 @@ function matchesPQRelevance(item) {
   // genuine; no effect on the Questions feed or upcoming calendar):
   // "Transport/Rail Connectivity", "Foetal Alcohol Spectrum Disorder",
   // "Mobile Phone Theft", "Mobile Phones and Social Media: Use by Children".
-  if (/\b(transport|rail|railways?|road|roads|ports?|crossings?|bus|buses|aviation|airports?|freight)\b/.test(text)) {
+  if (/\b(transport|rail|railways?|road|roads|ports?|crossings?|bus|buses|aviation|airports?|freight|fixed links?)\b/.test(text)) {
     text = text.replace(/connectivity/g, ' ');
   }
   text = text.replace(/spectrum disorders?/g, ' ');

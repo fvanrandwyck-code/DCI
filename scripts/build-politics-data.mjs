@@ -23,7 +23,7 @@
 // never overwrites good data. The GitHub Action only commits if this
 // script exits successfully.
 
-import { readFileSync, writeFileSync, mkdirSync, appendFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, appendFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import vm from 'node:vm';
@@ -33,6 +33,7 @@ const REPO_ROOT = join(__dirname, '..');
 const DCI_DATA_PATH = join(REPO_ROOT, 'js', 'dci-data.js');
 const OUTPUT_DIR = join(REPO_ROOT, 'data');
 const OUTPUT_PATH = join(OUTPUT_DIR, 'politics-data.json');
+const MANUAL_REPORTS_PATH = join(REPO_ROOT, 'js', 'manual-reports.js');
 
 // Conservative floor — real runs during development consistently returned
 // well over 100 raw items across all chunks combined. Anything below this
@@ -117,10 +118,47 @@ async function main() {
     debateFailures = [`Hansard debates: ${err.message}`];
   }
 
+  // Committee reports — incremental: pass in the previous data file's
+  // reports so only recent publications need fetching (see
+  // fetchCommitteeReports in dci-data.js). MANUAL_REPORTS is a `const`,
+  // so it's read back via the same globalThis shim as build-bills-data.mjs.
+  let previousReports = null;
+  if (existsSync(OUTPUT_PATH)) {
+    try {
+      const previous = JSON.parse(readFileSync(OUTPUT_PATH, 'utf8'));
+      previousReports = { reports: previous.reports, complete: previous.reportsComplete === true };
+    } catch (err) {
+      console.warn('[build] Could not read previous data file, fetching full report history:', err.message);
+    }
+  }
+  const manualContext = {};
+  vm.createContext(manualContext);
+  manualContext.globalThis = manualContext;
+  vm.runInContext(readFileSync(MANUAL_REPORTS_PATH, 'utf8') + '\nglobalThis.MANUAL_REPORTS = MANUAL_REPORTS;',
+    manualContext, { filename: 'manual-reports.js' });
+
+  let reports = [];
+  let reportsComplete = false;
+  let reportFailures = [];
+  try {
+    ({ items: reports, complete: reportsComplete, failedSearches: reportFailures } =
+      await context.fetchCommitteeReports(previousReports, manualContext.MANUAL_REPORTS || []));
+  } catch (err) {
+    console.warn('[build] Committee reports fetch failed:', err.message);
+    reportFailures = [`Committee reports: ${err.message}`];
+    // Keep the previous reports rather than blanking the section.
+    if (previousReports && Array.isArray(previousReports.reports)) {
+      reports = previousReports.reports;
+      reportsComplete = previousReports.complete;
+    }
+  }
+
   const output = {
     generatedAt: new Date().toISOString(),
     items,
     debates,
+    reports,
+    reportsComplete,
     sittingStatus,
     committeeEvents,
   };
@@ -128,7 +166,8 @@ async function main() {
   mkdirSync(OUTPUT_DIR, { recursive: true });
   writeFileSync(OUTPUT_PATH, JSON.stringify(output, null, 2) + '\n');
   console.log(
-    `[build] Wrote ${items.length} items, ${debates.length} past debates, ${sittingStatus.length} sitting statuses, ` +
+    `[build] Wrote ${items.length} items, ${debates.length} past debates, ${reports.length} committee reports` +
+    `${reportsComplete ? '' : ' (history incomplete)'}, ${sittingStatus.length} sitting statuses, ` +
     `${committeeEvents.length} committee events to ${OUTPUT_PATH}`
   );
 
@@ -137,7 +176,7 @@ async function main() {
   // held_back signal: don't fail this script (so the data that DID arrive
   // is still committed), but tell the workflow, whose last step then turns
   // the run red so GitHub emails a failure notification.
-  const failedSearches = [...(rawItems.failedSearches || []), ...debateFailures];
+  const failedSearches = [...(rawItems.failedSearches || []), ...debateFailures, ...reportFailures];
   for (const f of failedSearches) console.log(`::warning::Search still failed after retry: ${f}`);
   if (process.env.GITHUB_OUTPUT) {
     appendFileSync(process.env.GITHUB_OUTPUT, `search_failed=${failedSearches.length > 0}\n`);
