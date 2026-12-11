@@ -1084,20 +1084,18 @@ async function fetchSittingStatus() {
 // that rarely contain prose-oriented keywords like "broadband", unlike
 // PQ/WS answer text (confirmed: zero matches across 6 months for every
 // term tried, despite the search mechanism itself working correctly).
-// Scoping by a small curated list of telecoms-adjacent committees instead
-// — the same "curated list, not broad search" approach used for Bills to
-// Watch — surfaces real sessions that keyword search missed entirely.
-// matchesPQRelevance() is then applied within that curated scope, since
-// even a telecoms-adjacent committee's business isn't always
-// telecoms-relevant (e.g. an Online Safety Act evidence session sits in
-// Ofcom's broadcasting remit, not telecoms).
-const PARLIAMENTARY_COMMITTEES = [
-  { id: 135, house: 'Commons' }, // Science, Innovation and Technology Committee
-  { id: 193, house: 'Lords' },   // Science and Technology Committee
-  { id: 170, house: 'Lords' },   // Communications and Digital Committee
-  { id: 365, house: 'Commons' }, // Business and Trade Committee
-];
-
+// So instead of searching, the whole 30-day calendar is downloaded once
+// and matchesPQRelevance() is applied to every committee evidence session
+// and every item of chamber business in it.
+//
+// History: until Dec 2026 committee sessions came only from a curated list
+// of four committees (Commons Science, Innovation and Technology; Lords
+// Science and Technology; Lords Communications and Digital; Commons
+// Business and Trade). Tested against real calendar data for 1 Sept – 11
+// Dec 2026: those four held 30 sessions with zero relevant hits, while all
+// 53 committees' 350 sessions gave exactly 3 hits, all genuine (Scottish
+// Affairs Committee, "Connectivity in Scotland: Digital connectivity") and
+// no false positives — so the curated list was dropped.
 const COMMITTEE_EVENTS_WINDOW_DAYS = 30;
 
 // VERIFICATION STATUS: as of 2026-09-12, this pipeline has only been
@@ -1124,69 +1122,44 @@ function mapCommitteeEventToItem(e) {
     committee: committeeName,
     date:      (e.StartDate || '').slice(0, 10),
     title:     inquiry || committeeName || 'Committee session',
-    context:   (e.SummarisedDetails || '').replace(/\s+/g, ' ').trim(),
+    // SummarisedDetails contains literal "\n" text, not real line breaks.
+    context:   (e.SummarisedDetails || '').replace(/\\n/g, ' ').replace(/\s+/g, ' ').trim(),
     url:       e.Committee && e.Committee.Id
       ? `https://committees.parliament.uk/committee/${e.Committee.Id}/`
       : 'https://committees.parliament.uk/',
   };
 }
 
-// KNOWN GAP: this only ever surfaces Category === 'Oral evidence' events
-// (upcoming scheduled sessions) — it does NOT surface committee report
-// PUBLICATIONS (whatson-api has a separate "Publication of Report"
-// category for that). This is structural, not a curation-list problem:
-// widening PARLIAMENTARY_COMMITTEES would not catch a report release,
-// and narrowing it wouldn't lose any. Confirmed via a real example — a
-// Public Accounts Committee report on Ofcom's broadband regulation
-// (11 Sept 2026) had no corresponding calendar event under either
-// category in this API for its committee, so it wouldn't have surfaced
-// here regardless of whether PAC were curated. PAC was evaluated and
-// deliberately NOT added to PARLIAMENTARY_COMMITTEES on separate
-// grounds: real-data check found 6 unrelated oral evidence sessions/
-// month (HS2, armed forces housing, devolution — PAC's value-for-money
-// remit spans every department) against ~2 relevant sessions across 4
-// months from the current curated list — the same noise-volume problem
-// the curated-list approach exists to avoid. Catching report
-// publications (from any committee, curated or not) would need a
-// separate content type/fetcher — see the "Reports" investigation notes
-// for the Politics tracker.
+// KNOWN GAP: this only ever surfaces upcoming evidence sessions and
+// chamber business — it does NOT surface committee report PUBLICATIONS
+// (whatson-api has a separate "Publication of Report" category, and a
+// real example — a Public Accounts Committee report on Ofcom's broadband
+// regulation, 11 Sept 2026 — had no calendar event at all). Catching
+// report publications would need a separate content type/fetcher — see
+// the "Reports" investigation notes for the Politics tracker.
 async function fetchUpcomingCommitteeEvents() {
   const today = new Date();
   const end = new Date(today);
   end.setDate(end.getDate() + COMMITTEE_EVENTS_WINDOW_DAYS);
   const fmt = d => d.toISOString().slice(0, 10);
-  const startDate = fmt(today);
-  const endDate = fmt(end);
 
-  const results = await Promise.allSettled(
-    PARLIAMENTARY_COMMITTEES.map(({ id }) =>
-      fetch(`${WHATSON_API_BASE}/events/list.json?startDate=${startDate}&endDate=${endDate}&committeeId=${id}`)
-        .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); })
-    )
-  );
+  // One request for the whole calendar (both Houses, all committees).
+  // If it fails, the build script logs it and writes an empty section.
+  const res = await fetch(`${WHATSON_API_BASE}/events/list.json?startDate=${fmt(today)}&endDate=${fmt(end)}`);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const events = (await res.json()).filter(e => !e.CancelledDate);
 
-  const items = [];
-  for (const [i, result] of results.entries()) {
-    if (result.status === 'fulfilled') {
-      for (const e of result.value) {
-        if (e.Category !== 'Oral evidence') continue;
-        items.push(mapCommitteeEventToItem(e));
-      }
-    } else {
-      console.warn(`[DCI] Committee ${PARLIAMENTARY_COMMITTEES[i].id} events fetch failed:`, result.reason);
-    }
-  }
-
-  // Chamber business (both Houses, no committee filter) — added after a
-  // Westminster Hall debate ("4G and 5G licences and mobile service
-  // quality", 8 Dec 2026) was missed because only committee sessions were
-  // fetched. Failures here are logged and skipped, like the committee
-  // fetches above, so one bad request never empties the whole section.
-  try {
-    items.push(...await fetchChamberEvents(startDate, endDate));
-  } catch (err) {
-    console.warn('[DCI] Chamber business fetch failed:', err);
-  }
+  const items = [
+    // Committee evidence sessions, any committee. Category is either
+    // "Oral evidence" or "Oral evidence, Private discussion".
+    ...events
+      .filter(e => (e.Category || '').startsWith('Oral evidence') && e.Committee)
+      .map(mapCommitteeEventToItem),
+    // Chamber business: debates, questions and statements (see below).
+    ...events
+      .filter(e => CHAMBER_TYPES.has(e.Type) && CHAMBER_CATEGORIES.has(e.Category))
+      .map(mapChamberEventToItem),
+  ];
 
   const relevant = items.filter(item => isAlwaysIncludedQuestions(item) || matchesPQRelevance(item));
   relevant.sort((a, b) => a.date.localeCompare(b.date)); // ascending — nearest upcoming first
@@ -1195,9 +1168,9 @@ async function fetchUpcomingCommitteeEvents() {
 
 // ── Chamber business (debates, questions, statements) ─────────────────────────
 //
-// Events from the same whatson-api calendar, fetched for the whole of
-// Parliament (no committeeId) and kept only if they are chamber business
-// in one of the categories below. Relevance is then decided by
+// Events from the same whatson-api calendar download as committee
+// sessions, kept only if they are chamber business in one of the
+// categories below. Relevance is then decided by
 // matchesPQRelevance() on the event's title, same as committee sessions.
 // Bills are deliberately left out (Bills to Watch covers them), as are
 // private meetings, statutory instrument committees and rising times.
@@ -1238,13 +1211,4 @@ function mapChamberEventToItem(e) {
     context:   '',
     url:       `https://whatson.parliament.uk/event/cal${e.Id}`,
   };
-}
-
-async function fetchChamberEvents(startDate, endDate) {
-  const res = await fetch(`${WHATSON_API_BASE}/events/list.json?startDate=${startDate}&endDate=${endDate}`);
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const events = await res.json();
-  return events
-    .filter(e => !e.CancelledDate && CHAMBER_TYPES.has(e.Type) && CHAMBER_CATEGORIES.has(e.Category))
-    .map(mapChamberEventToItem);
 }

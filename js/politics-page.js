@@ -44,13 +44,15 @@ function renderSittingStatus(statuses) {
 }
 
 function renderCommitteeEventHtml(item) {
+  // item.context is deliberately not shown: for committee sessions it only
+  // repeats the House, committee and inquiry already in the title and meta
+  // line. It is still used by the relevance filter in dci-data.js.
   const metaLine = [escapeHtml(item.house), escapeHtml(item.category || 'Committee'), formatDate(item.date), escapeHtml(item.committee)]
     .filter(Boolean).join(' | ');
   return `
     <article class="feed-item">
       <h3 class="${pqHouseClass(item.house)}"><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${escapeHtml(item.title)}</a></h3>
       <p class="feed-item-meta">${metaLine}</p>
-      ${item.context ? `<p>${escapeHtml(item.context)}</p>` : ''}
     </article>`;
 }
 
