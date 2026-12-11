@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:52:22.665Z",
+  "generatedAt": "2026-12-11T23:22:38.907Z",
   "items": [
     {
       "id": "PQ:50208",
@@ -106,17 +106,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48477"
     },
     {
-      "id": "PQ:47951",
+      "id": "PQ:47970",
       "contentType": "question",
       "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Adam Jogee",
-      "memberParty": "Lab",
-      "title": "Sugar: Nutrition",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
       "date": "2026-11-30",
       "dateAnswered": "2026-12-08",
-      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
+      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
     },
     {
       "id": "PQ:48100",
@@ -132,19 +132,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
-      "id": "PQ:47970",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-08",
-      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
-    },
-    {
       "id": "PQ:47967",
       "contentType": "question",
       "house": "Commons",
@@ -156,6 +143,19 @@
       "dateAnswered": "2026-12-03",
       "context": "What role Atlantic Net will play in the protection of undersea energy connections and telecommunications infrastructure.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47967"
+    },
+    {
+      "id": "PQ:47951",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Adam Jogee",
+      "memberParty": "Lab",
+      "title": "Sugar: Nutrition",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
     },
     {
       "id": "PQ:47389",
@@ -184,19 +184,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47056"
     },
     {
-      "id": "PQ:46769",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Communication: National Security",
-      "date": "2026-11-25",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, what assessment he has made of the resilience of UK communications networks against (a) cyber and (b) physical attacks.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
-    },
-    {
       "id": "PQ:HL5872",
       "contentType": "question",
       "house": "Lords",
@@ -223,17 +210,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/HL5871"
     },
     {
-      "id": "PQ:45903",
+      "id": "PQ:46769",
       "contentType": "question",
       "house": "Commons",
       "label": "DCMS",
-      "memberName": "Carla Lockhart",
-      "memberParty": "Ind",
-      "title": "Defence: Northern Ireland",
-      "date": "2026-11-24",
-      "dateAnswered": "2026-12-09",
-      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Communication: National Security",
+      "date": "2026-11-25",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, what assessment he has made of the resilience of UK communications networks against (a) cyber and (b) physical attacks.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
     },
     {
       "id": "WS:HLWS506",
@@ -258,6 +245,19 @@
       "date": "2026-11-24",
       "context": "My hon. Friend the Parliamentary Under-Secretary of State for Victims, Violence Against Women and Girls and International Justice (Alex Davies-Jones) and I are today pleased to…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS497"
+    },
+    {
+      "id": "PQ:45903",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Carla Lockhart",
+      "memberParty": "Ind",
+      "title": "Defence: Northern Ireland",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-12-09",
+      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
     },
     {
       "id": "PQ:45195",
@@ -299,6 +299,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
     },
     {
+      "id": "PQ:44619",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Steve Darling",
+      "memberParty": "LD",
+      "title": "Great Western Main Line: WiFi",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-12-01",
+      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
+    },
+    {
       "id": "PQ:44541",
       "contentType": "question",
       "house": "Commons",
@@ -323,32 +336,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact on (a) future private investment in full-fibre infrastructure and (b) their ability to…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
-    },
-    {
-      "id": "PQ:44619",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Steve Darling",
-      "memberParty": "LD",
-      "title": "Great Western Main Line: WiFi",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-12-01",
-      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
-    },
-    {
-      "id": "PQ:44034",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Rebecca Smith",
-      "memberParty": "Con",
-      "title": "Great Western Railway: WiFi",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
       "id": "WS:HLWS487",
@@ -386,6 +373,19 @@
       "dateAnswered": "2026-12-01",
       "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
+    },
+    {
+      "id": "PQ:44034",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Rebecca Smith",
+      "memberParty": "Con",
+      "title": "Great Western Railway: WiFi",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
       "id": "PQ:HL4778",
@@ -1189,18 +1189,6 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-06-02/HLWS668"
     },
     {
-      "id": "WS:HCWS471",
-      "contentType": "statement",
-      "house": "Commons",
-      "label": "DSIT",
-      "memberName": "Chris Bryant",
-      "memberParty": "Lab",
-      "title": "Digital Inclusion Action Plan – First Steps: An update on Government’s approach to Digital Inclusion",
-      "date": "2025-02-26",
-      "context": "Today, the Government has laid before Parliament the Digital Inclusion Action Plan - First Steps, which includes a call for evidence on the government’s proposed focus areas.It is…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-02-26/HCWS471"
-    },
-    {
       "id": "WS:HLWS466",
       "contentType": "statement",
       "house": "Lords",
@@ -1719,6 +1707,137 @@
       "url": "https://hansard.parliament.uk/Commons/2024-09-11/debates/8C5A9E1A-BA14-4BD5-B86F-C8340893F517/RuralDigitalInfrastructure"
     }
   ],
+  "reports": [
+    {
+      "id": "REP:56103",
+      "contentType": "report",
+      "isResponse": true,
+      "origin": "response",
+      "house": "Commons",
+      "label": "Public Accounts Committee",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Government response: Regulation of water, energy and broadband",
+      "matchTitle": "Treasury minutes",
+      "date": "2026-12-01",
+      "context": "",
+      "url": "https://assets.publishing.service.gov.uk/media/6b06c436c49f083f621bd653/Treasury_Minutes_Nov_2026.pdf#page=12",
+      "parentId": "REP:54964"
+    },
+    {
+      "id": "REP:55828",
+      "contentType": "report",
+      "isResponse": false,
+      "origin": "watched",
+      "house": "Lords",
+      "label": "National Resilience Committee",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Are we ready? Building a culture of resilience",
+      "matchTitle": "Are we ready? Building a culture of resilience",
+      "date": "2026-11-16",
+      "context": "",
+      "url": "https://publications.parliament.uk/pa/ld5902/ldselect/ldresilience/79/7902.htm",
+      "parentId": null
+    },
+    {
+      "id": "REP:54964",
+      "contentType": "report",
+      "isResponse": false,
+      "origin": "auto",
+      "house": "Commons",
+      "label": "Public Accounts Committee",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Regulation of water, energy and broadband",
+      "matchTitle": "Regulation of water, energy and broadband",
+      "date": "2026-09-11",
+      "context": "",
+      "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmpubacc/105/report.html",
+      "parentId": null
+    },
+    {
+      "id": "REP:53200",
+      "contentType": "report",
+      "isResponse": false,
+      "origin": "auto",
+      "house": "Commons",
+      "label": "Science and Technology Committee (Commons)",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Pre-appointment hearing for the Chair of Ofcom",
+      "matchTitle": "Pre-appointment hearing for the Chair of Ofcom",
+      "date": "2026-05-22",
+      "context": "",
+      "url": "https://publications.parliament.uk/pa/cm5902/cmselect/cmsctech/55/report.html",
+      "parentId": null
+    },
+    {
+      "id": "REP:53159",
+      "contentType": "report",
+      "isResponse": false,
+      "origin": "auto",
+      "house": "Lords",
+      "label": "European Affairs Committee",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Scrutiny of International Agreements: Amendments to the EEA EFTA-UK Free Trade Agreement with respect to Mobile Roaming Rates (2026)",
+      "matchTitle": "Scrutiny of International Agreements: Amendments to the EEA EFTA-UK Free Trade Agreement with respect to Mobile Roaming Rates (2026)",
+      "date": "2026-05-20",
+      "context": "",
+      "url": "https://publications.parliament.uk/pa/ld5902/ldselect/ldeuaff/4/402.htm",
+      "parentId": null
+    },
+    {
+      "id": "REP:51863",
+      "contentType": "report",
+      "isResponse": false,
+      "origin": "auto",
+      "house": "Lords",
+      "label": "Secondary Legislation Scrutiny Committee",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Drawn to the special attention of the House: Draft Train Driving Licences and Certificates (Amendment) Regulations 2026; Includes information paragraphs on: Draft National Minimum Wage (Amendment)…",
+      "matchTitle": "Drawn to the special attention of the House: Draft Train Driving Licences and Certificates (Amendment) Regulations 2026; Includes information paragraphs on: Draft National Minimum Wage (Amendment) Regulations 2026, Draft Renewables Obligation (Amendment) Order 2026 and one linked instrument, Draft Sussex and Brighton Combined County Authority Regulations 2026, Draft Statement of Strategic Priorities for Telecommunications, the Management of Radio Spectrum, and Postal Services Pension Protection Fund and Occupational Pension Schemes (Levy Ceiling) Order 2026, Forestry Act 1967 (Consent to Renewable Electricity Development) (England) Regulations 2026, Communications (Television Licensing) (Amendment) Regulations 2026, Criminal Legal Aid (Remuneration) (Amendment) Regulations 2026, Universal Credit and Employment and Support Allowance (Rates of Allowances) (Amendment) Regulations 2026, Financial Services (Designated Consumer Body and Designated Representative Body) Order 2026, Education (Student Fees, Awards, Support and Loan Repayments) (Amendment) Regulations 2026",
+      "date": "2026-02-26",
+      "context": "",
+      "url": "https://publications.parliament.uk/pa/ld5901/ldselect/ldsecleg/266/26602.htm",
+      "parentId": null
+    },
+    {
+      "id": "REP:50834",
+      "contentType": "report",
+      "isResponse": true,
+      "origin": "auto",
+      "house": "Joint",
+      "label": "National Security Strategy (Joint Committee)",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Government response: Subsea telecommunications cables: resilience and crisis preparedness",
+      "matchTitle": "Subsea telecommunications cables: resilience and crisis preparedness",
+      "date": "2025-12-18",
+      "context": "",
+      "url": "https://publications.parliament.uk/pa/jt5901/jtselect/jtnatsec/1574/report.html",
+      "parentId": "REP:49566"
+    },
+    {
+      "id": "REP:49566",
+      "contentType": "report",
+      "isResponse": false,
+      "origin": "auto",
+      "house": "Joint",
+      "label": "National Security Strategy (Joint Committee)",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Subsea telecommunications cables: resilience and crisis preparedness",
+      "matchTitle": "Subsea telecommunications cables: resilience and crisis preparedness",
+      "date": "2025-09-19",
+      "context": "",
+      "url": "https://publications.parliament.uk/pa/jt5901/jtselect/jtnatsec/723/report.html",
+      "parentId": null
+    }
+  ],
+  "reportsComplete": true,
   "sittingStatus": [
     {
       "house": "Commons",
