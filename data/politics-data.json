@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:59:36.217Z",
+  "generatedAt": "2026-12-11T21:02:13.433Z",
   "items": [
     {
       "id": "PQ:50208",
@@ -28,30 +28,56 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50361"
     },
     {
-      "id": "PQ:902521",
+      "id": "PQ:49263",
       "contentType": "question",
       "house": "Commons",
-      "label": "DfT",
-      "memberName": "Sonia Kumar",
-      "memberParty": "Lab",
-      "title": "Bus Services: West Midlands",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
       "date": "2026-12-03",
-      "dateAnswered": "2026-12-10",
-      "context": "What discussions she has had with the West Midlands Combined Authority on the potential impact of the purchase of West Midlands Bus Limited on transport connectivity in the West…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/902521"
+      "dateAnswered": "2026-12-11",
+      "context": "What recent discussions he has had with NATO allies regarding the protection of undersea infrastructure.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49263"
     },
     {
-      "id": "PQ:49041",
+      "id": "PQ:49262",
       "contentType": "question",
       "house": "Commons",
-      "label": "DESNZ",
-      "memberName": "Richard Burgon",
-      "memberParty": "Lab",
-      "title": "Data Centres: Carbon Emissions",
-      "date": "2026-12-02",
-      "dateAnswered": "2026-12-10",
-      "context": "In what way the rollout of hyperscale data centres will be accounted for in the Seventh Carbon Budget.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-02/49041"
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
+      "date": "2026-12-03",
+      "dateAnswered": "2026-12-11",
+      "context": "What major exercises involving the protection of subsea infrastructure have been conducted since July 2024.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49262"
+    },
+    {
+      "id": "PQ:49260",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
+      "date": "2026-12-03",
+      "dateAnswered": "2026-12-11",
+      "context": "What assessment he has made of the adequacy of UK capability to monitor subsea critical national infrastructure.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49260"
+    },
+    {
+      "id": "PQ:49258",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
+      "date": "2026-12-03",
+      "dateAnswered": "2026-12-11",
+      "context": "How many Royal Navy vessels were deployed to protect subsea critical national infrastructure during 2025.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49258"
     },
     {
       "id": "PQ:48590",
@@ -80,17 +106,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48477"
     },
     {
-      "id": "PQ:47951",
+      "id": "PQ:47970",
       "contentType": "question",
       "house": "Commons",
-      "label": "Department of Health and Social Care",
-      "memberName": "Adam Jogee",
-      "memberParty": "Lab",
-      "title": "Sugar: Nutrition",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
       "date": "2026-11-30",
       "dateAnswered": "2026-12-08",
-      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
+      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
     },
     {
       "id": "PQ:48100",
@@ -106,19 +132,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
-      "id": "PQ:47970",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-08",
-      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
-    },
-    {
       "id": "PQ:47967",
       "contentType": "question",
       "house": "Commons",
@@ -130,6 +143,19 @@
       "dateAnswered": "2026-12-03",
       "context": "What role Atlantic Net will play in the protection of undersea energy connections and telecommunications infrastructure.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47967"
+    },
+    {
+      "id": "PQ:47951",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department of Health and Social Care",
+      "memberName": "Adam Jogee",
+      "memberParty": "Lab",
+      "title": "Sugar: Nutrition",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "What assessment she has made of the potential impact on dietary fibre consumption of the classification of naturally occurring sugars in processed fruit and vegetable ingredients…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47951"
     },
     {
       "id": "PQ:47389",
@@ -158,19 +184,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47056"
     },
     {
-      "id": "PQ:46769",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Communication: National Security",
-      "date": "2026-11-25",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, what assessment he has made of the resilience of UK communications networks against (a) cyber and (b) physical attacks.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
-    },
-    {
       "id": "PQ:HL5872",
       "contentType": "question",
       "house": "Lords",
@@ -195,6 +208,19 @@
       "dateAnswered": "2026-12-10",
       "context": "Whether they are testing proposals that would make landlords’ home addresses, email addresses or telephone numbers accessible to (1) tenants, and (2) prospective tenants as part…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/HL5871"
+    },
+    {
+      "id": "PQ:46769",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Communication: National Security",
+      "date": "2026-11-25",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, what assessment he has made of the resilience of UK communications networks against (a) cyber and (b) physical attacks.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
     },
     {
       "id": "WS:HLWS506",
@@ -286,6 +312,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45607"
     },
     {
+      "id": "PQ:45268",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Education",
+      "memberName": "Mr Lee Dillon",
+      "memberParty": "LD",
+      "title": "Schools: Mobile Phones",
+      "date": "2026-11-20",
+      "dateAnswered": "2026-12-02",
+      "context": "What guidance her Department provides to schools on alternative methods of multi-factor authentication for pupils who do not own, or have access to, a suitable mobile phone.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45268"
+    },
+    {
       "id": "PQ:45195",
       "contentType": "question",
       "house": "Commons",
@@ -310,45 +349,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
-    },
-    {
-      "id": "PQ:45268",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Mr Lee Dillon",
-      "memberParty": "LD",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-12-02",
-      "context": "What guidance her Department provides to schools on alternative methods of multi-factor authentication for pupils who do not own, or have access to, a suitable mobile phone.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45268"
-    },
-    {
-      "id": "PQ:45266",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Mr Lee Dillon",
-      "memberParty": "LD",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-12-02",
-      "context": "What guidance her Department provides to schools on enabling pupils to access a) multi-factor authentication, b) account enrolment and c) account recovery services where mobile…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45266"
-    },
-    {
-      "id": "PQ:45173",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Education",
-      "memberName": "Shivani Raja",
-      "memberParty": "Con",
-      "title": "Schools: Mobile Phones",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-12-02",
-      "context": "What exemptions and safeguarding guidance her Department will issue on the use of mobile phone guidance for pupils with special educational needs and disabilities (SEND), medical…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45173"
     },
     {
       "id": "PQ:45069",
@@ -388,19 +388,6 @@
       "dateAnswered": "2026-11-27",
       "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact on (a) future private investment in full-fibre infrastructure and (b) their ability to…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
-    },
-    {
-      "id": "PQ:HL5519",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Cameron of Lochiel",
-      "memberParty": "Con",
-      "title": "Voice over Internet Protocol: Scotland",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-12-02",
-      "context": "How many (1) residential properties, (2) business premises, and (3) public buildings, in Scotland have not migrated from the Public Switched Telephone Network to Voice over…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5519"
     },
     {
       "id": "PQ:44619",
@@ -464,19 +451,6 @@
       "dateAnswered": "2026-12-01",
       "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
-    },
-    {
-      "id": "PQ:HL5202",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Taylor of Warwick",
-      "memberParty": null,
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-11-10",
-      "dateAnswered": "2026-12-02",
-      "context": "What assessment they have made of the cybersecurity risks to sub-sea data cable infrastructure.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/HL5202"
     },
     {
       "id": "WS:HLWS368",
