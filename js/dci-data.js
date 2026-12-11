@@ -126,6 +126,12 @@ const KEYWORDS = [
   // orbit" already covers the legitimate signal without that risk.
   'spectrum auction', 'orbital slot', 'non-geostationary', 'NGSO',
   'direct-to-device', 'D2D', 'low earth orbit',
+  // Added Dec 2026: getting people online is in scope (e.g. the 2 Dec 2026
+  // Westminster Hall debate "Digital exclusion"; DCMS's Digital Inclusion
+  // Action Plan). Tested since July 2024: ~56 + ~47 written questions,
+  // mostly DCMS "Digital Technology: Disadvantaged"; a little GP/NHS
+  // digital-access noise accepted.
+  'digital exclusion', 'digital inclusion',
 ];
 
 // ── Helpers ────────────────────────────────────────────────────────────────────
@@ -960,6 +966,9 @@ const SCHOOLS_CONTEXT = /\b(schools?|pupils?|classrooms?)\b/;
 function matchesPQRelevance(item) {
   let text = (item.title + ' ' + item.context).toLowerCase();
   if (SCHOOLS_CONTEXT.test(text)) text = text.replace(/mobile phones?/g, ' ');
+  // A minister's job title ("Minister for Youth, Gambling, Digital
+  // Inclusion, Civil Society…") isn't a sign the item is about the topic.
+  text = text.replace(/minister (?:for|of)[^.]{0,80}?digital inclusion/g, ' ');
   const tightened = new Set(Object.keys(PQ_TIGHTENED_TERMS));
 
   const freeMatch = KEYWORDS.some(kw => {
@@ -1169,7 +1178,7 @@ async function fetchUpcomingCommitteeEvents() {
       .map(mapChamberEventToItem),
   ];
 
-  const relevant = items.filter(item => isAlwaysIncludedQuestions(item) || matchesPQRelevance(item));
+  const relevant = items.filter(item => isAlwaysIncludedQuestions(item) || matchesEventRelevance(item));
   relevant.sort((a, b) => a.date.localeCompare(b.date)); // ascending — nearest upcoming first
   return relevant;
 }
@@ -1190,6 +1199,24 @@ const CHAMBER_CATEGORIES = new Set([
   'Oral questions', 'Urgent question', 'Urgent Question Repeat', 'Private Notice Question',
   'Ministerial statement', 'Statement',
 ]);
+
+// Relevance for debates and committee sessions (upcoming and past): the
+// same filter as Questions/Statements, plus one extra rule — an event with
+// "Ofcom" in its title counts on its own (e.g. "The work of Ofcom", DCMS
+// Committee), unless it is purely about online safety or broadcasting
+// (e.g. "Ofcom's register of categorised services and the Online Safety
+// Act") with no other telecoms term. Questions/Statements deliberately
+// keep the stricter rule (Ofcom plus another telecoms word): tested
+// Sept–Dec 2026, Ofcom alone would add ~40 questions, ~24 of them online
+// safety/broadcasting.
+const ONLINE_SAFETY_OR_BROADCASTING = /online safety|social media|categorised services|harmful content|illegal content|age verification|age assurance|video-sharing|\bbbc\b|broadcast|channel 4|\bs4c\b|television|\btv\b|\bradio\b|public service media/;
+
+function matchesEventRelevance(item) {
+  if (matchesPQRelevance(item)) return true;
+  if (!/ofcom/i.test(item.title)) return false;
+  const text = (item.title + ' ' + item.context).toLowerCase();
+  return !ONLINE_SAFETY_OR_BROADCASTING.test(text);
+}
 
 // Departmental oral questions for the departments that hold telecoms
 // policy are always shown, whatever their title — the calendar only gives
