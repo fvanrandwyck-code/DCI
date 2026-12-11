@@ -1,8 +1,8 @@
 // ── State ──────────────────────────────────────────────────────────────────────
 
 const PQ_PAGE_SIZE = 20;
-let visibleItems  = [];  // full merged pool (questions + statements), append-only
-let activeFilter  = 'all'; // 'all' | 'question' | 'statement'
+let visibleItems  = [];  // full merged pool (questions + statements + past debates), append-only
+let activeFilter  = 'all'; // 'all' | 'question' | 'statement' | 'debate'
 let shownCount    = 0;   // position within the CURRENTLY FILTERED view
 
 // Items matching the active content-type filter — the underlying pool
@@ -21,7 +21,9 @@ function getFilteredItems() {
 
 function renderItemHtml(item) {
   const metaLine = buildPoliticsMetaLine(item);
-  const { html: headlineText, className: h3Class } = buildPoliticsHeadline(item);
+  const { html: headlineText, className: headlineClass } = buildPoliticsHeadline(item);
+  // Debates have no single member, so colour the headline by House instead.
+  const h3Class = item.contentType === 'debate' ? pqHouseClass(item.house) : headlineClass;
 
   return `
     <article class="feed-item">
@@ -280,9 +282,11 @@ async function init() {
 
   renderFreshnessLabel(data.generatedAt);
 
-  visibleItems = data.items || [];
+  // Past debates (Hansard) are merged into the same pool, newest first.
+  visibleItems = [...(data.items || []), ...(data.debates || [])]
+    .sort((a, b) => b.date.localeCompare(a.date));
   if (visibleItems.length === 0) {
-    container.innerHTML = '<p class="no-results">No telecoms-relevant parliamentary questions or statements found.</p>';
+    container.innerHTML = '<p class="no-results">No telecoms-relevant parliamentary questions, statements or debates found.</p>';
     shownCount = 0;
     updateLoadMoreButton();
   } else {

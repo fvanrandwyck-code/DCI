@@ -693,9 +693,9 @@ function buildPoliticsHeadline(item) {
 // glance in a merged feed; "Awaiting answer" only applies to questions —
 // statements are made, not answered, and never carry a dateAnswered field.
 function buildPoliticsMetaLine(item) {
-  const typeLabel = item.contentType === 'statement' ? 'Statement' : 'Question';
+  const typeLabel = { statement: 'Statement', debate: 'Debate' }[item.contentType] || 'Question';
   const parts = [escapeHtml(item.house), typeLabel, formatDate(item.date), escapeHtml(item.label)];
-  if (item.contentType !== 'statement' && !item.dateAnswered) parts.push('Awaiting answer');
+  if (item.contentType === 'question' && !item.dateAnswered) parts.push('Awaiting answer');
   return parts.join(' | ');
 }
 
@@ -870,6 +870,101 @@ function fetchWrittenStatementsStreaming(onChunk) {
   ).then(results => results.filter(Boolean)); // resolves to a list of failed searches (empty if none)
 }
 
+// ── Past debates (Hansard) ────────────────────────────────────────────────────
+//
+// Third content type in the Politics feed. Hansard's debate search matches
+// debate TITLES only (multi-word terms must all appear), so it is run once
+// per KEYWORD — ~33 quick requests — and the results merged. Only
+// Westminster Hall and the Commons and Lords chambers are kept (debates,
+// urgent questions, statements and oral-question items); Grand Committee,
+// General Committees and Public Bill Committees are left out. Relevance is
+// matchesEventRelevance(), the same rule as upcoming debates. Confirmed
+// reachable from GitHub-hosted runners (Dec 2026 test).
+const HANSARD_DEBATES_API = 'https://hansard-api.parliament.uk/search/debates.json';
+const HANSARD_SECTIONS = new Set(['Westminster Hall', 'Commons Chamber', 'Lords Chamber']);
+const HANSARD_TAKE = 100;
+
+// Hand-picked exclusions: debates whose titles pass the filter but whose
+// content (checked in Hansard) is not about telecoms. Keyed by Hansard ID.
+const EXCLUDED_DEBATES = new Set([
+  'C5629A1F-A12E-4A76-8417-354107992505', // NHS Trusts: Digital Infrastructure (14 Jul 2026) — NHS IT systems
+  '414002A2-A793-4B39-91BA-E5081EEB32CB', // City Regions: Connectivity (10 Oct 2024) — buses and trains
+]);
+
+// Hansard's own URL slug: each word capitalised, everything but letters and
+// digits removed, e.g. "4G and 5G Licences and Mobile Service Quality" →
+// "4GAnd5GLicencesAndMobileServiceQuality".
+function hansardSlug(title) {
+  return title.split(/\s+/)
+    .map(w => w.charAt(0).toUpperCase() + w.slice(1))
+    .join('')
+    .replace(/[^A-Za-z0-9]/g, '');
+}
+
+function mapDebateToItem(r) {
+  const date = (r.SittingDate || '').slice(0, 10);
+  const title = (r.Title || '').replace(/\s+/g, ' ').trim();
+  return {
+    id:          'DEB:' + r.DebateSectionExtId,
+    contentType: 'debate',
+    house:       r.House,
+    label:       r.DebateSection,  // e.g. "Westminster Hall"
+    memberName:  null,
+    memberParty: null,
+    title,
+    date,
+    context:     '',
+    url:         `https://hansard.parliament.uk/${r.House}/${date}/debates/${r.DebateSectionExtId}/${hansardSlug(title)}`,
+  };
+}
+
+// Returns { items, failedSearches } — items already relevance-filtered and
+// sorted newest first; failedSearches lists keywords whose search failed,
+// so the build script can turn the workflow run red.
+async function fetchPastDebates() {
+  const endDate = new Date().toISOString().slice(0, 10);
+  const byId = new Map();
+  const failedSearches = [];
+
+  for (const kw of KEYWORDS) {
+    const term = /[\s-]/.test(kw) ? `"${kw}"` : kw;
+    try {
+      for (let skip = 0; ; skip += HANSARD_TAKE) {
+        const url = `${HANSARD_DEBATES_API}?queryParameters.searchTerm=${encodeURIComponent(term)}` +
+          `&queryParameters.startDate=${PARLIAMENT_START}&queryParameters.endDate=${endDate}` +
+          `&queryParameters.take=${HANSARD_TAKE}&queryParameters.skip=${skip}`;
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        for (const r of data.Results || []) {
+          if (HANSARD_SECTIONS.has(r.DebateSection) && !EXCLUDED_DEBATES.has(r.DebateSectionExtId)) {
+            byId.set(r.DebateSectionExtId, mapDebateToItem(r));
+          }
+        }
+        if (skip + HANSARD_TAKE >= (data.TotalResultCount || 0)) break;
+      }
+    } catch (err) {
+      console.warn(`[DCI] Hansard debates search "${kw}" failed:`, err);
+      failedSearches.push(`Hansard debates "${kw}": ${err.message}`);
+    }
+  }
+
+  const items = [...byId.values()]
+    .filter(matchesEventRelevance)
+    .sort((a, b) => b.date.localeCompare(a.date));
+
+  // Ask Hansard for each debate's official web link — hansardSlug() is
+  // only a fallback, as Hansard keeps some punctuation (e.g. brackets).
+  await Promise.allSettled(items.map(async item => {
+    const res = await fetch(`https://hansard-api.parliament.uk/search/parlisearchredirect.json?externalId=${item.id.slice(4)}`);
+    if (!res.ok) return;
+    const path = await res.json();
+    if (typeof path === 'string' && path.startsWith('/')) item.url = 'https://hansard.parliament.uk' + path;
+  }));
+
+  return { items, failedSearches };
+}
+
 // PQ-specific relevance filter — NOT used by matchesKeyword() or any
 // gov.uk/Policy tracker source. Several KEYWORDS terms are too broad
 // against Parliament's unscoped full-text search to be useful alone —
@@ -969,6 +1064,18 @@ function matchesPQRelevance(item) {
   // A minister's job title ("Minister for Youth, Gambling, Digital
   // Inclusion, Civil Society…") isn't a sign the item is about the topic.
   text = text.replace(/minister (?:for|of)[^.]{0,80}?digital inclusion/g, ' ');
+  // Non-telecoms uses of telecoms words, found in Hansard debate titles
+  // (Dec 2026 test: ~20 false positives since July 2024, none of them
+  // genuine; no effect on the Questions feed or upcoming calendar):
+  // "Transport/Rail Connectivity", "Foetal Alcohol Spectrum Disorder",
+  // "Mobile Phone Theft", "Mobile Phones and Social Media: Use by Children".
+  if (/\b(transport|rail|railways?|road|roads|ports?|crossings?|bus|buses|aviation|airports?|freight)\b/.test(text)) {
+    text = text.replace(/connectivity/g, ' ');
+  }
+  text = text.replace(/spectrum disorders?/g, ' ');
+  if (/\b(theft|thefts|stolen|robbery|children|social media)\b/.test(text)) {
+    text = text.replace(/mobile (?:phones?|telephones?)/g, ' ');
+  }
   const tightened = new Set(Object.keys(PQ_TIGHTENED_TERMS));
 
   const freeMatch = KEYWORDS.some(kw => {
@@ -1209,7 +1316,7 @@ const CHAMBER_CATEGORIES = new Set([
 // keep the stricter rule (Ofcom plus another telecoms word): tested
 // Sept–Dec 2026, Ofcom alone would add ~40 questions, ~24 of them online
 // safety/broadcasting.
-const ONLINE_SAFETY_OR_BROADCASTING = /online safety|social media|categorised services|harmful content|illegal content|age verification|age assurance|video-sharing|\bbbc\b|broadcast|channel 4|\bs4c\b|television|\btv\b|\bradio\b|public service media/;
+const ONLINE_SAFETY_OR_BROADCASTING = /online safety|social media|impartiality|protection of children|children's codes|categorised services|harmful content|illegal content|age verification|age assurance|video-sharing|\bbbc\b|broadcast|channel 4|\bs4c\b|television|\btv\b|\bradio\b|public service media/;
 
 function matchesEventRelevance(item) {
   if (matchesPQRelevance(item)) return true;

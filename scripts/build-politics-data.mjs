@@ -105,9 +105,22 @@ async function main() {
     console.warn('[build] Committee events fetch failed, writing empty array:', err.message);
   }
 
+  // Past debates from Hansard — stored separately from items so the
+  // homepage's "Latest Questions & Statements" list is unchanged; the
+  // Politics page merges them into its feed behind the "Debates" button.
+  let debates = [];
+  let debateFailures = [];
+  try {
+    ({ items: debates, failedSearches: debateFailures } = await context.fetchPastDebates());
+  } catch (err) {
+    console.warn('[build] Past debates fetch failed, writing empty array:', err.message);
+    debateFailures = [`Hansard debates: ${err.message}`];
+  }
+
   const output = {
     generatedAt: new Date().toISOString(),
     items,
+    debates,
     sittingStatus,
     committeeEvents,
   };
@@ -115,7 +128,7 @@ async function main() {
   mkdirSync(OUTPUT_DIR, { recursive: true });
   writeFileSync(OUTPUT_PATH, JSON.stringify(output, null, 2) + '\n');
   console.log(
-    `[build] Wrote ${items.length} items, ${sittingStatus.length} sitting statuses, ` +
+    `[build] Wrote ${items.length} items, ${debates.length} past debates, ${sittingStatus.length} sitting statuses, ` +
     `${committeeEvents.length} committee events to ${OUTPUT_PATH}`
   );
 
@@ -124,7 +137,7 @@ async function main() {
   // held_back signal: don't fail this script (so the data that DID arrive
   // is still committed), but tell the workflow, whose last step then turns
   // the run red so GitHub emails a failure notification.
-  const failedSearches = rawItems.failedSearches || [];
+  const failedSearches = [...(rawItems.failedSearches || []), ...debateFailures];
   for (const f of failedSearches) console.log(`::warning::Search still failed after retry: ${f}`);
   if (process.env.GITHUB_OUTPUT) {
     appendFileSync(process.env.GITHUB_OUTPUT, `search_failed=${failedSearches.length > 0}\n`);
