@@ -693,13 +693,52 @@ function buildPoliticsMetaLine(item) {
   return parts.join(' | ');
 }
 
+// Builds the API searchTerm for one chunk of KEYWORDS. The Parliament
+// search splits unquoted text into separate words and matches ANY of them,
+// so a phrase like "low earth orbit" or "direct-to-device" would match
+// every question containing "low", "to" or "device" — swamping the 50
+// results with noise, taking ~70s, and getting the whole request blocked
+// by Parliament's Cloudflare bot protection (HTTP 403 on every run from
+// 27 Sept to Dec 2026). Quoting any term with a space or hyphen makes the
+// API match it as an exact phrase instead.
+function buildSearchTerm(chunk) {
+  return encodeURIComponent(
+    chunk.map(term => /[\s-]/.test(term) ? `"${term}"` : term).join(' ')
+  );
+}
+
 async function fetchQuestionChunk(chunk) {
-  const searchTerm = encodeURIComponent(chunk.join(' '));
+  const searchTerm = buildSearchTerm(chunk);
   const url = `${PQ_API_BASE}?searchTerm=${searchTerm}&tabledWhenFrom=${PARLIAMENT_START}&expandMember=true&take=${PQ_TAKE}`;
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const data = await res.json();
   return (data.results || []).map(r => mapQuestionToItem(r.value));
+}
+
+// If a chunk's search is refused (e.g. Parliament's Cloudflare protection
+// returns HTTP 403 for certain keyword combinations — confirmed for
+// "orbital slot" + "D2D" + "low earth orbit" in one search, while any two
+// of them pass), split the chunk in half and search each half, down to
+// single keywords if needed, so one blocked combination never silently
+// drops every keyword in its chunk. Only a single keyword that still fails
+// is reported as a failure.
+async function fetchChunkWithSplitFallback(fetchChunk, chunk, label) {
+  try {
+    return await fetchChunk(chunk);
+  } catch (err) {
+    if (chunk.length < 2) throw err;
+    const mid = Math.ceil(chunk.length / 2);
+    console.warn(`[DCI] ${label} (${chunk.join(', ')}) failed (${err.message}) — retrying as two smaller searches.`);
+    const halves = await Promise.allSettled([
+      fetchChunkWithSplitFallback(fetchChunk, chunk.slice(0, mid), label),
+      fetchChunkWithSplitFallback(fetchChunk, chunk.slice(mid), label),
+    ]);
+    const failed = halves.filter(h => h.status === 'rejected');
+    if (failed.length === halves.length) throw failed[0].reason;
+    for (const h of failed) console.warn(`[DCI] ${label} part fetch failed:`, h.reason);
+    return halves.filter(h => h.status === 'fulfilled').flatMap(h => h.value);
+  }
 }
 
 // Streaming variant: calls onChunk(newItems) as soon as each of the
@@ -719,7 +758,7 @@ function fetchParliamentaryQuestionsStreaming(onChunk) {
 
   return Promise.all(
     chunks.map((chunk, i) =>
-      fetchQuestionChunk(chunk)
+      fetchChunkWithSplitFallback(fetchQuestionChunk, chunk, `PQ chunk ${i}`)
         .then(items => {
           const newItems = [];
           for (const item of items) {
@@ -774,7 +813,7 @@ function mapStatementToItem(v) {
 }
 
 async function fetchStatementChunk(chunk) {
-  const searchTerm = encodeURIComponent(chunk.join(' '));
+  const searchTerm = buildSearchTerm(chunk);
   const url = `${WS_API_BASE}?searchTerm=${searchTerm}&madeWhenFrom=${PARLIAMENT_START}&expandMember=true&take=${PQ_TAKE}`;
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -792,7 +831,7 @@ function fetchWrittenStatementsStreaming(onChunk) {
 
   return Promise.all(
     chunks.map((chunk, i) =>
-      fetchStatementChunk(chunk)
+      fetchChunkWithSplitFallback(fetchStatementChunk, chunk, `WS chunk ${i}`)
         .then(items => {
           const newItems = [];
           for (const item of items) {
