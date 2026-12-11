@@ -9,7 +9,8 @@
 // to both a current and a legacy department (common during gov.uk re-tagging),
 // the current department's tag wins after deduplication.
 //
-// DCMS  group: DCMS (current)  + DSIT (dissolved July 2026)
+// DCMS  group: Department for Digital, Culture, Media and Sport (current)
+//              + DCMS (closed 20 July 2026) + DSIT (closed 2 November 2026)
 // DBIST group: DBIST (current) + DBT  (immediate predecessor)
 // Ofcom group: Ofcom formal publications on gov.uk only
 //              Items from ofcom.org.uk (Cloudflare-blocked) go in manual-entries.js
@@ -23,6 +24,7 @@
 const SOURCES = {
   DCMS: {
     orgs: [
+      { slug: 'department-for-digital-culture-media-and-sport',   tag: 'DCMS',  label: 'DCMS'  },
       { slug: 'department-for-culture-media-and-sport',          tag: 'DCMS',  label: 'DCMS'  },
       { slug: 'department-for-science-innovation-and-technology', tag: 'DSIT',  label: 'DSIT'  },
     ],
@@ -151,6 +153,15 @@ function matchesKeyword(item) {
 
 const PAGE_SIZE = 50;
 
+// Picks which org in the group an item is labelled with: the first org in the
+// group's list that the item is tagged to on gov.uk (falling back to the org
+// whose slug it was fetched from). This makes "current department wins" hold
+// even when the copy from a legacy department arrives on an earlier page.
+function ownerOrg(groupId, fetchedOrg, result) {
+  const tagged = new Set((result.organisations || []).map(o => o.slug));
+  return SOURCES[groupId].orgs.find(o => tagged.has(o.slug)) || fetchedOrg;
+}
+
 // Returns { items, rawCount, total } — rawCount is the number of API results
 // consumed by this page (before the noise-format exclusion), which callers
 // need for pagination offsets; total lets callers detect exhaustion.
@@ -164,11 +175,13 @@ async function fetchOrgSlug(groupId, org, start = 0) {
   const results     = rawResults.filter(r => !EXCLUDED_FORMATS.has(r.format));
   const total       = data.total || 0;
 
-  const items = results.map(r => ({
-    id:        org.tag + ':' + r.link,
-    source:    org.tag,
+  const items = results.map(r => {
+    const owner = ownerOrg(groupId, org, r);
+    return {
+    id:        owner.tag + ':' + r.link,
+    source:    owner.tag,
     group:     groupId,
-    label:     org.label,
+    label:     owner.label,
     rawFormat: r.format || '',
     type:      mapFormat(r.format || ''),
     date:      r.public_timestamp ? r.public_timestamp.slice(0, 10) : '',
@@ -176,7 +189,8 @@ async function fetchOrgSlug(groupId, org, start = 0) {
     context:   r.description || '',
     url:       'https://www.gov.uk' + r.link,
     deadline:  null,
-  }));
+    };
+  });
 
   return { items, rawCount: rawResults.length, total };
 }
@@ -491,10 +505,10 @@ async function fetchOpenConsultationsItems() {
         .then(data => (data.results || [])
           .filter(r => !EXCLUDED_FORMATS.has(r.format))
           .map(r => ({
-            id:        org.tag + ':' + r.link,
-            source:    org.tag,
+            id:        ownerOrg(groupId, org, r).tag + ':' + r.link,
+            source:    ownerOrg(groupId, org, r).tag,
             group:     groupId,
-            label:     org.label,
+            label:     ownerOrg(groupId, org, r).label,
             rawFormat: r.format || format,
             type:      mapFormat(r.format || format),
             date:      r.public_timestamp ? r.public_timestamp.slice(0, 10) : '',
