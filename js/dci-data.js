@@ -950,8 +950,16 @@ const PQ_TIGHTENED_TERMS = {
 // surfaced by a real example before). Fetching full text to close this
 // gap was deliberately ruled out (one extra API call per candidate item)
 // — accepted as a known gap rather than fixed for now.
+// "Mobile phone" is a telecoms signal on its own (PQ_TIGHTENED_TERMS),
+// except in the phones-in-schools policy debate (phone bans, "Mobile Phone
+// Free Schools"), which is education policy, not telecoms. When the text
+// mentions schools, pupils or classrooms, "mobile phone(s)" is ignored and
+// the item must match on something else (e.g. "broadband", "mobile signal").
+const SCHOOLS_CONTEXT = /\b(schools?|pupils?|classrooms?)\b/;
+
 function matchesPQRelevance(item) {
-  const text = (item.title + ' ' + item.context).toLowerCase();
+  let text = (item.title + ' ' + item.context).toLowerCase();
+  if (SCHOOLS_CONTEXT.test(text)) text = text.replace(/mobile phones?/g, ' ');
   const tightened = new Set(Object.keys(PQ_TIGHTENED_TERMS));
 
   const freeMatch = KEYWORDS.some(kw => {
