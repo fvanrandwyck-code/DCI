@@ -1,7 +1,7 @@
 // ── State ──────────────────────────────────────────────────────────────────────
 
 const PQ_PAGE_SIZE = 20;
-let visibleItems  = [];  // full merged pool (questions + statements + past debates + committee reports), append-only
+let visibleItems  = [];  // full merged pool (questions + statements + past debates + committee reports + bills), append-only
 let activeFilter  = 'all'; // 'all' | 'question' | 'statement' | 'debate' | 'report'
 let shownCount    = 0;   // position within the CURRENTLY FILTERED view
 
@@ -22,8 +22,8 @@ function getFilteredItems() {
 function renderItemHtml(item) {
   const metaLine = buildPoliticsMetaLine(item);
   const { html: headlineText, className: headlineClass } = buildPoliticsHeadline(item);
-  // Debates and reports have no single member, so colour the headline by House instead.
-  const h3Class = (item.contentType === 'debate' || item.contentType === 'report')
+  // Debates, reports and bills have no single member, so colour the headline by House instead.
+  const h3Class = (item.contentType === 'debate' || item.contentType === 'report' || item.contentType === 'bill')
     ? pqHouseClass(item.house) : headlineClass;
 
   return `
@@ -283,11 +283,11 @@ async function init() {
 
   renderFreshnessLabel(data.generatedAt);
 
-  // Past debates (Hansard) and committee reports are merged into the same pool, newest first.
-  visibleItems = [...(data.items || []), ...(data.debates || []), ...(data.reports || [])]
+  // Past debates (Hansard), committee reports and bills are merged into the same pool, newest first.
+  visibleItems = [...(data.items || []), ...(data.debates || []), ...(data.reports || []), ...(data.bills || [])]
     .sort((a, b) => b.date.localeCompare(a.date));
   if (visibleItems.length === 0) {
-    container.innerHTML = '<p class="no-results">No telecoms-relevant parliamentary questions, statements, debates or reports found.</p>';
+    container.innerHTML = '<p class="no-results">No telecoms-relevant parliamentary questions, statements, debates, reports or bills found.</p>';
     shownCount = 0;
     updateLoadMoreButton();
   } else {

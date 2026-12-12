@@ -109,7 +109,7 @@ function kindTagHtml(kind) {
 
 function politicsTypeLabel(item) {
   if (item.contentType === 'report') return item.isResponse ? 'Government response' : 'Report';
-  return { statement: 'Statement', debate: 'Debate' }[item.contentType] || 'Question';
+  return { statement: 'Statement', debate: 'Debate', bill: 'Bill introduced' }[item.contentType] || 'Question';
 }
 
 function renderLatestItemHtml(item) {
@@ -126,7 +126,7 @@ function renderLatestItemHtml(item) {
     </article>`;
   }
   const { html: headline, className } = buildPoliticsHeadline(item);
-  const h3Class = (item.contentType === 'debate' || item.contentType === 'report') ? pqHouseClass(item.house) : className;
+  const h3Class = (item.contentType === 'debate' || item.contentType === 'report' || item.contentType === 'bill') ? pqHouseClass(item.house) : className;
   return `
     <article class="feed-item home-item">
       <p class="feed-item-meta">
@@ -249,7 +249,7 @@ async function init() {
   const politicsPromise = fetch(POLITICS_DATA_URL)
     .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); })
     .then(data => {
-      politicsPool = [...(data.items || []), ...(data.debates || []), ...(data.reports || [])];
+      politicsPool = [...(data.items || []), ...(data.debates || []), ...(data.reports || []), ...(data.bills || [])];
       renderComingEvents(data.committeeEvents);
     })
     .catch(err => {

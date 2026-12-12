@@ -34,6 +34,7 @@ const DCI_DATA_PATH = join(REPO_ROOT, 'js', 'dci-data.js');
 const OUTPUT_DIR = join(REPO_ROOT, 'data');
 const OUTPUT_PATH = join(OUTPUT_DIR, 'politics-data.json');
 const MANUAL_REPORTS_PATH = join(REPO_ROOT, 'js', 'manual-reports.js');
+const MANUAL_BILLS_PATH = join(REPO_ROOT, 'js', 'manual-bills.js');
 
 // Conservative floor — real runs during development consistently returned
 // well over 100 raw items across all chunks combined. Anything below this
@@ -62,7 +63,8 @@ async function fetchRawItems(context) {
 
 async function main() {
   const dciDataSource = readFileSync(DCI_DATA_PATH, 'utf8');
-  const context = { fetch, console, MANUAL_ENTRIES: [] };
+  // setTimeout: the Bills fetch waits between retries (fetchBillsJson).
+  const context = { fetch, console, setTimeout, MANUAL_ENTRIES: [] };
   vm.createContext(context);
   vm.runInContext(dciDataSource, context, { filename: 'dci-data.js' });
 
@@ -123,10 +125,12 @@ async function main() {
   // fetchCommitteeReports in dci-data.js). MANUAL_REPORTS is a `const`,
   // so it's read back via the same globalThis shim as build-bills-data.mjs.
   let previousReports = null;
+  let previousBills = null;
   if (existsSync(OUTPUT_PATH)) {
     try {
       const previous = JSON.parse(readFileSync(OUTPUT_PATH, 'utf8'));
       previousReports = { reports: previous.reports, complete: previous.reportsComplete === true };
+      if (Array.isArray(previous.bills)) previousBills = { bills: previous.bills, checkedAt: previous.billsCheckedAt || null };
     } catch (err) {
       console.warn('[build] Could not read previous data file, fetching full report history:', err.message);
     }
@@ -153,12 +157,35 @@ async function main() {
     }
   }
 
+  // Bills introduced — incremental like reports (see fetchIntroducedBills
+  // in dci-data.js): the first run reads every bill once, later runs only
+  // re-check bills updated since the previous run.
+  let bills = previousBills ? previousBills.bills : [];
+  let billsCheckedAt = previousBills ? previousBills.checkedAt : null;
+  let billFailures = [];
+  // Bills to Watch IDs (MANUAL_BILLS is a const: same globalThis shim as above).
+  const billsContext = {};
+  vm.createContext(billsContext);
+  billsContext.globalThis = billsContext;
+  vm.runInContext(readFileSync(MANUAL_BILLS_PATH, 'utf8') + '\nglobalThis.MANUAL_BILLS = MANUAL_BILLS;',
+    billsContext, { filename: 'manual-bills.js' });
+  const watchedBillIds = (billsContext.MANUAL_BILLS || []).map(b => b.billId);
+  try {
+    ({ items: bills, checkedAt: billsCheckedAt, failedSearches: billFailures } =
+      await context.fetchIntroducedBills(previousBills, watchedBillIds));
+  } catch (err) {
+    console.warn('[build] Bills fetch failed, keeping previous bills:', err.message);
+    billFailures = [`Bills: ${err.message}`];
+  }
+
   const output = {
     generatedAt: new Date().toISOString(),
     items,
     debates,
     reports,
     reportsComplete,
+    bills,
+    billsCheckedAt,
     sittingStatus,
     committeeEvents,
   };
@@ -166,7 +193,7 @@ async function main() {
   mkdirSync(OUTPUT_DIR, { recursive: true });
   writeFileSync(OUTPUT_PATH, JSON.stringify(output, null, 2) + '\n');
   console.log(
-    `[build] Wrote ${items.length} items, ${debates.length} past debates, ${reports.length} committee reports` +
+    `[build] Wrote ${items.length} items, ${debates.length} past debates, ${reports.length} committee reports, ${bills.length} bills` +
     `${reportsComplete ? '' : ' (history incomplete)'}, ${sittingStatus.length} sitting statuses, ` +
     `${committeeEvents.length} committee events to ${OUTPUT_PATH}`
   );
@@ -176,7 +203,7 @@ async function main() {
   // held_back signal: don't fail this script (so the data that DID arrive
   // is still committed), but tell the workflow, whose last step then turns
   // the run red so GitHub emails a failure notification.
-  const failedSearches = [...(rawItems.failedSearches || []), ...debateFailures, ...reportFailures];
+  const failedSearches = [...(rawItems.failedSearches || []), ...debateFailures, ...reportFailures, ...billFailures];
   for (const f of failedSearches) console.log(`::warning::Search still failed after retry: ${f}`);
   if (process.env.GITHUB_OUTPUT) {
     appendFileSync(process.env.GITHUB_OUTPUT, `search_failed=${failedSearches.length > 0}\n`);

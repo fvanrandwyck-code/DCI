@@ -253,17 +253,24 @@ hr {
   margin-top: 2.25rem;
 }
 
-.coming-up-heading {
+/* Shared section sub-heading (homepage Coming up; Politics tracker's
+   Sitting Status / Upcoming Debates & Committees / Bills to Watch): small
+   near-black mono capitals over a grey rule, with space above, so each heading
+   reads as the start of a section rather than as another item or tag. */
+.subheading {
   font-family: var(--mono);
   font-weight: 500;
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink);
-  margin: 1.4rem 0 0.2rem;
+  line-height: 1.3;
+  margin: 2.25rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--muted);
 }
 
-.coming-up .section-heading + .coming-up-heading {
+.coming-up .section-heading + .subheading {
   margin-top: 0.4rem;
 }
 

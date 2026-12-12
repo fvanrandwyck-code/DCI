@@ -831,7 +831,7 @@ function buildPoliticsHeadline(item) {
 function buildPoliticsMetaLine(item) {
   const typeLabel = item.contentType === 'report'
     ? (item.isResponse ? 'Government response' : 'Report')
-    : ({ statement: 'Statement', debate: 'Debate' }[item.contentType] || 'Question');
+    : ({ statement: 'Statement', debate: 'Debate', bill: 'Bill introduced' }[item.contentType] || 'Question');
   const parts = [escapeHtml(item.house), typeLabel, formatDate(item.date), escapeHtml(item.label)];
   if (item.contentType === 'question' && !item.dateAnswered) parts.push('Awaiting answer');
   return parts.join(' | ');
@@ -1269,6 +1269,149 @@ async function fetchCommitteeReports(previous, watched) {
     .filter(i => !i.isResponse || !i.parentId || shown.has(i.parentId) || isRelevantReport(i))
     .sort((a, b) => b.date.localeCompare(a.date));
   return { items, complete, failedSearches };
+}
+
+// ── Bills introduced ──────────────────────────────────────────────────────────
+//
+// Fifth content type in the Politics feed: every bill introduced since the
+// start of this Parliament (government and private members') whose short
+// title or long title passes matchesEventRelevance(), shown once as "Bill
+// introduced", dated by its 1st reading. Bills to Watch stays hand-picked
+// (js/manual-bills.js); this only flags new matches so they can be promoted.
+// Tested Dec 2026 on all 600 bills of sessions 39-40: 6 matches, no noise
+// (the Cyber Security and Resilience Bill doesn't match on its title, which
+// is why Bills to Watch remains curated).
+//
+// Every bill in Bills to Watch (js/manual-bills.js) is included too, even
+// if its title doesn't match (e.g. the Cyber Security and Resilience Bill).
+//
+// The Bills API can't filter by session (its SessionId parameter is
+// ignored) and its list has no long titles, so the build runs
+// incrementally: the first run reads every bill's details once; later runs
+// page the list (newest-updated first) only back to the previous run and
+// re-check just those bills, keeping earlier matches.
+const BILLS_API = 'https://bills-api.parliament.uk/api/v1';
+const BILLS_FIRST_SESSION = 39;  // this Parliament's first session (from July 2024)
+const BILL_TYPE_LABELS = { 1: 'Government Bill', 2: "Private Member's Bill", 5: "Private Member's Bill",
+  7: "Private Member's Bill", 8: "Private Member's Bill" };
+
+// Text shown under a bill: its long title in full if short; otherwise only
+// the clause(s) that matched the telecoms filter, with "…" either side
+// (e.g. "…to make provision about gigabit-capable broadband connections in
+// leasehold premises…"); if no clause matched, its first ~200 characters.
+const BILL_TEXT_MAX = 200;
+
+function billSummaryText(longTitle) {
+  if (longTitle.length <= BILL_TEXT_MAX) return longTitle;
+  const clauses = longTitle.replace(/;?\s*and for connected purposes\.?\s*$/i, '')
+    .split(';').map(c => c.trim()).filter(Boolean);
+  const matched = clauses.filter(c => matchesPQRelevance({ title: c, context: '' }));
+  // No leading "…" when the first matched clause is the opening "A Bill to…".
+  if (matched.length) return (matched[0] === clauses[0] ? '' : '…') + matched.join('… …') + '…';
+  return longTitle.slice(0, BILL_TEXT_MAX).replace(/\s+\S*$/, '') + '…';
+}
+
+function billInThisParliament(b) {
+  return (b.includedSessionIds || [b.introducedSessionId]).some(id => id >= BILLS_FIRST_SESSION);
+}
+
+// The Bills API rate-limits bursts (HTTP 429 seen in Dec 2026 testing), so
+// "too many requests" and server errors are retried after a growing wait
+// (honouring Retry-After when given): 2s, 4s, 8s.
+async function fetchBillsJson(url, attempts = 4) {
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(url);
+    if (res.ok) return res.json();
+    const retryable = res.status === 429 || res.status >= 500;
+    if (!retryable || attempt >= attempts) throw new Error(`HTTP ${res.status}`);
+    const retryAfter = Number(res.headers.get('retry-after'));
+    const waitMs = retryAfter > 0 ? Math.min(retryAfter, 30) * 1000 : 1000 * 2 ** attempt;
+    await new Promise(resolve => setTimeout(resolve, waitMs));
+  }
+}
+
+// previous: { bills, checkedAt } from the last data file, or null.
+// watchedIds: bill IDs from Bills to Watch, always included.
+// Returns { items, checkedAt, failedSearches }.
+async function fetchIntroducedBills(previous, watchedIds = []) {
+  const watched = new Set(watchedIds);
+  const startedAt = new Date().toISOString();
+  // Re-check from a day before the last run; no valid last run = full scan.
+  const lastRun = previous && previous.checkedAt ? new Date(previous.checkedAt).getTime() : NaN;
+  const since = Number.isFinite(lastRun) ? new Date(lastRun - 24 * 3600 * 1000).toISOString() : null;
+  const failedSearches = [];
+
+  // 1. Bills updated since the last run (all bills on the first run).
+  const changed = [];
+  for (let skip = 0; skip < 10000; skip += 100) {
+    const page = await fetchBillsJson(`${BILLS_API}/Bills?Take=100&Skip=${skip}&SortOrder=DateUpdatedDescending`);
+    const items = page.items || [];
+    let reachedOld = false;
+    for (const b of items) {
+      if (since && b.lastUpdate && new Date(b.lastUpdate + 'Z') < new Date(since)) { reachedOld = true; break; }
+      if (billInThisParliament(b)) changed.push(b);
+    }
+    if (reachedOld || items.length < 100) break;
+  }
+
+  // 2. Long titles for those bills (plus any Bills to Watch bill not yet
+  // fetched), then the relevance check.
+  const byId = new Map(((previous && previous.bills) || []).map(item => [item.billId, item]));
+  const queued = new Set(changed.map(b => b.billId));
+  for (const id of watched) if (!byId.has(id) && !queued.has(id)) changed.push({ billId: id });
+  const queue = [...changed];
+  const matched = [];
+  await Promise.all(Array.from({ length: 3 }, async () => {
+    while (queue.length) {
+      const b = queue.shift();
+      try {
+        const d = await fetchBillsJson(`${BILLS_API}/Bills/${b.billId}`);
+        const longTitle = (d.longTitle || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+        if (watched.has(d.billId) || matchesEventRelevance({ title: d.shortTitle, context: longTitle })) {
+          matched.push({ b: d, longTitle });
+        } else {
+          byId.delete(b.billId);  // e.g. renamed so it no longer matches
+        }
+      } catch (err) {
+        failedSearches.push(`Bill ${b.billId}: ${err.message}`);
+      }
+    }
+  }));
+
+  // 3. 1st reading date for each match (earliest stage sitting).
+  for (const { b, longTitle } of matched) {
+    let date = byId.get(b.billId)?.date || '';
+    try {
+      const stages = await fetchBillsJson(`${BILLS_API}/Bills/${b.billId}/Stages`);
+      const dates = (stages.items || []).flatMap(st => (st.stageSittings || []).map(x => (x.date || '').slice(0, 10))).filter(Boolean).sort();
+      if (dates.length) date = dates[0];
+    } catch (err) {
+      failedSearches.push(`Bill ${b.billId} stages: ${err.message}`);
+    }
+    byId.set(b.billId, {
+      id:          'BILL:' + b.billId,
+      billId:      b.billId,
+      contentType: 'bill',
+      house:       b.originatingHouse,
+      label:       BILL_TYPE_LABELS[b.billTypeId] || '',
+      memberName:  null,
+      memberParty: null,
+      title:       b.shortTitle,
+      date,
+      context:     billSummaryText(longTitle),
+      longTitle,
+      url:         `https://bills.parliament.uk/bills/${b.billId}`,
+    });
+  }
+
+  // Kept if it still passes the filter (re-checked each run, so filter
+  // changes apply to earlier bills too) or is in Bills to Watch.
+  const items = [...byId.values()]
+    .filter(item => watched.has(item.billId) ||
+      matchesEventRelevance({ title: item.title, context: item.longTitle || '' }))
+    .filter(item => item.date && item.date >= PARLIAMENT_START)
+    .sort((a, b) => b.date.localeCompare(a.date));
+  return { items, checkedAt: failedSearches.length ? (previous?.checkedAt || null) : startedAt, failedSearches };
 }
 
 // PQ-specific relevance filter — NOT used by matchesKeyword() or any
