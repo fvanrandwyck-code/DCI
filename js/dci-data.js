@@ -57,8 +57,11 @@ for (const [groupId, group] of Object.entries(SOURCES)) {
 
 // ── Format → Type label mapping ────────────────────────────────────────────────
 //
-// Maps gov.uk API `format` field values to the nine display labels used
-// across the tracker. Unlisted raw values fall back to the raw value itself.
+// Maps gov.uk API `format` field values to display labels. The first block
+// groups formats into the site's core labels; the second (Dec 2026) covers
+// every other format the tracked departments publish, using gov.uk's own
+// on-page caption where one exists (e.g. "Transparency data", "Collection")
+// and a plain name otherwise. Unlisted raw values fall back to the raw value.
 //
 const FORMAT_LABELS = {
   open_consultation:         'Consultation',
@@ -84,6 +87,35 @@ const FORMAT_LABELS = {
   statistics:                'Statistics',
   national_statistics:       'Statistics',
   statistical_data_set:      'Statistics',
+  closed_consultation:       'Consultation',
+  // gov.uk's own on-page caption
+  transparency:              'Transparency data',
+  document_collection:       'Collection',
+  international_treaty:      'International treaty',
+  case_study:                'Case study',
+  foi_release:               'FOI release',
+  form:                      'Form',
+  impact_assessment:         'Impact assessment',
+  promotional:               'Promotional material',
+  licence_transaction:       'Licence',
+  oral_statement:            'Oral statement to Parliament',
+  written_statement:         'Written statement to Parliament',
+  government_response:       'Government response',
+  authored_article:          'Authored article',
+  regulation:                'Regulation',
+  standard:                  'Standard',
+  // No caption on gov.uk; named after gov.uk's own finders where possible
+  business_finance_support_scheme:  'Business support scheme',
+  algorithmic_transparency_record:  'Algorithmic transparency record',
+  ai_assurance_portfolio_technique: 'AI assurance technique',
+  statutory_instrument:      'Statutory instrument',
+  manual:                    'Manual',
+  manual_section:            'Manual',
+  guide:                     'Guide',
+  answer:                    'Guide',
+  smart_answer:              'Service',
+  transaction:               'Service',
+  local_transaction:         'Service',
 };
 
 function mapFormat(raw) {
@@ -103,6 +135,16 @@ const EXCLUDED_FORMATS = new Set([
   'our_governance',
   'media_enquiries',
   'step_by_step_nav',
+  // Departments' corporate "about" pages (added Dec 2026)
+  'accessible_documents_policy',
+  'complaints_procedure',
+  'personal_information_charter',
+  'publication_scheme',
+  'recruitment',
+  'modern_slavery_statement',
+  'welsh_language_scheme',
+  'equality_and_diversity',
+  'procurement',
 ]);
 
 // Keywords used to filter items for telecoms relevance.
