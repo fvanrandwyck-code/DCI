@@ -191,21 +191,12 @@ hr {
 
 .hero {
   border-bottom: 1px solid var(--hairline);
-  padding-bottom: 2rem;
+  padding-bottom: 1.5rem;
 }
 
 .hero h1 {
   font-size: 2.75rem;
   line-height: 1.08;
-}
-
-.hero .tagline {
-  font-family: var(--serif);
-  font-size: 1.1rem;
-  line-height: 1.75;
-  color: #555;
-  margin-top: 0.85rem;
-  margin-bottom: 0;
 }
 
 /* ── Homepage sections ────────────────────────────────────────────────────── */
@@ -244,6 +235,75 @@ hr {
 .home-item {
   padding-top: 0.75rem;
   padding-bottom: 0.75rem;
+}
+
+/* Homepage two-column layout: "Latest" feed (about two-thirds) beside a
+   "Coming up" column (about one-third). Below 860px it becomes one column
+   with Coming up first, kept compact, so deadlines aren't buried below
+   the feed on a phone. */
+.home-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 2.75rem;
+  align-items: start;
+}
+
+.coming-up .section-heading,
+.home-latest .section-heading {
+  margin-top: 2.25rem;
+}
+
+.coming-up-heading {
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 1.4rem 0 0.2rem;
+}
+
+.coming-up .section-heading + .coming-up-heading {
+  margin-top: 0.4rem;
+}
+
+.coming-up .feed-item h3 {
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.coming-up .deadline-bar {
+  margin-top: 0.5rem;
+}
+
+/* Policy / Politics marker at the start of each Latest item's meta line —
+   same mono chrome as the other tags, boxed so it reads as the item's
+   category; teal for Policy (the site accent), ink for Politics, so it
+   can't be confused with the House colours used on Politics headlines. */
+.kind-tag {
+  border: 1px solid currentColor;
+  padding: 0.05rem 0.35rem;
+  line-height: 1.3;
+}
+
+.kind-policy   { color: var(--teal); }
+.kind-politics { color: var(--ink); }
+
+.home-tracker-links {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+@media (max-width: 860px) {
+  .home-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .coming-up {
+    order: -1;
+  }
 }
 
 /* ── Tracker page ─────────────────────────────────────────────────────────── */
@@ -518,6 +578,11 @@ hr {
     flex-direction: column;
     align-items: stretch;
     gap: 0.3rem;
+  }
+  /* Stacked vertically, the track's flex: 1 would collapse it to zero
+     height, hiding the bar on phones; give it back its own height. */
+  .deadline-bar-track {
+    flex: none;
   }
 }
 

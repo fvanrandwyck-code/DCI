@@ -41,20 +41,33 @@
   <main>
     <section class="hero">
       <h1>Digital Connectivity Insights</h1>
-      <p class="tagline">Built by a former Whitehall Telecoms Policy Official, Digital Connectivity Insights (DCI) tracks UK digital infrastructure policy and politics continuously — what government departments, regulators and parliament are publishing, discussing, and consulting on — for those who need to stay up to date with what is going on in Whitehall and Westminster.</p>
     </section>
 
-    <section class="home-section">
-      <h2 class="section-heading">Policy <span class="section-heading-detail">— Latest Publications from DCMS, DBIST and Ofcom</span></h2>
-      <div id="latest-publications"><p class="no-results">Loading…</p></div>
-      <p><a href="policy.html">View Policy Tracker →</a></p>
-    </section>
+    <div class="home-columns">
+      <section class="home-section home-latest">
+        <h2 class="section-heading">Latest</h2>
+        <div class="source-filters">
+          <button class="active" data-filter="all" onclick="filterLatest('all', this)">All</button>
+          <button data-filter="policy" onclick="filterLatest('policy', this)">Policy</button>
+          <button data-filter="politics" onclick="filterLatest('politics', this)">Politics</button>
+        </div>
+        <div id="latest-feed"><p class="no-results">Loading…</p></div>
+        <div class="load-more-wrap">
+          <button id="load-more-btn" onclick="loadMoreLatest()" style="display:none">Load more</button>
+        </div>
+        <p class="home-tracker-links"><a href="policy.html">View Policy Tracker →</a> <a href="politics.html">View Politics Tracker →</a></p>
+      </section>
 
-    <section class="home-section">
-      <h2 class="section-heading">Politics <span class="section-heading-detail">— Latest Questions & Statements</span></h2>
-      <div id="latest-questions"><p class="no-results">Fetching Parliamentary data — this can take up to 20 seconds…</p></div>
-      <p><a href="politics.html">View Politics Tracker →</a></p>
-    </section>
+      <aside class="home-section coming-up">
+        <h2 class="section-heading">Coming up</h2>
+        <h3 class="coming-up-heading">Open Consultations</h3>
+        <div id="coming-consultations"><p class="no-results">Loading…</p></div>
+        <h3 class="coming-up-heading">Upcoming Debates &amp; Committees</h3>
+        <div id="coming-events"><p class="no-results">Loading…</p></div>
+        <h3 class="coming-up-heading">Bills to Watch</h3>
+        <div id="coming-bills"><p class="no-results">Loading…</p></div>
+      </aside>
+    </div>
 
     <hr>
 
@@ -72,6 +85,7 @@
   </footer>
 
   <script src="js/manual-entries.js"></script>
+  <script src="js/manual-bills.js"></script>
   <script src="js/dci-data.js"></script>
   <script src="js/home-page.js"></script>
 
