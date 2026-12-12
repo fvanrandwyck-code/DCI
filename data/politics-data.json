@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:32:45.308Z",
+  "generatedAt": "2026-12-12T05:16:37.943Z",
   "items": [
     {
       "id": "PQ:50361",
@@ -93,19 +93,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48477"
     },
     {
-      "id": "PQ:47970",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-08",
-      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
-    },
-    {
       "id": "PQ:48100",
       "contentType": "question",
       "house": "Commons",
@@ -117,6 +104,19 @@
       "dateAnswered": "2026-12-03",
       "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
+    },
+    {
+      "id": "PQ:47970",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
     },
     {
       "id": "PQ:47967",
