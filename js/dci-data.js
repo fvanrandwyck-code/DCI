@@ -211,10 +211,42 @@ function formatDate(dateStr) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 }
 
+// WHOLE-WORD MATCHING (Dec 2026) — every keyword check on the site goes
+// through hasTerm(): a keyword or phrase must stand as whole words, plurals
+// allowed ("network"/"networks"), so "mobile" no longer matches inside
+// "automobile", "4G" inside "2.4GHz"/"Go4Growth", or "network" inside
+// "networking". "telecom" also matches "telecommunication(s)", which it
+// matched before as a substring and which isn't a keyword of its own, and
+// "fibre"/"fiber" may end a longer word, so company names like nexfibre and
+// CityFibre still count.
+const TERM_SUFFIXES = { telecom: '(?:s|munications?)?' };
+const TERM_PREFIXES = { fibre: '[a-z]*', fiber: '[a-z]*' };
+const termRegexCache = new Map();
+
+function hasTerm(text, term) {
+  const t = term.toLowerCase();
+  let re = termRegexCache.get(t);
+  if (!re) {
+    const escaped = t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    re = new RegExp(`(?<![a-z0-9])${TERM_PREFIXES[t] || ''}${escaped}${TERM_SUFFIXES[t] || '(?:s|es)?'}(?![a-z0-9])`);
+    termRegexCache.set(t, re);
+  }
+  return re.test(text);
+}
+
+// "Ofcom" on its own doesn't make a Policy item relevant when the item is
+// about online safety or broadcasting (same rule and word list as the
+// Politics tracker's ONLINE_SAFETY_OR_BROADCASTING, defined further down).
+function onlyOfcomOnOnlineSafety(text, matchedKeywords) {
+  return matchedKeywords.length > 0
+    && matchedKeywords.every(k => k.toLowerCase() === 'ofcom')
+    && ONLINE_SAFETY_OR_BROADCASTING.test(text);
+}
+
 // STRICTER FILTER — used for gov.uk business support schemes and for the
-// sources in STRICT_GROUPS. The generic words below don't count on their own,
-// 4G/5G must be whole words, and "mobile" must start a word (not
-// "automobile"). Tested Dec 2026 against 12 months of real items:
+// sources in STRICT_GROUPS. The generic words below don't count on their own
+// (whole-word matching, see hasTerm above, applies everywhere).
+// Tested Dec 2026 against 12 months of real items:
 //   business support schemes — 264 schemes, 15 passed the normal filter, only
 //     the Gigabit Broadband Voucher Scheme and ARTES genuinely telecoms
 //     ("peer networking opportunities", "Go4Growth", ...)
@@ -239,23 +271,13 @@ const GROUP_TEXT_EXCLUSIONS = {
   ],
 };
 
-function matchesStrictKeyword(text) {
-  return KEYWORDS.some(kw => {
-    const k = kw.toLowerCase();
-    if (SCHEME_GENERIC_KEYWORDS.has(k)) return false;
-    if (k === '4g' || k === '5g') return new RegExp(`\\b${k}\\b`).test(text);
-    if (k === 'mobile') return /(^|[^a-z])mobile/.test(text);
-    return text.includes(k);
-  });
-}
-
 function matchesKeyword(item) {
   let text = (item.title + ' ' + item.context).toLowerCase();
   for (const rule of GROUP_TEXT_EXCLUSIONS[item.group] || []) text = rule(text);
-  if (item.rawFormat === 'business_finance_support_scheme' || STRICT_GROUPS.has(item.group)) {
-    return matchesStrictKeyword(text);
-  }
-  return KEYWORDS.some(kw => text.includes(kw.toLowerCase()));
+  const strict = item.rawFormat === 'business_finance_support_scheme' || STRICT_GROUPS.has(item.group);
+  const matched = KEYWORDS.filter(kw =>
+    !(strict && SCHEME_GENERIC_KEYWORDS.has(kw.toLowerCase())) && hasTerm(text, kw));
+  return matched.length > 0 && !onlyOfcomOnOnlineSafety(text, matched);
 }
 
 // ── Fetching ───────────────────────────────────────────────────────────────────
@@ -1366,21 +1388,21 @@ function matchesPQRelevance(item) {
 
   const freeMatch = KEYWORDS.some(kw => {
     const lower = kw.toLowerCase();
-    return !tightened.has(lower) && text.includes(lower);
+    return !tightened.has(lower) && hasTerm(text, lower);
   });
   if (freeMatch) return true;
 
   for (const kw of KEYWORDS) {
     const lower = kw.toLowerCase();
-    if (!tightened.has(lower) || !text.includes(lower)) continue;
+    if (!tightened.has(lower) || !hasTerm(text, lower)) continue;
 
     const compounds = PQ_TIGHTENED_TERMS[lower];
     if (compounds) {
-      if (compounds.some(phrase => text.includes(phrase))) return true;
+      if (compounds.some(phrase => hasTerm(text, phrase))) return true;
     } else {
       const corroborated = KEYWORDS.some(other => {
         const otherLower = other.toLowerCase();
-        return otherLower !== lower && text.includes(otherLower);
+        return otherLower !== lower && hasTerm(text, otherLower);
       });
       if (corroborated) return true;
     }
@@ -1415,14 +1437,14 @@ function matchesUKSARelevance(item) {
 
   const freeMatch = KEYWORDS.some(kw => {
     const lower = kw.toLowerCase();
-    return !tightened.has(lower) && text.includes(lower);
+    return !tightened.has(lower) && hasTerm(text, lower);
   });
   if (freeMatch) return true;
 
   for (const kw of KEYWORDS) {
     const lower = kw.toLowerCase();
-    if (!tightened.has(lower) || !text.includes(lower)) continue;
-    if (UKSA_TIGHTENED_TERMS[lower].some(phrase => text.includes(phrase))) return true;
+    if (!tightened.has(lower) || !hasTerm(text, lower)) continue;
+    if (UKSA_TIGHTENED_TERMS[lower].some(phrase => hasTerm(text, phrase))) return true;
   }
   return false;
 }
