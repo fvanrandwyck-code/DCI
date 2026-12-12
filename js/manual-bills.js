@@ -30,6 +30,10 @@
 const MANUAL_BILLS = [
   {
     billId: 4035,
-    context: 'A DSIT bill establishing new cyber security duties for critical infrastructure operators, data centres, and managed service providers.',
+    context: 'A government bill establishing new cyber security duties for critical infrastructure operators, data centres, and managed service providers.',
+  },
+  {
+    billId: 4331,
+    context: 'An MHCLG bill reforming commonhold and leasehold, including provision about gigabit-capable broadband connections in leasehold premises.',
   },
 ];
