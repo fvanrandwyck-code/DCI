@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:39:12.109Z",
+  "generatedAt": "2026-12-12T15:37:34.999Z",
   "bills": [
     {
       "billId": 4035,
@@ -12,7 +12,7 @@
       "currentStageIndex": 10,
       "nextMilestone": "Sitting scheduled for 14 December 2026.",
       "lastStageActivityDate": "2026-12-07",
-      "lastConfirmedAt": "2026-12-12T02:39:12.109Z",
+      "lastConfirmedAt": "2026-12-12T15:37:34.999Z",
       "stages": [
         {
           "index": 0,
@@ -93,6 +93,98 @@
         },
         {
           "index": 11,
+          "reached": false,
+          "current": false,
+          "house": null,
+          "name": "Royal Assent"
+        }
+      ]
+    },
+    {
+      "billId": 4331,
+      "title": "Commonhold and Leasehold Reform Bill",
+      "url": "https://bills.parliament.uk/bills/4331",
+      "status": "active",
+      "currentHouse": "Commons",
+      "currentStageName": "2nd reading",
+      "currentStageHouse": "Commons",
+      "currentStageIndex": 1,
+      "nextMilestone": "Sitting scheduled for 15 December 2026.",
+      "lastStageActivityDate": "2026-11-19",
+      "lastConfirmedAt": "2026-12-12T15:37:34.999Z",
+      "stages": [
+        {
+          "index": 0,
+          "reached": true,
+          "current": false,
+          "house": "Commons",
+          "name": "1st reading"
+        },
+        {
+          "index": 1,
+          "reached": true,
+          "current": true,
+          "house": "Commons",
+          "name": "2nd reading"
+        },
+        {
+          "index": 2,
+          "reached": false,
+          "current": false,
+          "house": "Commons",
+          "name": "Committee stage"
+        },
+        {
+          "index": 3,
+          "reached": false,
+          "current": false,
+          "house": "Commons",
+          "name": "Report stage"
+        },
+        {
+          "index": 4,
+          "reached": false,
+          "current": false,
+          "house": "Commons",
+          "name": "3rd reading"
+        },
+        {
+          "index": 5,
+          "reached": false,
+          "current": false,
+          "house": "Lords",
+          "name": "1st reading"
+        },
+        {
+          "index": 6,
+          "reached": false,
+          "current": false,
+          "house": "Lords",
+          "name": "2nd reading"
+        },
+        {
+          "index": 7,
+          "reached": false,
+          "current": false,
+          "house": "Lords",
+          "name": "Committee stage"
+        },
+        {
+          "index": 8,
+          "reached": false,
+          "current": false,
+          "house": "Lords",
+          "name": "Report stage"
+        },
+        {
+          "index": 9,
+          "reached": false,
+          "current": false,
+          "house": "Lords",
+          "name": "3rd reading"
+        },
+        {
+          "index": 10,
           "reached": false,
           "current": false,
           "house": null,
