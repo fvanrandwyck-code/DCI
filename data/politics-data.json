@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:16:37.943Z",
+  "generatedAt": "2026-12-12T16:12:03.855Z",
   "items": [
     {
       "id": "PQ:50361",
@@ -93,19 +93,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48477"
     },
     {
-      "id": "PQ:48100",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
-    },
-    {
       "id": "PQ:47970",
       "contentType": "question",
       "house": "Commons",
@@ -117,6 +104,19 @@
       "dateAnswered": "2026-12-08",
       "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
+    },
+    {
+      "id": "PQ:48100",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
       "id": "PQ:47967",
@@ -1785,6 +1785,107 @@
     }
   ],
   "reportsComplete": true,
+  "bills": [
+    {
+      "id": "BILL:4331",
+      "billId": 4331,
+      "contentType": "bill",
+      "house": "Commons",
+      "label": "Government Bill",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Commonhold and Leasehold Reform Bill",
+      "date": "2026-11-19",
+      "context": "…to make provision about gigabit-capable broadband connections in leasehold premises…",
+      "longTitle": "A Bill to make provision about commonhold land; to prohibit the grant or assignment of certain new long residential leases of flats; to amend the Leasehold and Freehold Reform Act 2024 in relation to the prohibition of the grant or assignment of certain long residential leases of houses; to make provision about leasehold enfranchisement and the right to extend a long residential lease; to make provision about ground rent; to make provision about administration charges; to make provision about gigabit-capable broadband connections in leasehold premises; to make provision about advice concerning estate management matters; to make provision about remedies in connection with breach of covenants of long residential leases; to make provision about estate rentcharges and similar sums; and for connected purposes.",
+      "url": "https://bills.parliament.uk/bills/4331"
+    },
+    {
+      "id": "BILL:4311",
+      "billId": 4311,
+      "contentType": "bill",
+      "house": "Commons",
+      "label": "Private Member's Bill",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Utilities (Social Tariff) Bill",
+      "date": "2026-10-21",
+      "context": "A Bill to require utility companies to provide social tariffs for energy, broadband and mobile bills to support customers who are disabled, elderly or on a low income; and for connected purposes.",
+      "longTitle": "A Bill to require utility companies to provide social tariffs for energy, broadband and mobile bills to support customers who are disabled, elderly or on a low income; and for connected purposes.",
+      "url": "https://bills.parliament.uk/bills/4311"
+    },
+    {
+      "id": "BILL:4269",
+      "billId": 4269,
+      "contentType": "bill",
+      "house": "Commons",
+      "label": "Private Member's Bill",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Energy and Digital Infrastructure (Planning) Bill",
+      "date": "2026-07-15",
+      "context": "A Bill to make provision about the planning of new energy and digital infrastructure; and for connected purposes.",
+      "longTitle": "A Bill to make provision about the planning of new energy and digital infrastructure; and for connected purposes.",
+      "url": "https://bills.parliament.uk/bills/4269"
+    },
+    {
+      "id": "BILL:4243",
+      "billId": 4243,
+      "contentType": "bill",
+      "house": "Commons",
+      "label": "Private Member's Bill",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Planning Application Consultations (Mobile Network Operators) Bill",
+      "date": "2026-06-22",
+      "context": "A Bill to make provision for the consultation of mobile network operators in relation to certain planning applications; and for connected purposes.",
+      "longTitle": "A Bill to make provision for the consultation of mobile network operators in relation to certain planning applications; and for connected purposes.",
+      "url": "https://bills.parliament.uk/bills/4243"
+    },
+    {
+      "id": "BILL:4187",
+      "billId": 4187,
+      "contentType": "bill",
+      "house": "Commons",
+      "label": "Private Member's Bill",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Telecommunications (Fixed-term Contracts) Bill",
+      "date": "2026-06-22",
+      "context": "A Bill to prohibit the increasing of charges payable under certain fixed-term telecommunications contracts within the duration of those contracts; and for connected purposes.",
+      "longTitle": "A Bill to prohibit the increasing of charges payable under certain fixed-term telecommunications contracts within the duration of those contracts; and for connected purposes.",
+      "url": "https://bills.parliament.uk/bills/4187"
+    },
+    {
+      "id": "BILL:4035",
+      "billId": 4035,
+      "contentType": "bill",
+      "house": "Commons",
+      "label": "Government Bill",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Cyber Security and Resilience (Network and Information Systems) Bill",
+      "date": "2025-11-12",
+      "context": "A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on in…",
+      "longTitle": "A Bill to Make provision, including provision amending the Network and Information Systems Regulations 2018, about the security and resilience of network and information systems used or relied on in connection with the carrying on of essential activities.",
+      "url": "https://bills.parliament.uk/bills/4035"
+    },
+    {
+      "id": "BILL:3800",
+      "billId": 3800,
+      "contentType": "bill",
+      "house": "Commons",
+      "label": "Private Member's Bill",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Access to Telecommunications Networks Bill",
+      "date": "2024-10-21",
+      "context": "A Bill to require providers of electronic communications networks to grant other such providers access to their apparatus where that is necessary to ensure consistent network coverage…",
+      "longTitle": "A Bill to require providers of electronic communications networks to grant other such providers access to their apparatus where that is necessary to ensure consistent network coverage; to prevent those providers from charging more than the standard market rate for such access; to require the regulator to impose penalties on providers who unreasonably fail to grant such access; to make provision for the purpose of incentivising providers to allow customers of other providers to use their networks where access cannot be granted to their apparatus; and for connected purposes.",
+      "url": "https://bills.parliament.uk/bills/3800"
+    }
+  ],
+  "billsCheckedAt": "2026-12-12T16:11:06.442Z",
   "sittingStatus": [
     {
       "house": "Commons",
