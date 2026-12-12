@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:12:03.855Z",
+  "generatedAt": "2026-12-12T16:35:28.760Z",
   "items": [
     {
       "id": "PQ:50361",
@@ -80,17 +80,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48590"
     },
     {
-      "id": "PQ:48477",
+      "id": "PQ:48100",
       "contentType": "question",
       "house": "Commons",
       "label": "DCMS",
-      "memberName": "Jess Asato",
-      "memberParty": "Lab",
-      "title": "Internet: Crime",
-      "date": "2026-12-01",
-      "dateAnswered": "2026-12-09",
-      "context": "Culture, Media and Sport, what steps she is taking with Ofcom to tackle the prevalence of Com Networks on social media and gaming platforms.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48477"
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
       "id": "PQ:47970",
@@ -104,19 +104,6 @@
       "dateAnswered": "2026-12-08",
       "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
-    },
-    {
-      "id": "PQ:48100",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
       "id": "PQ:47967",
@@ -158,30 +145,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
     },
     {
-      "id": "WS:HLWS506",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "Home Office",
-      "memberName": "Lord Hanson of Flint",
-      "memberParty": "Lab",
-      "title": "Domestic Abuse Protection Notices and Domestic Abuse Protection Orders Rollout  ",
-      "date": "2026-11-24",
-      "context": "My hon. Friend the Parliamentary Under-Secretary of State for Safeguarding and Violence Against Women and Girls (Satvir Kaur) has today made the following Written Ministerial…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HLWS506"
-    },
-    {
-      "id": "WS:HCWS497",
-      "contentType": "statement",
-      "house": "Commons",
-      "label": "Home Office",
-      "memberName": "Satvir Kaur",
-      "memberParty": "Lab",
-      "title": "Domestic Abuse Protection Notices and Domestic Abuse Protection Orders Rollout  ",
-      "date": "2026-11-24",
-      "context": "My hon. Friend the Parliamentary Under-Secretary of State for Victims, Violence Against Women and Girls and International Justice (Alex Davies-Jones) and I are today pleased to…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-24/HCWS497"
-    },
-    {
       "id": "PQ:45903",
       "contentType": "question",
       "house": "Commons",
@@ -193,6 +156,123 @@
       "dateAnswered": "2026-12-09",
       "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
+    },
+    {
+      "id": "PQ:46225",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Seema Malhotra",
+      "memberParty": "Lab",
+      "title": "Television: Feltham and Heston",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, what number of households in Feltham and Heston used digital terrestrial television in the calendar year 2025.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46225"
+    },
+    {
+      "id": "PQ:45774",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Julia Buckley",
+      "memberParty": "Lab",
+      "title": "Internet: Television",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-07",
+      "context": "Culture, Media and Sport, what assessment her Department has made of the resilience of internet-delivered television compared with digital terrestrial television in rural areas…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45774"
+    },
+    {
+      "id": "PQ:45582",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Luke Akehurst",
+      "memberParty": "Lab",
+      "title": "Emergencies: Communication",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, whether digital terrestrial television is included in plans for emergency public communications in the event of a widespread loss of internet…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45582"
+    },
+    {
+      "id": "PQ:45581",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Luke Akehurst",
+      "memberParty": "Lab",
+      "title": "Emergencies: Communication",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, what the role is of digital terrestrial television in communicating with the public during a major cyber incident affecting internet services.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45581"
+    },
+    {
+      "id": "PQ:45779",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Julia Buckley",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, whether her Department has carried out a rural proofing assessment of the options for the future of television distribution set out in the Green Paper…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45779"
+    },
+    {
+      "id": "PQ:45776",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Julia Buckley",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-03",
+      "context": "Culture, Media and Sport, what assessment her Department has made of the potential merits of maintaining digital terrestrial television until 2044 for (a) older people and (b)…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45776"
+    },
+    {
+      "id": "PQ:45777",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Julia Buckley",
+      "memberParty": "Lab",
+      "title": "Internet: Television",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-01",
+      "context": "Culture, Media and Sport, what financial assessment her Department has made on the potential switch-off of terrestrial television by 2034, and the upfront and ongoing cost…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45777"
+    },
+    {
+      "id": "PQ:45586",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Luke Akehurst",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-01",
+      "context": "Culture, Media and Sport, if she will publish an assessment of the national resilience implications of ending digital terrestrial television before taking a decision on TV…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45586"
+    },
+    {
+      "id": "PQ:45775",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Julia Buckley",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Radio",
+      "date": "2026-11-23",
+      "dateAnswered": "2026-12-01",
+      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact of ending digital terrestrial television on the cost and viability of the radio…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-23/45775"
     },
     {
       "id": "PQ:45195",
@@ -247,6 +327,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
     },
     {
+      "id": "PQ:44415",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Caroline Voaden",
+      "memberParty": "LD",
+      "title": "Great Western Main Line: WiFi",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-11-25",
+      "context": "Whether the satellite connective technology that is set to be installed on Great Western Railways is the Formula-1 derived hybrid Wi-Fi system that was recently trialled in…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44415"
+    },
+    {
       "id": "PQ:44541",
       "contentType": "question",
       "house": "Commons",
@@ -273,21 +366,9 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
     },
     {
-      "id": "WS:HLWS487",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "Home Office",
-      "memberName": "Lord Hanson of Flint",
-      "memberParty": "Lab",
-      "title": "Telecommunications Fraud Charter: One Year On",
-      "date": "2026-11-17",
-      "context": "It has been just over a year since the publication of the second Telecommunications Fraud Charter, a landmark agreement between Government and the telecommunications sector to…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HLWS487"
-    },
-    {
       "id": "WS:HCWS478",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "Home Office",
       "memberName": "Dan Jarvis",
       "memberParty": "Lab",
@@ -323,6 +404,45 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
+      "id": "PQ:41882",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Greg Smith",
+      "memberParty": "Con",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-11-10",
+      "dateAnswered": "2026-11-30",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of a 2034 switch-off of digital terrestrial television on national communications resilience; and if…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41882"
+    },
+    {
+      "id": "PQ:41881",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Greg Smith",
+      "memberParty": "Con",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-11-10",
+      "dateAnswered": "2026-11-30",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of a 2034 switch-off of digital terrestrial television on public emergency communications in areas…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41881"
+    },
+    {
+      "id": "PQ:41878",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Greg Smith",
+      "memberParty": "Con",
+      "title": "Digital Broadcasting: Radio",
+      "date": "2026-11-10",
+      "dateAnswered": "2026-11-18",
+      "context": "Culture, Media and Sport, whether the Radio Review will assess the potential impact of a 2034 switch-off of digital terrestrial television on the availability of broadcast radio…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41878"
+    },
+    {
       "id": "PQ:HL4778",
       "contentType": "question",
       "house": "Lords",
@@ -336,6 +456,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/HL4778"
     },
     {
+      "id": "PQ:39775",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Greg Smith",
+      "memberParty": "Con",
+      "title": "Digital Broadcasting: Radio",
+      "date": "2026-11-02",
+      "dateAnswered": "2026-11-06",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact digital terrestrial television switch off in 2034 on terrestrial broadcast radio services in areas…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/39775"
+    },
+    {
       "id": "PQ:38784",
       "contentType": "question",
       "house": "Commons",
@@ -347,6 +480,19 @@
       "dateAnswered": "2026-11-16",
       "context": "Pursuant to the Answer of 19 October 2026 to Question 34158, how much funding was secured for the low earth orbit satellite connectivity on mainline trains programme following the…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-28/38784"
+    },
+    {
+      "id": "PQ:38204",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Mr Andrew Snowden",
+      "memberParty": "Con",
+      "title": "Railways: WiFi",
+      "date": "2026-10-26",
+      "dateAnswered": "2026-11-05",
+      "context": "What recent assessment she has made of the adequacy of WiFi services on government-operated rail services.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-26/38204"
     },
     {
       "id": "PQ:35380",
@@ -375,21 +521,9 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-13/34158"
     },
     {
-      "id": "WS:HLWS368",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Baroness Mackenzie of Sherwood",
-      "memberParty": "Lab",
-      "title": "Continuity of supply of telecommunications services",
-      "date": "2026-10-12",
-      "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Right Honourable Friend the Secretary of State for the Department for Digital,…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HLWS368"
-    },
-    {
       "id": "WS:HCWS358",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "DCMS",
       "memberName": "Lisa Nandy",
       "memberParty": "Lab",
@@ -438,6 +572,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32061"
     },
     {
+      "id": "PQ:32129",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Cabinet Office",
+      "memberName": "Helen Morgan",
+      "memberParty": "LD",
+      "title": "Emergencies: Mobile Phones",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-11-12",
+      "context": "Pursuant to the Answer of 30 September 2026 to Question 22121, how people in mobile signal blackspots would receive emergency alerts through other mechanisms such as \"text or…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32129"
+    },
+    {
+      "id": "PQ:31197",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sarah Champion",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Radio",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-10-19",
+      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact of the closure of Digital Terrestrial Television services on the transmission costs of…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31197"
+    },
+    {
       "id": "PQ:29533",
       "contentType": "question",
       "house": "Commons",
@@ -449,6 +609,45 @@
       "dateAnswered": "2026-10-15",
       "context": "Culture, Media and Sport, what assessment she has made of the potential effectiveness of the commercial rollout in filling remaining coverage gaps once the Shared Rural Network…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29533"
+    },
+    {
+      "id": "PQ:29527",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "James Wild",
+      "memberParty": "Con",
+      "title": "Television: Digital Broadcasting",
+      "date": "2026-09-14",
+      "dateAnswered": "2026-10-15",
+      "context": "Culture, Media and Sport, what public information activity is expected ahead of a Digital Terrestrial Television switch-off decision.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29527"
+    },
+    {
+      "id": "PQ:29526",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "James Wild",
+      "memberParty": "Con",
+      "title": "Television: Digital Broadcasting",
+      "date": "2026-09-14",
+      "dateAnswered": "2026-10-15",
+      "context": "Culture, Media and Sport, what assessment has been made of the potential impact of a 2034 Digital Terrestrial Television switch-off on older and disabled viewers and people living…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29526"
+    },
+    {
+      "id": "PQ:29525",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "James Wild",
+      "memberParty": "Con",
+      "title": "Television: Digital Broadcasting",
+      "date": "2026-09-14",
+      "dateAnswered": "2026-10-15",
+      "context": "Culture, Media and Sport, what conditions must be met before a Digital Terrestrial Television switch-off in 2034 can proceed.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29525"
     },
     {
       "id": "PQ:28544",
@@ -488,6 +687,19 @@
       "dateAnswered": "2026-09-16",
       "context": "Culture, Media and Sport, what proportion of successful Digital Inclusion Innovation Fund grant applicants were located in rural areas.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-07/27447"
+    },
+    {
+      "id": "PQ:27225",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
+      "memberParty": "Con",
+      "title": "Television Channels",
+      "date": "2026-09-04",
+      "dateAnswered": "2026-09-21",
+      "context": "Culture, Media and Sport, what plans she has to maintain the availability of free terrestrial television channels beyond (a) 2029 and (b) 2034; and what assessment she has made of…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-04/27225"
     },
     {
       "id": "PQ:26963",
@@ -633,21 +845,9 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-27/901169"
     },
     {
-      "id": "WS:HLWS254",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "Home Office",
-      "memberName": "Lord Hanson of Flint",
-      "memberParty": "Lab",
-      "title": "Calls for evidence on unauthorised fraud and misuse of telephone numbers",
-      "date": "2026-07-15",
-      "context": "Today the Government is launching two calls for evidence to strengthen the evidence base on two key and evolving fraud threats: unauthorised fraud and misuse of telephone numbers.…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-07-15/HLWS254"
-    },
-    {
       "id": "WS:HCWS251",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "Home Office",
       "memberName": "Dame Angela Eagle",
       "memberParty": "Lab",
@@ -657,21 +857,9 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-07-15/HCWS251"
     },
     {
-      "id": "WS:HLWS235",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "DSIT",
-      "memberName": "Baroness Lloyd of Effra",
-      "memberParty": "Lab",
-      "title": "Strengthening telecoms security through a revised Telecommunications Security Code of Practice",
-      "date": "2026-07-14",
-      "context": "The Government has today issued the Revised Telecommunications Security Code of Practice (‘the Revised Code’), under sections 105E and 105F of the Communications Act 2003.The…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-07-14/HLWS235"
-    },
-    {
       "id": "WS:HCWS229",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "DSIT",
       "memberName": "Kanishka Narayan",
       "memberParty": "Lab",
@@ -679,6 +867,19 @@
       "date": "2026-07-14",
       "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Noble Friend, the Parliamentary Under-Secretary of State for Digital Economy,…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-07-14/HCWS229"
+    },
+    {
+      "id": "PQ:18587",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Dame Chi Onwurah",
+      "memberParty": "Lab",
+      "title": "Freeview Service",
+      "date": "2026-07-14",
+      "dateAnswered": "2026-07-16",
+      "context": "Media and Sport, what assessment she has made of the potential impact of a switch-off of terrestrial television on people's ability to watch television in the UK without a smart…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-14/18587"
     },
     {
       "id": "PQ:17697",
@@ -707,19 +908,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17696"
     },
     {
-      "id": "PQ:16453",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DSIT",
-      "memberName": "Cat Smith",
-      "memberParty": "Lab",
-      "title": "LightAware",
-      "date": "2026-07-07",
-      "dateAnswered": "2026-07-15",
-      "context": "Innovation and Technology, if she will meet with LightAware to discuss digital exclusion for light-sensitive people.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-07/16453"
-    },
-    {
       "id": "PQ:16230",
       "contentType": "question",
       "house": "Commons",
@@ -733,6 +921,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-06/16230"
     },
     {
+      "id": "PQ:15835",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Gordon McKee",
+      "memberParty": "Lab",
+      "title": "Railways: WiFi",
+      "date": "2026-07-03",
+      "dateAnswered": "2026-07-10",
+      "context": "What steps she is taking to help improve the reliability of Wi-Fi on long-distance rail services.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-03/15835"
+    },
+    {
       "id": "PQ:15381",
       "contentType": "question",
       "house": "Commons",
@@ -744,6 +945,32 @@
       "dateAnswered": "2026-07-10",
       "context": "If she will publish a route-by-route timetable for eliminating mobile connectivity blackspots on the rail network.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-02/15381"
+    },
+    {
+      "id": "PQ:13126",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Gavin Williamson",
+      "memberParty": "Con",
+      "title": "Freeview Service",
+      "date": "2026-06-25",
+      "dateAnswered": "2026-07-03",
+      "context": "Media and Sport, what estimate her Department has made of the cost to households on fixed incomes of switching from Freeview to broadband television.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/13126"
+    },
+    {
+      "id": "PQ:13125",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sir Gavin Williamson",
+      "memberParty": "Con",
+      "title": "Freeview Service",
+      "date": "2026-06-25",
+      "dateAnswered": "2026-07-03",
+      "context": "Media and Sport, what assessment her Department has made of the potential impact of ending licenses for digital terrestrial television in 2034 on people who rely on Freeview as…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/13125"
     },
     {
       "id": "PQ:8351",
@@ -785,21 +1012,9 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-08/7891"
     },
     {
-      "id": "WS:HLWS85",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "DSIT",
-      "memberName": "Baroness Lloyd of Effra",
-      "memberParty": "Lab",
-      "title": "Strengthening telecoms security through a revised Telecommunications Security Code of Practice",
-      "date": "2026-06-03",
-      "context": "The UK Telecoms Supply Chain Review 2019 identified the need to establish an enhanced legislative framework for telecoms security. In response, the Government established a…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-06-03/HLWS85"
-    },
-    {
       "id": "WS:HCWS83",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "DSIT",
       "memberName": "Kanishka Narayan",
       "memberParty": "Lab",
@@ -809,21 +1024,35 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-06-03/HCWS83"
     },
     {
-      "id": "WS:HLWS48",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "Home Office",
-      "memberName": "Lord Hanson of Flint",
+      "id": "PQ:5917",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Dame Chi Onwurah",
       "memberParty": "Lab",
-      "title": "Telecoms Fraud Charter: Six-Month Progress Update",
-      "date": "2026-05-20",
-      "context": "The Telecoms Fraud Charter was signed on 5 November 2025 by the 6 major UK mobile networks and 13 business-to-business telecoms companies.This statement provides a six‑month…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-05-20/HLWS48"
+      "title": "London North Eastern Railway: WiFi",
+      "date": "2026-06-02",
+      "dateAnswered": "2026-06-08",
+      "context": "When she expects the wifi on LNER to be improved.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-02/5917"
+    },
+    {
+      "id": "PQ:4286",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Mr Richard Holden",
+      "memberParty": "Con",
+      "title": "TransPennine Express: Catering and WiFi",
+      "date": "2026-05-29",
+      "dateAnswered": "2026-06-08",
+      "context": "What recent funding has been allocated to improve the level of onboard WiFi and catering on TransPennine Express trains.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-29/4286"
     },
     {
       "id": "WS:HCWS47",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "Home Office",
       "memberName": "Dan Jarvis",
       "memberParty": "Lab",
@@ -846,21 +1075,74 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-15/1713"
     },
     {
-      "id": "WS:HLWS1550",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "DSIT",
-      "memberName": "Baroness Lloyd of Effra",
+      "id": "PQ:1294",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Wales Office",
+      "memberName": "Mims Davies",
+      "memberParty": "Con",
+      "title": "Future of TV Distribution Stakeholder Forum: Wales",
+      "date": "2026-05-14",
+      "dateAnswered": "2026-05-19",
+      "context": "What discussions she has had with the Secretary of State for Culture, Media and Sport on the ‘Future of TV Distribution’ stakeholder forum and the potential impact of its decision…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-14/1294"
+    },
+    {
+      "id": "PQ:1358",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Peter Lamb",
       "memberParty": "Lab",
-      "title": "Designation of the Statement of Strategic Priorities for telecommunications, the management of radio spectrum and postal services",
-      "date": "2026-04-27",
-      "context": "I have today designated the government's Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services for the purposes of…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-04-27/HLWS1550"
+      "title": "Television Licences",
+      "date": "2026-05-14",
+      "dateAnswered": "2026-05-18",
+      "context": "Media and Sport, what plans she has to update the current terrestrial TV/Freeview licences following the Consultation on the renewal of digital terrestrial television (DTT)…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-14/1358"
+    },
+    {
+      "id": "PQ:1293",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Mims Davies",
+      "memberParty": "Con",
+      "title": "Future of TV Distribution Stakeholder Forum",
+      "date": "2026-05-14",
+      "dateAnswered": "2026-05-18",
+      "context": "Media and Sport, if she will give an update on the work of the Future of TV Distribution Stakeholder Forum.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-14/1293"
+    },
+    {
+      "id": "PQ:372",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Jerome Mayhew",
+      "memberParty": "Con",
+      "title": "London North Eastern Railway: WiFi",
+      "date": "2026-05-13",
+      "dateAnswered": "2026-05-22",
+      "context": "What steps she is taking to improve wifi on LNER; and what assessment she has made of the adequacy of that wifi performance over the past three years.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-13/372"
+    },
+    {
+      "id": "PQ:366",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Mr Richard Holden",
+      "memberParty": "Con",
+      "title": "Avanti West Coast: Internet",
+      "date": "2026-05-13",
+      "dateAnswered": "2026-05-20",
+      "context": "With reference to the Answer of 28 April 2026 to Question 128563 on Avanti West Coast: Internet, what timetable has been set for (a) the upgrade of onboard Wi-Fi systems across…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-13/366"
     },
     {
       "id": "WS:HCWS1542",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "DSIT",
       "memberName": "Kanishka Narayan",
       "memberParty": "Lab",
@@ -922,6 +1204,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-04-10/125032"
     },
     {
+      "id": "PQ:124175",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "John Lamont",
+      "memberParty": "Con",
+      "title": "Broadband: Digital Broadcasting",
+      "date": "2026-03-26",
+      "dateAnswered": "2026-04-14",
+      "context": "Media and Sport, whether she has made an assessment of the potential merits of providing funding to support households with broadband connectivity costs in a transition from…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-26/124175"
+    },
+    {
       "id": "PQ:123881",
       "contentType": "question",
       "house": "Commons",
@@ -948,21 +1243,87 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123880"
     },
     {
-      "id": "WS:HLWS1442",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "DSIT",
-      "memberName": "Baroness Lloyd of Effra",
-      "memberParty": "Lab",
-      "title": "Mobile and Fixed Telecoms Modernisation Charters and Protocols",
-      "date": "2026-03-24",
-      "context": "The Government has secured agreement yesterday from the telecoms industry to further protect customers and to prevent disruption to critical national infrastructure services…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-03-24/HLWS1442"
+      "id": "PQ:123879",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Martin Wrigley",
+      "memberParty": "LD",
+      "title": "Great Western Railway: South Wales and South West",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-13",
+      "context": "What assessment her Department has made of the effectiveness of the pilot of enhanced onboard Wi-Fi services on Great Western Railway routes in the South West and South Wales.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123879"
+    },
+    {
+      "id": "PQ:123658",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "John Lamont",
+      "memberParty": "Con",
+      "title": "Television: Digital Broadcasting",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-14",
+      "context": "Media and Sport, whether her Department has assessed the extent to which switching off digital terrestrial television could require households to take out broadband subscriptions…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123658"
+    },
+    {
+      "id": "PQ:123657",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "John Lamont",
+      "memberParty": "Con",
+      "title": "Television: Digital Broadcasting",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-14",
+      "context": "Media and Sport, what assessment her Department has made of the adequacy of the reliability of broadband networks, including the frequency and duration of outages, for the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123657"
+    },
+    {
+      "id": "PQ:123656",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "John Lamont",
+      "memberParty": "Con",
+      "title": "Television: Digital Broadcasting",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-14",
+      "context": "Media and Sport, what assessment her Department has made of the potential implications for her policies of the gap between broadband availability and household take-up in the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123656"
+    },
+    {
+      "id": "PQ:123660",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "John Lamont",
+      "memberParty": "Con",
+      "title": "Television: Internet",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-14",
+      "context": "Media and Sport, if she will make an assessment of how universal access to free-to-air television would be guaranteed under any IPTV-only system.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123660"
+    },
+    {
+      "id": "PQ:123659",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "John Lamont",
+      "memberParty": "Con",
+      "title": "Television: Internet",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-14",
+      "context": "Media and Sport, what assessment she has made of the potential impact on household costs of a transition from digital terrestrial television to IPTV, in the context of the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123659"
     },
     {
       "id": "WS:HCWS1437",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "DSIT",
       "memberName": "Kanishka Narayan",
       "memberParty": "Lab",
@@ -970,6 +1331,58 @@
       "date": "2026-03-24",
       "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Noble Friend, the Parliamentary Under-Secretary of State for Digital Economy,…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-03-24/HCWS1437"
+    },
+    {
+      "id": "PQ:121355",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Cat Smith",
+      "memberParty": "Lab",
+      "title": "Television: North West",
+      "date": "2026-03-17",
+      "dateAnswered": "2026-03-23",
+      "context": "Media and Sport, whether decision-making process on the proposed switch off the UK's digital terrestrial television will take into account the impact on low-income households,…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-17/121355"
+    },
+    {
+      "id": "PQ:120364",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Television: Digital Broadcasting",
+      "date": "2026-03-12",
+      "dateAnswered": "2026-03-25",
+      "context": "Media and Sport, what assessment has been made of the role of the UK’s digital terrestrial television network in supporting national resilience and emergency communications.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/120364"
+    },
+    {
+      "id": "PQ:120361",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "BBC: Royal Charters",
+      "date": "2026-03-12",
+      "dateAnswered": "2026-03-23",
+      "context": "Media and Sport, what assessment her Department has made of the role of free to air terrestrial television in supporting the reach and universality of the BBC as part of the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/120361"
+    },
+    {
+      "id": "PQ:120363",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Television: Wales",
+      "date": "2026-03-12",
+      "dateAnswered": "2026-03-19",
+      "context": "Media and Sport, what steps she is taking to ensure that the interests of viewers in Wales, including those in rural communities who rely on terrestrial television, are…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/120363"
     },
     {
       "id": "PQ:119534",
@@ -985,21 +1398,48 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-10/119534"
     },
     {
-      "id": "WS:HLWS1328",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "DSIT",
-      "memberName": "Baroness Lloyd of Effra",
+      "id": "PQ:119714",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Jayne Kirkham",
       "memberParty": "Lab",
-      "title": "Draft Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services",
-      "date": "2026-02-11",
-      "context": "I am today laying before Parliament the government’s draft Statement of Strategic Priorities for telecommunications, the management of radio spectrum, and postal services.Digital…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-02-11/HLWS1328"
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-03-10",
+      "dateAnswered": "2026-03-16",
+      "context": "Media and Sport, whether any decision-making process regarding switching off the UK's digital terrestrial television will take into account the impact on rural areas with poor…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-10/119714"
+    },
+    {
+      "id": "PQ:114559",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Cabinet Office",
+      "memberName": "Luke Akehurst",
+      "memberParty": "Lab",
+      "title": "Emergencies: Public Service Broadcasting",
+      "date": "2026-02-20",
+      "dateAnswered": "2026-03-03",
+      "context": "What comparative assessment he has made of the resilience of a broadcast-based digital terrestrial television platform with an internet-only service during (a) widespread power…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-20/114559"
+    },
+    {
+      "id": "PQ:114560",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Luke Akehurst",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-02-20",
+      "dateAnswered": "2026-03-02",
+      "context": "Media and Sport, what assessment she has made of the potential impact of switching off digital terrestrial television on levels of digital and social exclusion among older people,…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-20/114560"
     },
     {
       "id": "WS:HCWS1325",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "DSIT",
       "memberName": "Kanishka Narayan",
       "memberParty": "Lab",
@@ -1087,6 +1527,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-12-08/98111"
     },
     {
+      "id": "PQ:91462",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Mr Richard Holden",
+      "memberParty": "Con",
+      "title": "Railways: WiFi",
+      "date": "2025-11-17",
+      "dateAnswered": "2025-11-25",
+      "context": "With reference to the Answer of 31 October 2025 to Question HL11224 on Railways: Wifi, if she will publish that analysis.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-17/91462"
+    },
+    {
       "id": "PQ:88463",
       "contentType": "question",
       "house": "Commons",
@@ -1098,6 +1551,19 @@
       "dateAnswered": "2025-11-14",
       "context": "Pursuant to the Answer of 20 October 2025 to Question 79742 on Railways: Mobile Broadband, by what date mainline trains will be fitted with Low Earth Orbit satellite technology.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/88463"
+    },
+    {
+      "id": "PQ:HL11224",
+      "contentType": "question",
+      "house": "Lords",
+      "label": "DfT",
+      "memberName": "Baroness Freeman of Steventon",
+      "memberParty": "XB",
+      "title": "Railways: WiFi",
+      "date": "2025-10-22",
+      "dateAnswered": "2025-10-31",
+      "context": "What assessment they have made of the costs and benefits of different methods of achieving reliable on-board WiFi on trains, including satellite technologies and technologies…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-22/HL11224"
     },
     {
       "id": "WS:HCWS938",
@@ -1126,7 +1592,7 @@
     {
       "id": "WS:HCWS471",
       "contentType": "statement",
-      "house": "Commons",
+      "house": "Commons and Lords",
       "label": "DSIT",
       "memberName": "Chris Bryant",
       "memberParty": "Lab",
@@ -1134,18 +1600,6 @@
       "date": "2025-02-26",
       "context": "Today, the Government has laid before Parliament the Digital Inclusion Action Plan - First Steps, which includes a call for evidence on the government’s proposed focus areas.It is…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-02-26/HCWS471"
-    },
-    {
-      "id": "WS:HLWS466",
-      "contentType": "statement",
-      "house": "Lords",
-      "label": "DSIT",
-      "memberName": "Baroness Jones of Whitchurch",
-      "memberParty": "Lab",
-      "title": "Digital Inclusion Action Plan – First Steps: An update on Government’s approach to Digital Inclusion",
-      "date": "2025-02-26",
-      "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Honourable Friend, the Minister of State for Data Protection and Telecoms, Chris…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-02-26/HLWS466"
     }
   ],
   "debates": [
@@ -1246,18 +1700,6 @@
       "url": "https://hansard.parliament.uk/Lords/2026-07-13/debates/0FDC8A60-F923-4F1C-B8B4-B816412FD6CB/WirelessTelegraphyAct2006(DirectionsToOFCOM)(Revocation)Order2026"
     },
     {
-      "id": "DEB:E2E9E17C-4D4F-4B7B-9E9F-0E98C58FD3F2",
-      "contentType": "debate",
-      "house": "Commons",
-      "label": "Commons Chamber",
-      "memberName": null,
-      "memberParty": null,
-      "title": "Ofcom: Crisis Response Protocol",
-      "date": "2026-07-01",
-      "context": "",
-      "url": "https://hansard.parliament.uk/Commons/2026-07-01/debates/E2E9E17C-4D4F-4B7B-9E9F-0E98C58FD3F2/OfcomCrisisResponseProtocol"
-    },
-    {
       "id": "DEB:3D2A4B9C-1963-4CE8-88A8-5D81423328A6",
       "contentType": "debate",
       "house": "Commons",
@@ -1354,6 +1796,18 @@
       "url": "https://hansard.parliament.uk/Commons/2025-12-04/debates/4B78B768-53DE-4D6F-811B-68C748F036DC/DigitalExclusion"
     },
     {
+      "id": "DEB:7E2AA6C0-769F-49AF-9DD8-31B28A7F51ED",
+      "contentType": "debate",
+      "house": "Commons",
+      "label": "Commons Chamber",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Future of TV Distribution",
+      "date": "2025-11-27",
+      "context": "",
+      "url": "https://hansard.parliament.uk/Commons/2025-11-27/debates/7E2AA6C0-769F-49AF-9DD8-31B28A7F51ED/FutureOfTVDistribution"
+    },
+    {
       "id": "DEB:880AD1B8-5016-4903-BE2F-AE0C34587BEF",
       "contentType": "debate",
       "house": "Lords",
@@ -1400,6 +1854,18 @@
       "date": "2025-09-10",
       "context": "",
       "url": "https://hansard.parliament.uk/Commons/2025-09-10/debates/8B5E8120-FD05-4C77-B047-AC61E355A0FB/DigitalExclusionNaH-EileananAnIar"
+    },
+    {
+      "id": "DEB:D31AA346-23D4-471E-97BC-AAFA0869C22B",
+      "contentType": "debate",
+      "house": "Commons",
+      "label": "Westminster Hall",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Future of Terrestrial Television",
+      "date": "2025-09-04",
+      "context": "",
+      "url": "https://hansard.parliament.uk/Commons/2025-09-04/debates/D31AA346-23D4-471E-97BC-AAFA0869C22B/FutureOfTerrestrialTelevision"
     },
     {
       "id": "DEB:3836370A-24E7-4A92-8B77-623988AD9B8B",
@@ -1739,7 +2205,7 @@
       "id": "REP:51863",
       "contentType": "report",
       "isResponse": false,
-      "origin": "auto",
+      "origin": "watched",
       "house": "Lords",
       "label": "Secondary Legislation Scrutiny Committee",
       "memberName": null,
@@ -1747,7 +2213,7 @@
       "title": "Drawn to the special attention of the House: Draft Train Driving Licences and Certificates (Amendment) Regulations 2026; Includes information paragraphs on: Draft National Minimum Wage (Amendment)…",
       "matchTitle": "Drawn to the special attention of the House: Draft Train Driving Licences and Certificates (Amendment) Regulations 2026; Includes information paragraphs on: Draft National Minimum Wage (Amendment) Regulations 2026, Draft Renewables Obligation (Amendment) Order 2026 and one linked instrument, Draft Sussex and Brighton Combined County Authority Regulations 2026, Draft Statement of Strategic Priorities for Telecommunications, the Management of Radio Spectrum, and Postal Services Pension Protection Fund and Occupational Pension Schemes (Levy Ceiling) Order 2026, Forestry Act 1967 (Consent to Renewable Electricity Development) (England) Regulations 2026, Communications (Television Licensing) (Amendment) Regulations 2026, Criminal Legal Aid (Remuneration) (Amendment) Regulations 2026, Universal Credit and Employment and Support Allowance (Rates of Allowances) (Amendment) Regulations 2026, Financial Services (Designated Consumer Body and Designated Representative Body) Order 2026, Education (Student Fees, Awards, Support and Loan Repayments) (Amendment) Regulations 2026",
       "date": "2026-02-26",
-      "context": "",
+      "context": "…Draft Statement of Strategic Priorities for Telecommunications, the Management of Radio Spectrum, and Postal Services…",
       "url": "https://publications.parliament.uk/pa/ld5901/ldselect/ldsecleg/266/26602.htm",
       "parentId": null
     },
@@ -1885,7 +2351,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-12T16:11:06.442Z",
+  "billsCheckedAt": "2026-12-12T16:35:26.507Z",
   "sittingStatus": [
     {
       "house": "Commons",
