@@ -193,6 +193,13 @@ const KEYWORDS = [
   // mostly DCMS "Digital Technology: Disadvantaged"; a little GP/NHS
   // digital-access noise accepted.
   'digital exclusion', 'digital inclusion',
+  // Added Dec 2026: the future of TV distribution (terrestrial transmission
+  // vs broadband/IPTV, and what it means for spectrum and networks) is in
+  // scope. These phrases count on both trackers, unaffected by the online
+  // safety/broadcasting exclusion. Bare "DTT" deliberately left out (also
+  // means double taxation treaty).
+  'TV distribution', 'television distribution', 'future of TV',
+  'digital terrestrial television', 'terrestrial television', 'IPTV',
 ];
 
 // ── Helpers ────────────────────────────────────────────────────────────────────
@@ -277,13 +284,46 @@ const GROUP_TEXT_EXCLUSIONS = {
   ],
 };
 
+// POLICY PHRASE-ONLY TERMS (Dec 2026): "infrastructure", "network" and
+// "rollout" only count inside a telecoms phrase (e.g. "digital
+// infrastructure", "Shared Rural Network"), using the Politics tracker's
+// tested phrase lists plus phrases the Policy test showed were needed.
+// Built on first use because PQ_TIGHTENED_TERMS is defined further down.
+let policyPhraseTerms = null;
+function getPolicyPhraseTerms() {
+  if (!policyPhraseTerms) {
+    policyPhraseTerms = {
+      infrastructure: [...PQ_TIGHTENED_TERMS.infrastructure,
+        'access to infrastructure', 'undersea infrastructure', 'subsea infrastructure'],
+      network: [...PQ_TIGHTENED_TERMS.network, 'shared rural network', 'emergency services network',
+        'gigabit network', 'open networks', 'network and information systems'],
+      rollout: [],
+    };
+  }
+  return policyPhraseTerms;
+}
+
 function matchesKeyword(item) {
+  if (isHiddenItem(item)) return false;
   let text = (item.title + ' ' + item.context).toLowerCase();
   for (const rule of GROUP_TEXT_EXCLUSIONS[item.group] || []) text = rule(text);
   const strict = item.rawFormat === 'business_finance_support_scheme' || STRICT_GROUPS.has(item.group);
-  const matched = KEYWORDS.filter(kw =>
-    !(strict && SCHEME_GENERIC_KEYWORDS.has(kw.toLowerCase())) && hasTerm(text, kw));
-  return matched.length > 0 && !onlyWeakTermsOnOnlineSafety(text, matched);
+  const phraseTerms = getPolicyPhraseTerms();
+  const matched = KEYWORDS.filter(kw => {
+    const k = kw.toLowerCase();
+    if (strict && SCHEME_GENERIC_KEYWORDS.has(k)) return false;
+    if (phraseTerms[k]) return phraseTerms[k].some(phrase => hasTerm(text, phrase));
+    return hasTerm(text, kw);
+  });
+  if (matched.length === 0) return false;
+  // Outside Ofcom's own feed, "Ofcom" alone doesn't count (e.g. DCMS's
+  // Telegraph Media Group public interest test reports) unless it's in the
+  // headline (e.g. Ofcom chair appointments, letters to Ofcom) — the same
+  // rule the Politics tracker uses for debates. The online safety/
+  // broadcasting exclusion below still applies.
+  if (item.group !== 'Ofcom' && matched.every(k => k.toLowerCase() === 'ofcom')
+      && !hasTerm(item.title.toLowerCase(), 'ofcom')) return false;
+  return !onlyWeakTermsOnOnlineSafety(text, matched);
 }
 
 // ── Fetching ───────────────────────────────────────────────────────────────────
@@ -741,6 +781,17 @@ function mapAnsweringBody(name) {
   return PQ_ANSWERING_BODY_LABELS[name] || name;
 }
 
+// TV distribution phrases get their own search batch: each batch returns
+// only the newest PQ_TAKE results, and the many Freeview/terrestrial TV
+// questions would otherwise crowd out the batch they share (Dec 2026 test:
+// they pushed 11 digital inclusion questions out of the results).
+const TV_DISTRIBUTION_TERMS = ['TV distribution', 'television distribution', 'future of TV',
+  'digital terrestrial television', 'terrestrial television', 'IPTV'];
+function keywordSearchChunks() {
+  const tv = new Set(TV_DISTRIBUTION_TERMS);
+  return [...chunkArray(KEYWORDS.filter(k => !tv.has(k)), PQ_CHUNK_SIZE), TV_DISTRIBUTION_TERMS];
+}
+
 function chunkArray(arr, size) {
   const chunks = [];
   for (let i = 0; i < arr.length; i += size) chunks.push(arr.slice(i, i + size));
@@ -799,7 +850,9 @@ function mapQuestionToItem(v) {
 // the "Awaiting answer" tag, which only applies to questions.
 
 function pqHouseClass(house) {
-  if (house === 'Commons') return 'pq-house-commons';
+  // "Commons and Lords": a statement made in both Houses, shown once and
+  // linking to the Commons version (mergeStatementPairs), so Commons colour.
+  if (house === 'Commons' || house === 'Commons and Lords') return 'pq-house-commons';
   if (house === 'Lords')   return 'pq-house-lords';
   return '';
 }
@@ -904,7 +957,7 @@ async function fetchChunkWithSplitFallback(fetchChunk, chunk, label) {
 // promise that resolves once every chunk has settled (fulfilled or
 // rejected), so the caller can do one final ordering pass.
 function fetchParliamentaryQuestionsStreaming(onChunk) {
-  const chunks = chunkArray(KEYWORDS, PQ_CHUNK_SIZE);
+  const chunks = keywordSearchChunks();
   const seenIds = new Set();
 
   return Promise.all(
@@ -981,7 +1034,7 @@ async function fetchStatementChunk(chunk) {
 // own seenIds, keyed by uin, so it never collides with question ids
 // (prefixed 'PQ:' vs 'WS:').
 function fetchWrittenStatementsStreaming(onChunk) {
-  const chunks = chunkArray(KEYWORDS, PQ_CHUNK_SIZE);
+  const chunks = keywordSearchChunks();
   const seenIds = new Set();
 
   return Promise.all(
@@ -1486,7 +1539,22 @@ const PQ_TIGHTENED_TERMS = {
     'network coverage', 'network infrastructure', 'communications network',
   ],
   ofcom: null, // special case: needs co-occurrence with any OTHER KEYWORDS term
+  // Dec 2026: "rollout" alone let in e.g. "Domestic Abuse Protection Orders
+  // Rollout"; like Ofcom it now needs another telecoms term.
+  rollout: null,
 };
+
+// Terms that don't count as the "other telecoms term" Ofcom or rollout need:
+// bare "network" (e.g. "Com Networks" in an online-crime question, Dec 2026)
+// and the corroboration-only terms themselves.
+const PQ_NOT_CORROBORATING = new Set(['network', 'ofcom', 'rollout']);
+
+// Wi-Fi, mobile signal or satellite connectivity on trains is in scope, but
+// these questions often rely on "rollout" (e.g. "the rollout of improved
+// Wifi on GWR trains"), and "Wi-Fi" isn't a keyword; the rail-context rule
+// below would also strip "connectivity". So they're recognised directly.
+const RAIL_CONTEXT = /\b(trains?|railways?|rail|onboard|on-board)\b/;
+const ON_TRAIN_CONNECTIVITY = /\b(wi-?fi|satellites?|mobile (?:signal|coverage|connectivity|phone signal)|internet access)\b/;
 
 // KNOWN LIMITATION: this only ever sees item.title + item.context, both
 // built from the list endpoint's ~258-char truncated text (see
@@ -1509,6 +1577,7 @@ const SCHOOLS_CONTEXT = /\b(schools?|pupils?|classrooms?)\b/;
 
 function matchesPQRelevance(item) {
   let text = (item.title + ' ' + item.context).toLowerCase();
+  if (RAIL_CONTEXT.test(text) && ON_TRAIN_CONNECTIVITY.test(text)) return true;
   if (SCHOOLS_CONTEXT.test(text)) text = text.replace(/mobile phones?/g, ' ');
   // A minister's job title ("Minister for Youth, Gambling, Digital
   // Inclusion, Civil Society…") isn't a sign the item is about the topic.
@@ -1549,9 +1618,12 @@ function matchesPQRelevance(item) {
     if (compounds) {
       if (compounds.some(phrase => hasTerm(text, phrase))) return true;
     } else {
+      // Ofcom questions about online safety or broadcasting don't count
+      // (same exclusion as debates and committee events).
+      if (lower === 'ofcom' && ONLINE_SAFETY_OR_BROADCASTING.test(text)) continue;
       const corroborated = KEYWORDS.some(other => {
         const otherLower = other.toLowerCase();
-        return otherLower !== lower && hasTerm(text, otherLower);
+        return otherLower !== lower && !PQ_NOT_CORROBORATING.has(otherLower) && hasTerm(text, otherLower);
       });
       if (corroborated) return true;
     }
@@ -1578,6 +1650,10 @@ function matchesPQRelevance(item) {
 const UKSA_TIGHTENED_TERMS = {
   satellite:      PQ_TIGHTENED_TERMS.satellite,
   infrastructure: PQ_TIGHTENED_TERMS.infrastructure,
+  // Dec 2026: same phrase-only rule as the other Policy sources (e.g. "Space
+  // Cluster Network Programme" matched on "network").
+  network:        PQ_TIGHTENED_TERMS.network,
+  rollout:        [],
 };
 
 function matchesUKSARelevance(item) {
@@ -1604,7 +1680,38 @@ function matchesUKSARelevance(item) {
 // Open Consultations, the main Policy feed and its Load More) should use
 // this rather than calling matchesKeyword() directly.
 function matchesItemRelevance(item) {
+  if (isHiddenItem(item)) return false;
   return item.source === 'UKSA' ? matchesUKSARelevance(item) : matchesKeyword(item);
+}
+
+// ── Hidden items ──────────────────────────────────────────────────────────────
+// One-off items hidden by hand on either tracker, by URL: see
+// js/hidden-items.js (HIDDEN_ITEMS). Hansard debates can also be hidden
+// by ID in EXCLUDED_DEBATES.
+let hiddenUrls = null;
+function isHiddenItem(item) {
+  if (!hiddenUrls) {
+    hiddenUrls = new Set((typeof HIDDEN_ITEMS !== 'undefined' ? HIDDEN_ITEMS : []).map(h => h.url));
+  }
+  return hiddenUrls.has(item.url);
+}
+
+// ── Statements made in both Houses ──────────────────────────────────────────
+// A written statement is usually laid in both Houses on the same day with
+// the same title. Show it once: the Commons copy, labelled "Commons and
+// Lords". Pairs are matched on date + title.
+function mergeStatementPairs(items) {
+  const key = i => i.date + '|' + i.title.trim().toLowerCase();
+  const commons = new Map(items
+    .filter(i => i.contentType === 'statement' && i.house === 'Commons')
+    .map(i => [key(i), i]));
+  const lordsWithPair = new Set(items
+    .filter(i => i.contentType === 'statement' && i.house === 'Lords' && commons.has(key(i)))
+    .map(key));
+  return items
+    .filter(i => !(i.contentType === 'statement' && i.house === 'Lords' && lordsWithPair.has(key(i))))
+    .map(i => (i.contentType === 'statement' && i.house === 'Commons' && lordsWithPair.has(key(i)))
+      ? { ...i, house: 'Commons and Lords' } : i);
 }
 
 // ── Parliamentary Business (Sitting Status + Debates & Committees) ─────────────
@@ -1773,7 +1880,7 @@ const CHAMBER_CATEGORIES = new Set([
 // keep the stricter rule (Ofcom plus another telecoms word): tested
 // Sept–Dec 2026, Ofcom alone would add ~40 questions, ~24 of them online
 // safety/broadcasting.
-const ONLINE_SAFETY_OR_BROADCASTING = /online safety|social media|impartiality|protection of children|children's codes|categorised services|harmful content|illegal content|age verification|age assurance|video-sharing|\bbbc\b|broadcast|channel 4|\bs4c\b|television|\btv\b|\bradio\b|public service media/;
+const ONLINE_SAFETY_OR_BROADCASTING = /online safety|social media|impartiality|protection of children|children's codes|categorised services|harmful content|illegal content|age verification|age assurance|video-sharing|\bbbc\b|broadcast|channel 4|\bs4c\b|television|\btv\b|\bradio\b|public service media|newspapers?|media plurality|plurality|public interest test|news publishers?|video-on-demand/;
 
 function matchesEventRelevance(item) {
   if (matchesPQRelevance(item)) return true;

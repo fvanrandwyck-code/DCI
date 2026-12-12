@@ -285,6 +285,7 @@ async function init() {
 
   // Past debates (Hansard), committee reports and bills are merged into the same pool, newest first.
   visibleItems = [...(data.items || []), ...(data.debates || []), ...(data.reports || []), ...(data.bills || [])]
+    .filter(item => !isHiddenItem(item))
     .sort((a, b) => b.date.localeCompare(a.date));
   if (visibleItems.length === 0) {
     container.innerHTML = '<p class="no-results">No telecoms-relevant parliamentary questions, statements, debates, reports or bills found.</p>';

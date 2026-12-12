@@ -34,4 +34,10 @@
 //
 const MANUAL_REPORTS = [
   { publicationId: 55828 }, // Lords National Resilience Committee — Are we ready? Building a culture of resilience (16 Nov 2026)
+  {
+    // Secondary Legislation Scrutiny Committee (26 Feb 2026): its title lists a
+    // dozen instruments; the telecoms one is shown under the headline.
+    publicationId: 51863,
+    context: '…Draft Statement of Strategic Priorities for Telecommunications, the Management of Radio Spectrum, and Postal Services…',
+  },
 ];

@@ -249,7 +249,8 @@ async function init() {
   const politicsPromise = fetch(POLITICS_DATA_URL)
     .then(res => { if (!res.ok) throw new Error(`HTTP ${res.status}`); return res.json(); })
     .then(data => {
-      politicsPool = [...(data.items || []), ...(data.debates || []), ...(data.reports || []), ...(data.bills || [])];
+      politicsPool = [...(data.items || []), ...(data.debates || []), ...(data.reports || []), ...(data.bills || [])]
+        .filter(item => !isHiddenItem(item));
       renderComingEvents(data.committeeEvents);
     })
     .catch(err => {

@@ -35,6 +35,7 @@ const OUTPUT_DIR = join(REPO_ROOT, 'data');
 const OUTPUT_PATH = join(OUTPUT_DIR, 'politics-data.json');
 const MANUAL_REPORTS_PATH = join(REPO_ROOT, 'js', 'manual-reports.js');
 const MANUAL_BILLS_PATH = join(REPO_ROOT, 'js', 'manual-bills.js');
+const HIDDEN_ITEMS_PATH = join(REPO_ROOT, 'js', 'hidden-items.js');
 
 // Conservative floor — real runs during development consistently returned
 // well over 100 raw items across all chunks combined. Anything below this
@@ -66,7 +67,9 @@ async function main() {
   // setTimeout: the Bills fetch waits between retries (fetchBillsJson).
   const context = { fetch, console, setTimeout, MANUAL_ENTRIES: [] };
   vm.createContext(context);
-  vm.runInContext(dciDataSource, context, { filename: 'dci-data.js' });
+  // hidden-items.js first, so dci-data.js's isHiddenItem() sees HIDDEN_ITEMS.
+  vm.runInContext(readFileSync(HIDDEN_ITEMS_PATH, 'utf8') + '\n' + dciDataSource, context, { filename: 'dci-data.js' });
+  const notHidden = item => !context.isHiddenItem(item);
 
   let rawItems = await fetchRawItems(context);
   if (rawItems.length < MIN_RAW_ITEMS) {
@@ -89,9 +92,11 @@ async function main() {
   // dedupe pass, same spirit as the existing streaming functions' own
   // per-call seenIds.
   const seen = new Set();
-  const items = rawItems
+  // Statements laid in both Houses are shown once (mergeStatementPairs).
+  const items = context.mergeStatementPairs(rawItems
     .filter(item => (seen.has(item.id) ? false : (seen.add(item.id), true)))
     .filter(context.matchesPQRelevance)
+    .filter(notHidden))
     .sort((a, b) => b.date.localeCompare(a.date));
 
   let sittingStatus = [];
@@ -181,10 +186,10 @@ async function main() {
   const output = {
     generatedAt: new Date().toISOString(),
     items,
-    debates,
-    reports,
+    debates: debates.filter(notHidden),
+    reports: reports.filter(notHidden),
     reportsComplete,
-    bills,
+    bills: bills.filter(notHidden),
     billsCheckedAt,
     sittingStatus,
     committeeEvents,
