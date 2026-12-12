@@ -234,12 +234,18 @@ function hasTerm(text, term) {
   return re.test(text);
 }
 
-// "Ofcom" on its own doesn't make a Policy item relevant when the item is
-// about online safety or broadcasting (same rule and word list as the
-// Politics tracker's ONLINE_SAFETY_OR_BROADCASTING, defined further down).
-function onlyOfcomOnOnlineSafety(text, matchedKeywords) {
+// "Ofcom" and "network" (alone or together) don't make a Policy item
+// relevant when the item is about online safety or broadcasting, e.g.
+// Ofcom's "Online Safety Act section 128 annual report" or "Proportion of
+// public service broadcaster network hours made outside London". Same word
+// list as the Politics tracker's ONLINE_SAFETY_OR_BROADCASTING (defined
+// further down); on the Politics side "network" already needs a telecoms
+// phrase such as "mobile network" (PQ_TIGHTENED_TERMS).
+const WEAK_ON_ONLINE_SAFETY_OR_BROADCASTING = new Set(['ofcom', 'network']);
+
+function onlyWeakTermsOnOnlineSafety(text, matchedKeywords) {
   return matchedKeywords.length > 0
-    && matchedKeywords.every(k => k.toLowerCase() === 'ofcom')
+    && matchedKeywords.every(k => WEAK_ON_ONLINE_SAFETY_OR_BROADCASTING.has(k.toLowerCase()))
     && ONLINE_SAFETY_OR_BROADCASTING.test(text);
 }
 
@@ -277,7 +283,7 @@ function matchesKeyword(item) {
   const strict = item.rawFormat === 'business_finance_support_scheme' || STRICT_GROUPS.has(item.group);
   const matched = KEYWORDS.filter(kw =>
     !(strict && SCHEME_GENERIC_KEYWORDS.has(kw.toLowerCase())) && hasTerm(text, kw));
-  return matched.length > 0 && !onlyOfcomOnOnlineSafety(text, matched);
+  return matched.length > 0 && !onlyWeakTermsOnOnlineSafety(text, matched);
 }
 
 // ── Fetching ───────────────────────────────────────────────────────────────────
