@@ -192,8 +192,25 @@ function formatDate(dateStr) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 }
 
+// gov.uk business support schemes (DBIST's "Business support scheme" type)
+// mostly matched on "network" in the business-networking sense ("peer
+// networking opportunities"), plus "infrastructure" and "4G" inside
+// "Go4Growth". Tested Dec 2026 against all 264 schemes: 15 passed, only the
+// Gigabit Broadband Voucher Scheme and ARTES genuinely telecoms. So for this
+// type, the generic words below don't count on their own, and 4G/5G must be
+// whole words.
+const SCHEME_GENERIC_KEYWORDS = new Set(['network', 'infrastructure', 'connectivity', 'coverage', 'rollout']);
+
 function matchesKeyword(item) {
   const text = (item.title + ' ' + item.context).toLowerCase();
+  if (item.rawFormat === 'business_finance_support_scheme') {
+    return KEYWORDS.some(kw => {
+      const k = kw.toLowerCase();
+      if (SCHEME_GENERIC_KEYWORDS.has(k)) return false;
+      if (k === '4g' || k === '5g') return new RegExp(`\\b${k}\\b`).test(text);
+      return text.includes(k);
+    });
+  }
   return KEYWORDS.some(kw => text.includes(kw.toLowerCase()));
 }
 
