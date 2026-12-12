@@ -87,9 +87,11 @@ function setLoadMoreStatus(msg) {
   if (el) el.textContent = msg;
 }
 
-function isAllExhausted() {
+// source: 'all' or a SOURCES group id — true when there's nothing older to fetch.
+function isAllExhausted(source = 'all') {
   if (!paginationState) return true;
   for (const [groupId, group] of Object.entries(SOURCES)) {
+    if (source !== 'all' && groupId !== source) continue;
     for (const org of group.orgs) {
       if (!paginationState.exhaustedKeys.has(`${groupId}:${org.slug}`)) return false;
     }
@@ -120,7 +122,8 @@ async function loadMore() {
   if (btn) { btn.disabled = true; btn.textContent = 'Loading…'; }
   setLoadMoreStatus('');
 
-  const { newItems, allExhausted } = await fetchMoreItems(paginationState, seenUrls);
+  const onlyGroup = activeSource === 'all' ? null : activeSource;
+  const { newItems, allExhausted } = await fetchMoreItems(paginationState, seenUrls, onlyGroup);
 
   // Merge into allItems and re-sort (new items are always older, but inter-org
   // ordering within the batch may vary, so re-sort the full list).
@@ -148,13 +151,39 @@ async function loadMore() {
 
 // ── Filter button handler ──────────────────────────────────────────────────────
 
-function filterFeed(source, buttonEl) {
+// When one source is selected and shows fewer than FILTER_MIN_ITEMS, fetch
+// further back for that source automatically, until it reaches
+// FILTER_AUTO_MONTHS back (FILTER_AUTO_PAGES is only a safety stop).
+// Low-volume telecoms sources inside busy departments need this: MHCLG
+// publishes ~200 items a month but only a few telecoms items a year, so
+// reaching 12 months back takes ~36 pages (~6-7 seconds, first click only).
+const FILTER_MIN_ITEMS   = 5;
+const FILTER_AUTO_MONTHS = 12;
+const FILTER_AUTO_PAGES  = 60;
+
+function oldestFetchedDate(source) {
+  return allItems.filter(i => i.group === source && i.date).reduce((min, i) => (!min || i.date < min ? i.date : min), '');
+}
+
+async function filterFeed(source, buttonEl) {
   activeSource = source;
   document.querySelectorAll('.source-filters button').forEach(btn => {
     btn.classList.toggle('active', btn === buttonEl);
   });
   renderFeed();
-  updateLoadMoreButton(isAllExhausted());
+  updateLoadMoreButton(isAllExhausted(source));
+
+  const cutoff = new Date();
+  cutoff.setMonth(cutoff.getMonth() - FILTER_AUTO_MONTHS);
+  const cutoffDate = cutoff.toISOString().slice(0, 10);
+
+  for (let page = 0; page < FILTER_AUTO_PAGES; page++) {
+    if (activeSource !== source || source === 'all' || !paginationState) break;
+    if (getVisibleItems().length >= FILTER_MIN_ITEMS || isAllExhausted(source)) break;
+    const oldest = oldestFetchedDate(source);
+    if (oldest && oldest < cutoffDate) break;
+    await loadMore();
+  }
 }
 
 // ── Init ───────────────────────────────────────────────────────────────────────

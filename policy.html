@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Policy — Digital Connectivity Insights</title>
-  <meta name="description" content="UK digital infrastructure policy developments from DCMS, Ofcom, and DBIST — filtered for telecoms relevance.">
+  <meta name="description" content="UK digital infrastructure policy from DCMS, DBIST, Ofcom, the UK Space Agency, BDUK, the CMA, MHCLG and the Home Office, filtered for telecoms relevance.">
   <link rel="canonical" href="https://digitalconnectivityinsights.com/policy.html">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Digital Connectivity Insights">
   <meta property="og:title" content="Policy — Digital Connectivity Insights">
-  <meta property="og:description" content="UK digital infrastructure policy developments from DCMS, Ofcom, and DBIST — filtered for telecoms relevance.">
+  <meta property="og:description" content="UK digital infrastructure policy from DCMS, DBIST, Ofcom, the UK Space Agency, BDUK, the CMA, MHCLG and the Home Office, filtered for telecoms relevance.">
   <meta property="og:url" content="https://digitalconnectivityinsights.com/policy.html">
   <meta property="og:image" content="https://digitalconnectivityinsights.com/images/share-card.png">
   <meta property="og:image:width" content="1200">
@@ -38,7 +38,7 @@
   <main>
     <h1>Policy Tracker</h1>
     <p class="tracker-meta">
-      UK digital infrastructure policy developments from DCMS, Ofcom, and DBIST — filtered for telecoms relevance.
+      UK digital infrastructure policy developments from DCMS, DBIST, Ofcom and the UK Space Agency — plus Building Digital UK, the CMA, MHCLG and the Home Office — filtered for telecoms relevance.
     </p>
 
     <section class="home-section">
@@ -49,15 +49,17 @@
     <h2 class="section-heading">Tracker</h2>
 
     <div class="tracker-notice">
-      <strong>Sources:</strong> DCMS, DBIST, and Ofcom pull live data from the gov.uk search API, filtered for telecoms relevance. The Ofcom source covers formal publications on gov.uk — reports, statutory consultations, and regulatory decisions. Enforcement notices, consultation launches, and press releases from ofcom.org.uk are added manually.
+      <strong>Sources:</strong> DCMS (including Building Digital UK), DBIST (including the UK Space Agency), Ofcom, the CMA, MHCLG and the Home Office pull live data from the gov.uk search API, filtered for telecoms relevance. The CMA, MHCLG and Home Office use a stricter filter, as most of what they publish isn't about telecoms. The Ofcom source covers formal publications on gov.uk — reports, statutory consultations, and regulatory decisions. Enforcement notices, consultation launches, and press releases from ofcom.org.uk are added manually.
     </div>
 
     <div class="source-filters">
       <button class="active" data-source="all" onclick="filterFeed('all', this)">All sources</button>
       <button data-source="DCMS" onclick="filterFeed('DCMS', this)">DCMS</button>
       <button data-source="DBIST" onclick="filterFeed('DBIST', this)">DBIST</button>
-      <button data-source="Ofcom" onclick="filterFeed('Ofcom', this)">Ofcom (formal publications)</button>
-      <button data-source="UKSA" onclick="filterFeed('UKSA', this)">UKSA</button>
+      <button data-source="Ofcom" onclick="filterFeed('Ofcom', this)">Ofcom</button>
+      <button data-source="CMA" onclick="filterFeed('CMA', this)">CMA</button>
+      <button data-source="MHCLG" onclick="filterFeed('MHCLG', this)">MHCLG</button>
+      <button data-source="HomeOffice" onclick="filterFeed('HomeOffice', this)">HO</button>
     </div>
 
     <div id="feed-container">

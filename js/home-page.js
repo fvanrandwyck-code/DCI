@@ -1,7 +1,7 @@
 // ── Homepage: "Latest" combined feed + "Coming up" ─────────────────────────────
 //
 // LATEST mixes everything that has already happened, newest first:
-//   Policy   — gov.uk items (DCMS/DBIST/Ofcom/UKSA groups, fetched live) plus
+//   Policy   — gov.uk items (every SOURCES group in dci-data.js, fetched live) plus
 //              the manual Ofcom entries, filtered like the Policy tracker
 //   Politics — written questions, statements, past debates, committee
 //              reports and government responses, from the pre-built

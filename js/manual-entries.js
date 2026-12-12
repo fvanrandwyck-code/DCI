@@ -16,7 +16,7 @@
 //
 // ── FIELDS ─────────────────────────────────────────────────────────────────────
 //
-//   source   — always 'Ofcom' (renders as "Ofcom (formal publications)" in the feed)
+//   source   — always 'Ofcom' (renders as "Ofcom" in the feed)
 //   type     — use one of the nine values below (must match exactly, case-sensitive)
 //   date     — publication date, YYYY-MM-DD format
 //   title    — the item headline, as it appears on Ofcom's site

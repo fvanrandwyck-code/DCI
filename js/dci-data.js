@@ -27,22 +27,40 @@ const SOURCES = {
       { slug: 'department-for-digital-culture-media-and-sport',   tag: 'DCMS',  label: 'DCMS'  },
       { slug: 'department-for-culture-media-and-sport',          tag: 'DCMS',  label: 'DCMS'  },
       { slug: 'department-for-science-innovation-and-technology', tag: 'DSIT',  label: 'DSIT'  },
+      // DCMS's executive agency (gov.uk lists DCMS as its parent)
+      { slug: 'building-digital-uk',                              tag: 'BDUK',  label: 'BDUK'  },
     ],
   },
   DBIST: {
     orgs: [
       { slug: 'department-for-business-innovation-science-and-trade', tag: 'DBIST', label: 'DBIST' },
       { slug: 'department-for-business-and-trade',                    tag: 'DBT',   label: 'DBT'   },
+      // Shown under the DBIST filter button since Dec 2026; items keep the
+      // "UKSA" label and their own relevance rules (matchesUKSARelevance).
+      { slug: 'uk-space-agency',                                      tag: 'UKSA',  label: 'UKSA'  },
     ],
   },
   Ofcom: {
     orgs: [
-      { slug: 'ofcom', tag: 'Ofcom', label: 'Ofcom (formal publications)' },
+      { slug: 'ofcom', tag: 'Ofcom', label: 'Ofcom' },
     ],
   },
-  UKSA: {
+  // Added Dec 2026 after testing 12 months of each organisation's gov.uk
+  // items: most of their matches were generic ("infrastructure", "network"),
+  // so they use the stricter filter (see STRICT_GROUPS below).
+  CMA: {
     orgs: [
-      { slug: 'uk-space-agency', tag: 'UKSA', label: 'UKSA' },
+      { slug: 'competition-and-markets-authority', tag: 'CMA', label: 'CMA' },
+    ],
+  },
+  MHCLG: {
+    orgs: [
+      { slug: 'ministry-of-housing-communities-local-government', tag: 'MHCLG', label: 'MHCLG' },
+    ],
+  },
+  HomeOffice: {
+    orgs: [
+      { slug: 'home-office', tag: 'HomeOffice', label: 'Home Office' },
     ],
   },
 };
@@ -116,6 +134,7 @@ const FORMAT_LABELS = {
   smart_answer:              'Service',
   transaction:               'Service',
   local_transaction:         'Service',
+  cma_case:                  'Case',
 };
 
 function mapFormat(raw) {
@@ -192,24 +211,49 @@ function formatDate(dateStr) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 }
 
-// gov.uk business support schemes (DBIST's "Business support scheme" type)
-// mostly matched on "network" in the business-networking sense ("peer
-// networking opportunities"), plus "infrastructure" and "4G" inside
-// "Go4Growth". Tested Dec 2026 against all 264 schemes: 15 passed, only the
-// Gigabit Broadband Voucher Scheme and ARTES genuinely telecoms. So for this
-// type, the generic words below don't count on their own, and 4G/5G must be
-// whole words.
+// STRICTER FILTER — used for gov.uk business support schemes and for the
+// sources in STRICT_GROUPS. The generic words below don't count on their own,
+// 4G/5G must be whole words, and "mobile" must start a word (not
+// "automobile"). Tested Dec 2026 against 12 months of real items:
+//   business support schemes — 264 schemes, 15 passed the normal filter, only
+//     the Gigabit Broadband Voucher Scheme and ARTES genuinely telecoms
+//     ("peer networking opportunities", "Go4Growth", ...)
+//   CMA — 28 → 5 genuine (BT/TalkTalk, nexfibre, mobile radio network
+//     services order) once Apple/Google "mobile platform" items are excluded
+//   MHCLG — 36 → telecoms building/fibre directions, digital inclusion;
+//     drops ~27 planning/housing "infrastructure" items
+//   Home Office — 11 → Emergency Services Network, telecoms fraud items
 const SCHEME_GENERIC_KEYWORDS = new Set(['network', 'infrastructure', 'connectivity', 'coverage', 'rollout']);
+const STRICT_GROUPS = new Set(['CMA', 'MHCLG', 'HomeOffice']);
+
+// Text rules applied before matching, per source group: each takes the
+// lower-cased title + summary and returns it with off-topic words removed.
+const GROUP_TEXT_EXCLUSIONS = {
+  // Apple/Google "mobile platform" items are app-store regulation, not telecoms
+  CMA: [text => text.replace(/mobile platforms?/g, ' ')],
+  HomeOffice: [
+    // hemp licensing: "for the production of seed and fibre"
+    text => /hemp|cannabis/.test(text) ? text.replace(/fib(re|er)/g, ' ') : text,
+    // detainees'/prisoners' phones, not networks
+    text => /removal centres?|detainees?|prisons?|prisoners?/.test(text) ? text.replace(/mobile phones?/g, ' ') : text,
+  ],
+};
+
+function matchesStrictKeyword(text) {
+  return KEYWORDS.some(kw => {
+    const k = kw.toLowerCase();
+    if (SCHEME_GENERIC_KEYWORDS.has(k)) return false;
+    if (k === '4g' || k === '5g') return new RegExp(`\\b${k}\\b`).test(text);
+    if (k === 'mobile') return /(^|[^a-z])mobile/.test(text);
+    return text.includes(k);
+  });
+}
 
 function matchesKeyword(item) {
-  const text = (item.title + ' ' + item.context).toLowerCase();
-  if (item.rawFormat === 'business_finance_support_scheme') {
-    return KEYWORDS.some(kw => {
-      const k = kw.toLowerCase();
-      if (SCHEME_GENERIC_KEYWORDS.has(k)) return false;
-      if (k === '4g' || k === '5g') return new RegExp(`\\b${k}\\b`).test(text);
-      return text.includes(k);
-    });
+  let text = (item.title + ' ' + item.context).toLowerCase();
+  for (const rule of GROUP_TEXT_EXCLUSIONS[item.group] || []) text = rule(text);
+  if (item.rawFormat === 'business_finance_support_scheme' || STRICT_GROUPS.has(item.group)) {
+    return matchesStrictKeyword(text);
   }
   return KEYWORDS.some(kw => text.includes(kw.toLowerCase()));
 }
@@ -492,11 +536,16 @@ async function loadAllItems() {
 // seenUrls (mutated in place), fetches deadlines for any new open consultations,
 // and returns { newItems, allExhausted }.
 //
-async function fetchMoreItems(paginationState, seenUrls) {
+// onlyGroup (optional): fetch the next page for that source group only — used
+// when the Policy tracker is filtered to one source, so low-volume sources
+// (e.g. MHCLG, a few telecoms items a year amid ~150 items a month) don't
+// need many clicks that each also fetch every other source.
+async function fetchMoreItems(paginationState, seenUrls, onlyGroup = null) {
   const { offsets, exhaustedKeys } = paginationState;
 
   const fetchTasks = [];
   for (const [groupId, group] of Object.entries(SOURCES)) {
+    if (onlyGroup && groupId !== onlyGroup) continue;
     const groupOffsets = offsets[groupId] || {};
     for (const org of group.orgs) {
       const key = `${groupId}:${org.slug}`;
@@ -1384,7 +1433,7 @@ function matchesUKSARelevance(item) {
 // Open Consultations, the main Policy feed and its Load More) should use
 // this rather than calling matchesKeyword() directly.
 function matchesItemRelevance(item) {
-  return item.group === 'UKSA' ? matchesUKSARelevance(item) : matchesKeyword(item);
+  return item.source === 'UKSA' ? matchesUKSARelevance(item) : matchesKeyword(item);
 }
 
 // ── Parliamentary Business (Sitting Status + Debates & Committees) ─────────────
