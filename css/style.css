@@ -283,19 +283,6 @@ hr {
   margin-top: 0.5rem;
 }
 
-/* Policy / Politics marker at the start of each Latest item's meta line —
-   same mono chrome as the other tags, boxed so it reads as the item's
-   category; teal for Policy (the site accent), ink for Politics, so it
-   can't be confused with the House colours used on Politics headlines. */
-.kind-tag {
-  border: 1px solid currentColor;
-  padding: 0.05rem 0.35rem;
-  line-height: 1.3;
-}
-
-.kind-policy   { color: var(--teal); }
-.kind-politics { color: var(--ink); }
-
 .home-tracker-links {
   margin-top: 1rem;
   display: flex;

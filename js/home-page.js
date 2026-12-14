@@ -101,11 +101,6 @@ async function ensureLatestItems(count) {
   }
 }
 
-function kindTagHtml(kind) {
-  return kind === 'policy'
-    ? '<span class="kind-tag kind-policy">Policy</span>'
-    : '<span class="kind-tag kind-politics">Politics</span>';
-}
 
 function politicsTypeLabel(item) {
   if (item.contentType === 'report') return item.isResponse ? 'Government response' : 'Report';
@@ -117,7 +112,6 @@ function renderLatestItemHtml(item) {
     return `
     <article class="feed-item home-item">
       <p class="feed-item-meta">
-        ${kindTagHtml('policy')}
         <span class="source-tag">${escapeHtml(item.label)}</span>
         ${item.type ? `<span class="type-tag">${escapeHtml(item.type)}</span>` : ''}
         <span>${formatDate(item.date)}</span>
@@ -130,7 +124,6 @@ function renderLatestItemHtml(item) {
   return `
     <article class="feed-item home-item">
       <p class="feed-item-meta">
-        ${kindTagHtml('politics')}
         <span class="source-tag">${escapeHtml(item.house)}</span>
         <span class="type-tag">${politicsTypeLabel(item)}</span>
         <span>${formatDate(item.date)}</span>

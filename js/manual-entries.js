@@ -370,4 +370,20 @@ const MANUAL_ENTRIES = [
     context:  'Ofcom proposes two new Shared Access Campus licence classes for large, concentrated deployments in the 3.8–4.2 GHz band within a 3 km × 3 km area, with licences above the threshold charged at 20% of the existing fee. It is consulting on whether to define a large deployment by licence count and fees or by total spectrum.',
     url:      'https://www.ofcom.org.uk/spectrum/frequencies/consultation-shared-access-licences-for-large-deployments',
   },
+  {
+    source:  'Ofcom',
+    type:    'Decision',
+    date:    '2026-11-04',
+    title:   'Investigation into IX Wireless Limited\'s compliance with the Electronic Communications Code',
+    context: 'Ofcom fined IX Wireless £7,500 after finding it failed, so far as reasonably practicable, to minimise the visual impact of 15m apparatus installed on a residential street in Rochdale in September 2023, in breach of the Electronic Communications Code regulations. A non-confidential version of the decision was published on 9 December 2026.',
+    url:     'https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/investigation-into-ix-wireless-limiteds-compliance-with-the-electronic-communications-code',
+  },
+  {
+    source:  'Ofcom',
+    type:    'Notice',
+    date:    '2026-11-27',
+    title:   'Investigation into Daisy\'s compliance with duties to assess telecoms security risks',
+    context: 'Ofcom opened an investigation into Daisy Communications (trading as O2 Business) after it could not provide the annual written assessments of security risk required under the Electronic Communications (Security Measures) Regulations 2022 for 2024 and 2025. Opening an investigation does not mean Ofcom has concluded there was a breach.',
+    url:     'https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/investigation-into-daisys-compliance-with-duties-to-assess-telecoms-security-risks',
+  },
 ];
