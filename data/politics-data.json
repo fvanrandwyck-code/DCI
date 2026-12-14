@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:58:32.648Z",
+  "generatedAt": "2026-12-14T03:40:08.545Z",
   "items": [
     {
       "id": "PQ:50361",
@@ -314,32 +314,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
     },
     {
-      "id": "PQ:44619",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Steve Darling",
-      "memberParty": "LD",
-      "title": "Great Western Main Line: WiFi",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-12-01",
-      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
-    },
-    {
-      "id": "PQ:44415",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Caroline Voaden",
-      "memberParty": "LD",
-      "title": "Great Western Main Line: WiFi",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-11-25",
-      "context": "Whether the satellite connective technology that is set to be installed on Great Western Railways is the Formula-1 derived hybrid Wi-Fi system that was recently trialled in…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44415"
-    },
-    {
       "id": "PQ:44541",
       "contentType": "question",
       "house": "Commons",
@@ -366,6 +340,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
     },
     {
+      "id": "PQ:44415",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Caroline Voaden",
+      "memberParty": "LD",
+      "title": "Great Western Main Line: WiFi",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-11-25",
+      "context": "Whether the satellite connective technology that is set to be installed on Great Western Railways is the Formula-1 derived hybrid Wi-Fi system that was recently trialled in…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44415"
+    },
+    {
+      "id": "PQ:44619",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Steve Darling",
+      "memberParty": "LD",
+      "title": "Great Western Main Line: WiFi",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-12-01",
+      "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
+    },
+    {
       "id": "WS:HCWS478",
       "contentType": "statement",
       "house": "Commons and Lords",
@@ -376,19 +376,6 @@
       "date": "2026-11-17",
       "context": "My Noble Friend the Minister of State, Home Office (Lord Hanson of Flint) has today made the following Written Ministerial Statement:It has been just over a year since the…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
-    },
-    {
-      "id": "PQ:43931",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Caroline Voaden",
-      "memberParty": "LD",
-      "title": "Great Western Railway: Satellites",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
     },
     {
       "id": "PQ:44034",
@@ -404,17 +391,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
-      "id": "PQ:41882",
+      "id": "PQ:43931",
       "contentType": "question",
       "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Greg Smith",
-      "memberParty": "Con",
-      "title": "Digital Broadcasting: Television",
-      "date": "2026-11-10",
-      "dateAnswered": "2026-11-30",
-      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of a 2034 switch-off of digital terrestrial television on national communications resilience; and if…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41882"
+      "label": "DfT",
+      "memberName": "Caroline Voaden",
+      "memberParty": "LD",
+      "title": "Great Western Railway: Satellites",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
     },
     {
       "id": "PQ:41881",
@@ -428,6 +415,19 @@
       "dateAnswered": "2026-11-30",
       "context": "Culture, Media and Sport, what assessment she has made of the potential impact of a 2034 switch-off of digital terrestrial television on public emergency communications in areas…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41881"
+    },
+    {
+      "id": "PQ:41882",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Greg Smith",
+      "memberParty": "Con",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-11-10",
+      "dateAnswered": "2026-11-30",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of a 2034 switch-off of digital terrestrial television on national communications resilience; and if…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41882"
     },
     {
       "id": "PQ:41878",
@@ -2351,7 +2351,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-13T11:58:32.479Z",
+  "billsCheckedAt": "2026-12-14T03:40:08.383Z",
   "sittingStatus": [
     {
       "house": "Commons",
