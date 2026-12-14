@@ -1,6 +1,58 @@
 {
-  "generatedAt": "2026-12-14T03:40:08.545Z",
+  "generatedAt": "2026-12-14T20:29:07.381Z",
   "items": [
+    {
+      "id": "PQ:50738",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Rebecca Smith",
+      "memberParty": "Con",
+      "title": "Great Western Railway: WiFi",
+      "date": "2026-12-08",
+      "dateAnswered": "2026-12-14",
+      "context": "Pursuant to the Answer of 1 December 2026 to Question 44034 on Great Western Railway: WiFi, whether the planned rollout of superfast Wi-Fi on Great Western Railway services will…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50738"
+    },
+    {
+      "id": "PQ:50450",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Charlotte Cane",
+      "memberParty": "LD",
+      "title": "Emergency Calls: Power Failures",
+      "date": "2026-12-07",
+      "dateAnswered": "2026-12-14",
+      "context": "Culture, Media and Sport, what steps she is taking to ensure that telecommunications providers enable residents in areas with poor mobile phone coverage to contact 999 emergency…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50450"
+    },
+    {
+      "id": "PQ:50359",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Jamie Stone",
+      "memberParty": "LD",
+      "title": "Mobile Phones: Satellites",
+      "date": "2026-12-07",
+      "dateAnswered": "2026-12-14",
+      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact of divergence between the UK and the European Union in the regulation of 2 GHz mobile…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50359"
+    },
+    {
+      "id": "PQ:50358",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Jamie Stone",
+      "memberParty": "LD",
+      "title": "Mobile Phones: Satellites",
+      "date": "2026-12-07",
+      "dateAnswered": "2026-12-14",
+      "context": "Culture, Media and Sport, what steps her Department is taking to achieve regulatory alignment between the UK and the EU on 2 GHz mobile satellite services (MSS) spectrum.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50358"
+    },
     {
       "id": "PQ:50361",
       "contentType": "question",
@@ -13,6 +65,19 @@
       "dateAnswered": "2026-12-10",
       "context": "Culture, Media and Sport, what assessment she has made of the potential risk of retiring the (a) Public Switched Telephone Network and the (b) Integrated Services Digital Network…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50361"
+    },
+    {
+      "id": "PQ:49255",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications: Power Failures",
+      "date": "2026-12-03",
+      "dateAnswered": "2026-12-14",
+      "context": "Culture, Media and Sport, what assessment she has made of the adequacy of the resilience of UK telecommunications infrastructure to prolonged power outages.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49255"
     },
     {
       "id": "PQ:49263",
@@ -80,19 +145,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48590"
     },
     {
-      "id": "PQ:48100",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
-    },
-    {
       "id": "PQ:47970",
       "contentType": "question",
       "house": "Commons",
@@ -106,17 +158,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
     },
     {
-      "id": "PQ:47967",
+      "id": "PQ:48100",
       "contentType": "question",
       "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
+      "label": "DCMS",
+      "memberName": "Sir Julian Lewis",
       "memberParty": "Con",
-      "title": "Unmanned Marine Systems: North Atlantic Ocean",
+      "title": "Telecommunications Cables",
       "date": "2026-11-30",
       "dateAnswered": "2026-12-03",
-      "context": "What role Atlantic Net will play in the protection of undersea energy connections and telecommunications infrastructure.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47967"
+      "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
     },
     {
       "id": "PQ:47056",
@@ -288,19 +340,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45195"
     },
     {
-      "id": "PQ:45227",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sir Julian Lewis",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables",
-      "date": "2026-11-20",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, pursuant to the oral exchanges between the rt Hon member for New Forest East and the Minister of State for Security on 27 October 2026, following the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45227"
-    },
-    {
       "id": "PQ:45069",
       "contentType": "question",
       "house": "Commons",
@@ -314,43 +353,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
     },
     {
-      "id": "PQ:44541",
+      "id": "PQ:HL5532",
       "contentType": "question",
-      "house": "Commons",
+      "house": "Lords",
       "label": "DCMS",
-      "memberName": "Dame Caroline Dinenage",
-      "memberParty": "Con",
-      "title": "Broadband: Competition",
+      "memberName": "Lord Elliott of Ballinamallard",
+      "memberParty": "UUP",
+      "title": "Telecommunications Cables: Atlantic Ocean",
       "date": "2026-11-18",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, what discussions she has had with Ofcom regarding a) consolidation in the full fibre market, b) the impact on competition and c) the preferred number of…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44541"
-    },
-    {
-      "id": "PQ:44532",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Dame Caroline Dinenage",
-      "memberParty": "Con",
-      "title": "Broadband: Infrastructure",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-11-27",
-      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact on (a) future private investment in full-fibre infrastructure and (b) their ability to…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44532"
-    },
-    {
-      "id": "PQ:44415",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Caroline Voaden",
-      "memberParty": "LD",
-      "title": "Great Western Main Line: WiFi",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-11-25",
-      "context": "Whether the satellite connective technology that is set to be installed on Great Western Railways is the Formula-1 derived hybrid Wi-Fi system that was recently trialled in…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44415"
+      "dateAnswered": "2026-12-14",
+      "context": "What role they play in the protection of telecommunications cables running across the Atlantic Ocean from the west coast of the Republic of Ireland.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5532"
     },
     {
       "id": "PQ:44619",
@@ -364,6 +377,19 @@
       "dateAnswered": "2026-12-01",
       "context": "If her Department will publish a timeline for the rollout of improved Wifi on GWR trains.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44619"
+    },
+    {
+      "id": "PQ:44415",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Caroline Voaden",
+      "memberParty": "LD",
+      "title": "Great Western Main Line: WiFi",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-11-25",
+      "context": "Whether the satellite connective technology that is set to be installed on Great Western Railways is the Formula-1 derived hybrid Wi-Fi system that was recently trialled in…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44415"
     },
     {
       "id": "WS:HCWS478",
@@ -1553,19 +1579,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-11-05/88463"
     },
     {
-      "id": "PQ:HL11224",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DfT",
-      "memberName": "Baroness Freeman of Steventon",
-      "memberParty": "XB",
-      "title": "Railways: WiFi",
-      "date": "2025-10-22",
-      "dateAnswered": "2025-10-31",
-      "context": "What assessment they have made of the costs and benefits of different methods of achieving reliable on-board WiFi on trains, including satellite technologies and technologies…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-10-22/HL11224"
-    },
-    {
       "id": "WS:HCWS938",
       "contentType": "statement",
       "house": "Commons",
@@ -2351,7 +2364,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-14T03:40:08.383Z",
+  "billsCheckedAt": "2026-12-14T20:29:06.733Z",
   "sittingStatus": [
     {
       "house": "Commons",
