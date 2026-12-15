@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T20:29:07.381Z",
+  "generatedAt": "2026-12-15T18:39:29.584Z",
   "items": [
     {
       "id": "PQ:50738",
@@ -353,19 +353,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/45069"
     },
     {
-      "id": "PQ:HL5532",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Elliott of Ballinamallard",
-      "memberParty": "UUP",
-      "title": "Telecommunications Cables: Atlantic Ocean",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-12-14",
-      "context": "What role they play in the protection of telecommunications cables running across the Atlantic Ocean from the west coast of the Republic of Ireland.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5532"
-    },
-    {
       "id": "PQ:44619",
       "contentType": "question",
       "house": "Commons",
@@ -392,6 +379,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44415"
     },
     {
+      "id": "PQ:HL5532",
+      "contentType": "question",
+      "house": "Lords",
+      "label": "DCMS",
+      "memberName": "Lord Elliott of Ballinamallard",
+      "memberParty": "UUP",
+      "title": "Telecommunications Cables: Atlantic Ocean",
+      "date": "2026-11-18",
+      "dateAnswered": "2026-12-14",
+      "context": "What role they play in the protection of telecommunications cables running across the Atlantic Ocean from the west coast of the Republic of Ireland.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5532"
+    },
+    {
       "id": "WS:HCWS478",
       "contentType": "statement",
       "house": "Commons and Lords",
@@ -402,19 +402,6 @@
       "date": "2026-11-17",
       "context": "My Noble Friend the Minister of State, Home Office (Lord Hanson of Flint) has today made the following Written Ministerial Statement:It has been just over a year since the…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-11-17/HCWS478"
-    },
-    {
-      "id": "PQ:44034",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Rebecca Smith",
-      "memberParty": "Con",
-      "title": "Great Western Railway: WiFi",
-      "date": "2026-11-17",
-      "dateAnswered": "2026-12-01",
-      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
       "id": "PQ:43931",
@@ -428,6 +415,19 @@
       "dateAnswered": "2026-12-01",
       "context": "What the timeline is for the rollout of satellite connective technology on Great Western Railways.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/43931"
+    },
+    {
+      "id": "PQ:44034",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Rebecca Smith",
+      "memberParty": "Con",
+      "title": "Great Western Railway: WiFi",
+      "date": "2026-11-17",
+      "dateAnswered": "2026-12-01",
+      "context": "Whether the planned rollout of superfast Wi-Fi on Great Western Railways (GWR) (a) will directly replicate the connectivity and functionality offered in the trial of the…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
       "id": "PQ:41881",
@@ -2364,7 +2364,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-14T20:29:06.733Z",
+  "billsCheckedAt": "2026-12-15T18:39:27.705Z",
   "sittingStatus": [
     {
       "house": "Commons",
@@ -2397,6 +2397,16 @@
       "title": "Opportunity for the BBC to build UK resilience and provide trusted digital infrastructure for publishers, cultural institutions, public services, businesses and citizens",
       "context": "",
       "url": "https://whatson.parliament.uk/event/cal57455"
+    },
+    {
+      "id": "CHB:57062",
+      "house": "Commons",
+      "category": "Oral questions",
+      "committee": "",
+      "date": "2027-01-14",
+      "title": "Business, Innovation, Science and Trade (including Topical Questions)",
+      "context": "",
+      "url": "https://whatson.parliament.uk/event/cal57062"
     }
   ]
 }
