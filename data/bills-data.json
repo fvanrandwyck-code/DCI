@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:54:15.175Z",
+  "generatedAt": "2026-12-15T13:22:18.790Z",
   "bills": [
     {
       "billId": 4035,
@@ -12,7 +12,7 @@
       "currentStageIndex": 10,
       "nextMilestone": "No sitting date scheduled yet.",
       "lastStageActivityDate": "2026-12-14",
-      "lastConfirmedAt": "2026-12-14T15:54:15.175Z",
+      "lastConfirmedAt": "2026-12-15T13:22:18.790Z",
       "stages": [
         {
           "index": 0,
@@ -109,9 +109,9 @@
       "currentStageName": "2nd reading",
       "currentStageHouse": "Commons",
       "currentStageIndex": 1,
-      "nextMilestone": "Sitting scheduled for 15 December 2026.",
-      "lastStageActivityDate": "2026-11-19",
-      "lastConfirmedAt": "2026-12-14T15:54:15.175Z",
+      "nextMilestone": "No sitting date scheduled yet.",
+      "lastStageActivityDate": "2026-12-15",
+      "lastConfirmedAt": "2026-12-15T13:22:18.790Z",
       "stages": [
         {
           "index": 0,
