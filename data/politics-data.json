@@ -1,6 +1,45 @@
 {
-  "generatedAt": "2026-12-15T18:39:29.584Z",
+  "generatedAt": "2026-12-16T09:09:32.931Z",
   "items": [
+    {
+      "id": "PQ:51753",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Mobile Phones: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-15",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential merits of establishing a publicly available register of mobile network sites.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51753"
+    },
+    {
+      "id": "PQ:51749",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-15",
+      "context": "Culture, Media and Sport, what information her Department holds on the number of notices to quit served by site providers under paragraph 31 of the Electronic Communications Code…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51749"
+    },
+    {
+      "id": "PQ:51168",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Chris Coghlan",
+      "memberParty": "LD",
+      "title": "Mobile Broadband: Standards",
+      "date": "2026-12-09",
+      "dateAnswered": "2026-12-15",
+      "context": "Culture, Media and Sport, whether she has made an assessment of the ability of Ofcom and private providers to address poor mobile connectivity issues during prolonged internet…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51168"
+    },
     {
       "id": "PQ:50738",
       "contentType": "question",
@@ -80,6 +119,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49255"
     },
     {
+      "id": "PQ:49237",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "FCDO",
+      "memberName": "Dr Scott Arthur",
+      "memberParty": "Lab",
+      "title": "Mobile Phones: Fees and Charges",
+      "date": "2026-12-03",
+      "dateAnswered": "2026-12-15",
+      "context": "Commonwealth and Development Affairs, whether he discussed regulating EU roaming mobile charges as part of the EU reset deal.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49237"
+    },
+    {
       "id": "PQ:49263",
       "contentType": "question",
       "house": "Commons",
@@ -145,19 +197,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48590"
     },
     {
-      "id": "PQ:47970",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-11-30",
-      "dateAnswered": "2026-12-08",
-      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
-    },
-    {
       "id": "PQ:48100",
       "contentType": "question",
       "house": "Commons",
@@ -169,6 +208,19 @@
       "dateAnswered": "2026-12-03",
       "context": "Culture, Media and Sport, pursuant to the Answer of 27 November 2026 to Question 45227 on Telecommunications Cables, whether she has had discussions with the BT Group on the (a)…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/48100"
+    },
+    {
+      "id": "PQ:47970",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Telecommunications Cables: Seas and Oceans",
+      "date": "2026-11-30",
+      "dateAnswered": "2026-12-08",
+      "context": "How many incidents involving suspected interference with UK undersea infrastructure have been investigated since 2022.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-30/47970"
     },
     {
       "id": "PQ:47056",
@@ -197,19 +249,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-25/46769"
     },
     {
-      "id": "PQ:45903",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Carla Lockhart",
-      "memberParty": "Ind",
-      "title": "Defence: Northern Ireland",
-      "date": "2026-11-24",
-      "dateAnswered": "2026-12-09",
-      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
-    },
-    {
       "id": "PQ:46225",
       "contentType": "question",
       "house": "Commons",
@@ -221,6 +260,19 @@
       "dateAnswered": "2026-12-03",
       "context": "Culture, Media and Sport, what number of households in Feltham and Heston used digital terrestrial television in the calendar year 2025.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46225"
+    },
+    {
+      "id": "PQ:45903",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Carla Lockhart",
+      "memberParty": "Ind",
+      "title": "Defence: Northern Ireland",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-12-09",
+      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
     },
     {
       "id": "PQ:45774",
@@ -430,19 +482,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44034"
     },
     {
-      "id": "PQ:41881",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Greg Smith",
-      "memberParty": "Con",
-      "title": "Digital Broadcasting: Television",
-      "date": "2026-11-10",
-      "dateAnswered": "2026-11-30",
-      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of a 2034 switch-off of digital terrestrial television on public emergency communications in areas…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41881"
-    },
-    {
       "id": "PQ:41882",
       "contentType": "question",
       "house": "Commons",
@@ -454,6 +493,19 @@
       "dateAnswered": "2026-11-30",
       "context": "Culture, Media and Sport, what assessment she has made of the potential impact of a 2034 switch-off of digital terrestrial television on national communications resilience; and if…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41882"
+    },
+    {
+      "id": "PQ:41881",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Greg Smith",
+      "memberParty": "Con",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-11-10",
+      "dateAnswered": "2026-11-30",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of a 2034 switch-off of digital terrestrial television on public emergency communications in areas…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41881"
     },
     {
       "id": "PQ:41878",
@@ -2364,7 +2416,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-15T18:39:27.705Z",
+  "billsCheckedAt": "2026-12-16T09:09:31.636Z",
   "sittingStatus": [
     {
       "house": "Commons",
