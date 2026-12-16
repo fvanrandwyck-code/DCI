@@ -386,4 +386,12 @@ const MANUAL_ENTRIES = [
     context: 'Ofcom opened an investigation into Daisy Communications (trading as O2 Business) after it could not provide the annual written assessments of security risk required under the Electronic Communications (Security Measures) Regulations 2022 for 2024 and 2025. Opening an investigation does not mean Ofcom has concluded there was a breach.',
     url:     'https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/investigation-into-daisys-compliance-with-duties-to-assess-telecoms-security-risks',
   },
+  {
+    source:  'Ofcom',
+    type:    'Notice',
+    date:    '2026-12-15',
+    title:   'Investigation into Buzz Networks Ltd\'s compliance with the General Conditions',
+    context: 'Ofcom opened an investigation into whether Buzz Networks complied with General Conditions B1.6, B1.8 and B1.9(c), over concerns that telephone numbers it holds are being, or have been, misused, including to facilitate scams. Ofcom has yet to assess whether there are reasonable grounds to believe the conditions have been breached.',
+    url:     'https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/investigation-into-buzz-networks-ltd',
+  },
 ];
