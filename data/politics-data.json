@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:53:17.909Z",
+  "generatedAt": "2026-12-17T14:56:32.103Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -90,19 +90,6 @@
       "dateAnswered": "2026-12-16",
       "context": "Culture, Media and Sport, whether she has had discussions with Ofcom on the potential merits of introducing minimum standards of redress for mobile phone customers who experience…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50694"
-    },
-    {
-      "id": "PQ:50947",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DESNZ",
-      "memberName": "Andy McDonald",
-      "memberParty": "Lab",
-      "title": "Electricity: Infrastructure",
-      "date": "2026-12-08",
-      "dateAnswered": "2026-12-16",
-      "context": "What assessment he has made of the adequacy of existing mechanisms for holding electricity transmission network owners accountable for failures to invest in network infrastructure…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-08/50947"
     },
     {
       "id": "PQ:50450",
@@ -1668,6 +1655,18 @@
   ],
   "debates": [
     {
+      "id": "DEB:D33A7C1D-9DDC-4BE2-8E3A-1FC472860076",
+      "contentType": "debate",
+      "house": "Commons",
+      "label": "Commons Chamber",
+      "memberName": null,
+      "memberParty": null,
+      "title": "Mobile and Broadband Connectivity: Rural Areas",
+      "date": "2026-12-17",
+      "context": "",
+      "url": "https://hansard.parliament.uk/Commons/2026-12-17/debates/D33A7C1D-9DDC-4BE2-8E3A-1FC472860076/MobileAndBroadbandConnectivityRuralAreas"
+    },
+    {
       "id": "DEB:69438746-29E0-4F7D-92F1-C35043648913",
       "contentType": "debate",
       "house": "Commons",
@@ -2415,7 +2414,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-17T04:53:15.553Z",
+  "billsCheckedAt": "2026-12-17T14:56:20.932Z",
   "sittingStatus": [
     {
       "house": "Commons",
