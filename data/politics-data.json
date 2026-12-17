@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:51:40.055Z",
+  "generatedAt": "2026-12-17T04:53:17.909Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -261,19 +261,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47056"
     },
     {
-      "id": "PQ:45903",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Carla Lockhart",
-      "memberParty": "Ind",
-      "title": "Defence: Northern Ireland",
-      "date": "2026-11-24",
-      "dateAnswered": "2026-12-09",
-      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
-    },
-    {
       "id": "PQ:46225",
       "contentType": "question",
       "house": "Commons",
@@ -285,6 +272,19 @@
       "dateAnswered": "2026-12-03",
       "context": "Culture, Media and Sport, what number of households in Feltham and Heston used digital terrestrial television in the calendar year 2025.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46225"
+    },
+    {
+      "id": "PQ:45903",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Carla Lockhart",
+      "memberParty": "Ind",
+      "title": "Defence: Northern Ireland",
+      "date": "2026-11-24",
+      "dateAnswered": "2026-12-09",
+      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
     },
     {
       "id": "PQ:45774",
@@ -2415,7 +2415,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-16T20:51:33.092Z",
+  "billsCheckedAt": "2026-12-17T04:53:15.553Z",
   "sittingStatus": [
     {
       "house": "Commons",
