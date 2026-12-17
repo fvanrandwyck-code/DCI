@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:56:32.103Z",
+  "generatedAt": "2026-12-17T20:21:30.257Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -12,6 +12,97 @@
       "date": "2026-12-16",
       "context": "I wish to inform the House of my decision under section 45 of the Enterprise Act 2002 concerning BT Group plc’s acquisition of TalkTalk Telecommunications Ltd and PlatformX…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS593"
+    },
+    {
+      "id": "PQ:52252",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Henry Tufnell",
+      "memberParty": "Lab",
+      "title": "Mobile Phones: Infrastructure",
+      "date": "2026-12-11",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of the impact of the Electronic Communications Code 2017 on a) the rents landowners receive for…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52252"
+    },
+    {
+      "id": "PQ:52250",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Henry Tufnell",
+      "memberParty": "Lab",
+      "title": "Mobile Phones: Aerials",
+      "date": "2026-12-11",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential merits of establishing a national register for mobile mast sites.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52250"
+    },
+    {
+      "id": "PQ:902639",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Obese-Jecty",
+      "memberParty": "Con",
+      "title": "Telephone Systems",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what steps she has taken to help ensure the resilience of the telephone network.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902639"
+    },
+    {
+      "id": "PQ:51755",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, if she will set out the reasons for the time taken to commence section 70 of the Product Security and Telecommunications Infrastructure Act 2022.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755"
+    },
+    {
+      "id": "PQ:51752",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
+    },
+    {
+      "id": "PQ:51751",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
+    },
+    {
+      "id": "PQ:51750",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what steps her Department is taking to help reduce the number of disputes between telecommunications operators and site providers under the Electronic…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51750"
     },
     {
       "id": "PQ:51753",
@@ -46,7 +137,7 @@
       "label": "DCMS",
       "memberName": "Steve Witherden",
       "memberParty": "Lab",
-      "title": "Voice Over Internet Protocol",
+      "title": "Voice over Internet Protocol",
       "date": "2026-12-09",
       "dateAnswered": "2026-12-16",
       "context": "Culture, Media and Sport, what discussions she has had with Ofcom and mobile network operators on ensuring that unlocked, standards-compliant mobile handsets are able to access…",
@@ -131,19 +222,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50358"
     },
     {
-      "id": "PQ:50361",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Obese-Jecty",
-      "memberParty": "Con",
-      "title": "Voice over Internet Protocol",
-      "date": "2026-12-07",
-      "dateAnswered": "2026-12-10",
-      "context": "Culture, Media and Sport, what assessment she has made of the potential risk of retiring the (a) Public Switched Telephone Network and the (b) Integrated Services Digital Network…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50361"
-    },
-    {
       "id": "PQ:49255",
       "contentType": "question",
       "house": "Commons",
@@ -209,45 +287,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49260"
     },
     {
-      "id": "PQ:49258",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-12-03",
-      "dateAnswered": "2026-12-11",
-      "context": "How many Royal Navy vessels were deployed to protect subsea critical national infrastructure during 2025.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49258"
-    },
-    {
-      "id": "PQ:48590",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "David Taylor",
-      "memberParty": "Lab",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-01",
-      "dateAnswered": "2026-12-09",
-      "context": "Culture, Media and Sport, what progress her Department has made on stakeholder engagement regarding the commencement of Section 70 of the Product Security and Telecommunications…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48590"
-    },
-    {
-      "id": "PQ:47056",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Charlotte Cane",
-      "memberParty": "LD",
-      "title": "Shared Rural Network",
-      "date": "2026-11-26",
-      "dateAnswered": "2026-12-03",
-      "context": "Culture, Media and Sport, what assessment she has made of the adequacy of progress by each mobile network operator towards meeting the Shared Rural Network coverage obligations…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-26/47056"
-    },
-    {
       "id": "PQ:46225",
       "contentType": "question",
       "house": "Commons",
@@ -259,19 +298,6 @@
       "dateAnswered": "2026-12-03",
       "context": "Culture, Media and Sport, what number of households in Feltham and Heston used digital terrestrial television in the calendar year 2025.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/46225"
-    },
-    {
-      "id": "PQ:45903",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Carla Lockhart",
-      "memberParty": "Ind",
-      "title": "Defence: Northern Ireland",
-      "date": "2026-11-24",
-      "dateAnswered": "2026-12-09",
-      "context": "Culture, Media and Sport, what assessment she has made of Northern Ireland’s strategic defensive value within the United Kingdom, with reference to the transatlantic fibre optic…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-24/45903"
     },
     {
       "id": "PQ:45774",
@@ -2414,7 +2440,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-17T14:56:20.932Z",
+  "billsCheckedAt": "2026-12-17T20:21:18.314Z",
   "sittingStatus": [
     {
       "house": "Commons",
@@ -2437,6 +2463,16 @@
       "title": "Digital, Culture, Media and Sport (including Topical Questions)",
       "context": "",
       "url": "https://whatson.parliament.uk/event/cal57054"
+    },
+    {
+      "id": "CHB:57685",
+      "house": "Commons",
+      "category": "Adjournment",
+      "committee": "Olly Glover",
+      "date": "2027-01-05",
+      "title": "Broadband coverage in Didcot and Wantage constituency",
+      "context": "",
+      "url": "https://whatson.parliament.uk/event/cal57685"
     },
     {
       "id": "CHB:57455",
