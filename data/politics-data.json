@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:21:30.257Z",
+  "generatedAt": "2026-12-18T04:14:13.718Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -2440,30 +2440,20 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-17T20:21:18.314Z",
+  "billsCheckedAt": "2026-12-18T04:14:11.977Z",
   "sittingStatus": [
     {
       "house": "Commons",
-      "sitting": true,
-      "date": "2026-12-18"
+      "sitting": false,
+      "date": "2027-01-04"
     },
     {
       "house": "Lords",
-      "sitting": true,
-      "date": "2026-12-18"
+      "sitting": false,
+      "date": "2027-01-04"
     }
   ],
   "committeeEvents": [
-    {
-      "id": "CHB:57054",
-      "house": "Commons",
-      "category": "Oral questions",
-      "committee": "",
-      "date": "2026-12-17",
-      "title": "Digital, Culture, Media and Sport (including Topical Questions)",
-      "context": "",
-      "url": "https://whatson.parliament.uk/event/cal57054"
-    },
     {
       "id": "CHB:57685",
       "house": "Commons",
