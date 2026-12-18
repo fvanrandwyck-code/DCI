@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:14:13.718Z",
+  "generatedAt": "2026-12-18T14:45:18.617Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -246,45 +246,6 @@
       "dateAnswered": "2026-12-15",
       "context": "Commonwealth and Development Affairs, whether he discussed regulating EU roaming mobile charges as part of the EU reset deal.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49237"
-    },
-    {
-      "id": "PQ:49263",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-12-03",
-      "dateAnswered": "2026-12-11",
-      "context": "What recent discussions he has had with NATO allies regarding the protection of undersea infrastructure.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49263"
-    },
-    {
-      "id": "PQ:49262",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-12-03",
-      "dateAnswered": "2026-12-11",
-      "context": "What major exercises involving the protection of subsea infrastructure have been conducted since July 2024.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49262"
-    },
-    {
-      "id": "PQ:49260",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Stuart Anderson",
-      "memberParty": "Con",
-      "title": "Telecommunications Cables: Seas and Oceans",
-      "date": "2026-12-03",
-      "dateAnswered": "2026-12-11",
-      "context": "What assessment he has made of the adequacy of UK capability to monitor subsea critical national infrastructure.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49260"
     },
     {
       "id": "PQ:46225",
@@ -2440,7 +2401,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-18T04:14:11.977Z",
+  "billsCheckedAt": "2026-12-18T14:45:17.812Z",
   "sittingStatus": [
     {
       "house": "Commons",
