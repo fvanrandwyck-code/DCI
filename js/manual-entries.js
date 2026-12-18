@@ -394,4 +394,12 @@ const MANUAL_ENTRIES = [
     context: 'Ofcom opened an investigation into whether Buzz Networks complied with General Conditions B1.6, B1.8 and B1.9(c), over concerns that telephone numbers it holds are being, or have been, misused, including to facilitate scams. Ofcom has yet to assess whether there are reasonable grounds to believe the conditions have been breached.',
     url:     'https://www.ofcom.org.uk/phones-and-broadband/telecoms-infrastructure/investigation-into-buzz-networks-ltd',
   },
+  {
+    source:  'Ofcom',
+    type:    'Decision',
+    date:    '2026-12-15',
+    title:   'Statement: Proposal to apply Code powers to EXA Infrastructure UK Ltd',
+    context: 'Ofcom published its statement on 15 December 2026, with a Direction granting Electronic Communications Code powers to EXA Infrastructure UK Ltd, following its 3 September 2026 proposal. Code powers let an operator build and maintain infrastructure on public streets without a specific street works licence and ask the Court to impose agreements for Code rights where it cannot agree them with a landowner or occupier.',
+    url:     'https://www.ofcom.org.uk/siteassets/resources/documents/consultations/202920/direction-granting-code-powers-to-exa-infrastructure-uk-ltd.pdf',
+  },
 ];
