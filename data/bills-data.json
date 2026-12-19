@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:33:00.431Z",
+  "generatedAt": "2026-12-19T15:05:05.850Z",
   "bills": [
     {
       "billId": 4035,
@@ -12,7 +12,7 @@
       "currentStageIndex": 10,
       "nextMilestone": "No sitting date scheduled yet.",
       "lastStageActivityDate": "2026-12-14",
-      "lastConfirmedAt": "2026-12-19T06:33:00.431Z",
+      "lastConfirmedAt": "2026-12-19T15:05:05.850Z",
       "stages": [
         {
           "index": 0,
@@ -111,7 +111,7 @@
       "currentStageIndex": 2,
       "nextMilestone": "No sitting date scheduled yet.",
       "lastStageActivityDate": "2026-12-15",
-      "lastConfirmedAt": "2026-12-19T06:33:00.431Z",
+      "lastConfirmedAt": "2026-12-19T15:05:05.850Z",
       "stages": [
         {
           "index": 0,
