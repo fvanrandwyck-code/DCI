@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T20:21:56.339Z",
+  "generatedAt": "2026-12-19T04:08:25.962Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -779,58 +779,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26963"
     },
     {
-      "id": "PQ:22640",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Business, Innovation, Science and Trade ",
-      "memberName": "Mr Andrew Snowden",
-      "memberParty": "Con",
-      "title": "Satellite Communications: Finance",
-      "date": "2026-08-28",
-      "dateAnswered": "2026-09-08",
-      "context": "Innovation, Science and Trade, with reference to his Department's press notice entitled UK invests in homegrown space tech to boost national resilience, published on 20 July 2026,…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22640"
-    },
-    {
-      "id": "PQ:25865",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "James McMurdock",
-      "memberParty": "Ind",
-      "title": "Mobile Phones",
-      "date": "2026-08-28",
-      "dateAnswered": "2026-09-11",
-      "context": "Culture, Media and Sport, what steps she is taking to address persistent mobile signal blackspots.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/25865"
-    },
-    {
-      "id": "PQ:25864",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "James McMurdock",
-      "memberParty": "Ind",
-      "title": "Mobile Phones: Rural Areas",
-      "date": "2026-08-28",
-      "dateAnswered": "2026-09-11",
-      "context": "Culture, Media and Sport, what assessment she has made of the adequacy of mobile phone coverage in rural villages.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/25864"
-    },
-    {
-      "id": "PQ:22641",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Business, Innovation, Science and Trade ",
-      "memberName": "Mr Andrew Snowden",
-      "memberParty": "Con",
-      "title": "Satellite Communications: Cost Effectiveness",
-      "date": "2026-08-28",
-      "dateAnswered": "2026-09-08",
-      "context": "Innovation, Science and Trade, what assessment he has made of the value for money of the C-LEO Programme.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22641"
-    },
-    {
       "id": "PQ:24390",
       "contentType": "question",
       "house": "Commons",
@@ -896,6 +844,58 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/24388"
     },
     {
+      "id": "PQ:22640",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Business, Innovation, Science and Trade ",
+      "memberName": "Mr Andrew Snowden",
+      "memberParty": "Con",
+      "title": "Satellite Communications: Finance",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Innovation, Science and Trade, with reference to his Department's press notice entitled UK invests in homegrown space tech to boost national resilience, published on 20 July 2026,…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22640"
+    },
+    {
+      "id": "PQ:25865",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "James McMurdock",
+      "memberParty": "Ind",
+      "title": "Mobile Phones",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-11",
+      "context": "Culture, Media and Sport, what steps she is taking to address persistent mobile signal blackspots.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/25865"
+    },
+    {
+      "id": "PQ:25864",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "James McMurdock",
+      "memberParty": "Ind",
+      "title": "Mobile Phones: Rural Areas",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-11",
+      "context": "Culture, Media and Sport, what assessment she has made of the adequacy of mobile phone coverage in rural villages.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/25864"
+    },
+    {
+      "id": "PQ:22641",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Business, Innovation, Science and Trade ",
+      "memberName": "Mr Andrew Snowden",
+      "memberParty": "Con",
+      "title": "Satellite Communications: Cost Effectiveness",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Innovation, Science and Trade, what assessment he has made of the value for money of the C-LEO Programme.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22641"
+    },
+    {
       "id": "PQ:901169",
       "contentType": "question",
       "house": "Commons",
@@ -946,19 +946,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-14/18587"
     },
     {
-      "id": "PQ:17696",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Dan Norris",
-      "memberParty": "Ind",
-      "title": "Great Western Railway: Mobile Phones",
-      "date": "2026-07-10",
-      "dateAnswered": "2026-08-04",
-      "context": "What assessment she has made of the adequacy of mobile signal coverage on GWR trains.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17696"
-    },
-    {
       "id": "PQ:17697",
       "contentType": "question",
       "house": "Commons",
@@ -970,6 +957,19 @@
       "dateAnswered": "2026-07-20",
       "context": "Innovation and Technology, what assessment she has made of trends in the level of digital exclusion among older people.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17697"
+    },
+    {
+      "id": "PQ:17696",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Dan Norris",
+      "memberParty": "Ind",
+      "title": "Great Western Railway: Mobile Phones",
+      "date": "2026-07-10",
+      "dateAnswered": "2026-08-04",
+      "context": "What assessment she has made of the adequacy of mobile signal coverage on GWR trains.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17696"
     },
     {
       "id": "PQ:16230",
@@ -1037,19 +1037,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/13125"
     },
     {
-      "id": "PQ:8006",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DSIT",
-      "memberName": "Sir John Hayes",
-      "memberParty": "Con",
-      "title": "Broadband: Lincolnshire",
-      "date": "2026-06-09",
-      "dateAnswered": "2026-06-18",
-      "context": "Innovation and Technology, what steps her Department is taking to improve mobile connectivity in hard-to-reach rural communities in Lincolnshire.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8006"
-    },
-    {
       "id": "PQ:8351",
       "contentType": "question",
       "house": "Commons",
@@ -1061,6 +1048,19 @@
       "dateAnswered": "2026-06-16",
       "context": "What steps his Department is taking to prevent digital exclusion from increasing health inequalities in the context of the Health Bill.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8351"
+    },
+    {
+      "id": "PQ:8006",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DSIT",
+      "memberName": "Sir John Hayes",
+      "memberParty": "Con",
+      "title": "Broadband: Lincolnshire",
+      "date": "2026-06-09",
+      "dateAnswered": "2026-06-18",
+      "context": "Innovation and Technology, what steps her Department is taking to improve mobile connectivity in hard-to-reach rural communities in Lincolnshire.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8006"
     },
     {
       "id": "PQ:7891",
@@ -2414,7 +2414,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-18T20:21:55.241Z",
+  "billsCheckedAt": "2026-12-19T04:08:24.962Z",
   "sittingStatus": [
     {
       "house": "Commons",
