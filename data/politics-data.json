@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T09:57:33.438Z",
+  "generatedAt": "2026-12-20T16:57:32.766Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -40,6 +40,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52250"
     },
     {
+      "id": "PQ:902639",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Obese-Jecty",
+      "memberParty": "Con",
+      "title": "Telephone Systems",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what steps she has taken to help ensure the resilience of the telephone network.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902639"
+    },
+    {
+      "id": "PQ:51755",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, if she will set out the reasons for the time taken to commence section 70 of the Product Security and Telecommunications Infrastructure Act 2022.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755"
+    },
+    {
       "id": "PQ:51752",
       "contentType": "question",
       "house": "Commons",
@@ -77,32 +103,6 @@
       "dateAnswered": "2026-12-18",
       "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
-    },
-    {
-      "id": "PQ:902639",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Obese-Jecty",
-      "memberParty": "Con",
-      "title": "Telephone Systems",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, what steps she has taken to help ensure the resilience of the telephone network.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/902639"
-    },
-    {
-      "id": "PQ:51755",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, if she will set out the reasons for the time taken to commence section 70 of the Product Security and Telecommunications Infrastructure Act 2022.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755"
     },
     {
       "id": "PQ:51750",
@@ -2414,7 +2414,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-20T09:57:33.239Z",
+  "billsCheckedAt": "2026-12-20T16:57:32.567Z",
   "sittingStatus": [
     {
       "house": "Commons",
