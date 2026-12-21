@@ -402,4 +402,12 @@ const MANUAL_ENTRIES = [
     context: 'Ofcom published its statement on 15 December 2026, with a Direction granting Electronic Communications Code powers to EXA Infrastructure UK Ltd, following its 3 September 2026 proposal. Code powers let an operator build and maintain infrastructure on public streets without a specific street works licence and ask the Court to impose agreements for Code rights where it cannot agree them with a landowner or occupier.',
     url:     'https://www.ofcom.org.uk/siteassets/resources/documents/consultations/202920/direction-granting-code-powers-to-exa-infrastructure-uk-ltd.pdf',
   },
+  {
+    source:  'Ofcom',
+    type:    'Notice',
+    date:    '2026-12-14',
+    title:   '1.4 GHz Spectrum Auction: notice under regulation 4(3) and (4) of the Wireless Telegraphy (Licence Award) Regulations 2026',
+    context: 'Ofcom\'s notice sets the application window for the 1.4 GHz (1492–1517 MHz) auction at 10:00 to 16:00 UK time on 14 January 2027, with a deposit of £1,000,000 payable by 23:59 UK time that day. The Regulations came into force on 14 December 2026, and application forms were updated on 15 December 2026.',
+    url:     'https://www.ofcom.org.uk/siteassets/resources/documents/spectrum/1.4-ghz-auction/reg-43-and-44-notice-website-application-process.pdf',
+  },
 ];
