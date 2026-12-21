@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T04:19:28.663Z",
+  "generatedAt": "2026-12-21T17:39:29.025Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -12,6 +12,19 @@
       "date": "2026-12-16",
       "context": "I wish to inform the House of my decision under section 45 of the Enterprise Act 2002 concerning BT Group plc’s acquisition of TalkTalk Telecommunications Ltd and PlatformX…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS593"
+    },
+    {
+      "id": "PQ:52836",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Tom Hayes",
+      "memberParty": "Lab",
+      "title": "Armed Forces: Satellite Communications",
+      "date": "2026-12-14",
+      "dateAnswered": "2026-12-21",
+      "context": "Whether his Department has assessed the potential merits of the IRIS² programme providing an alternative to Starshield for UK military satellite communications.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52836"
     },
     {
       "id": "PQ:52252",
@@ -2414,7 +2427,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-21T04:19:28.502Z",
+  "billsCheckedAt": "2026-12-21T17:39:28.577Z",
   "sittingStatus": [
     {
       "house": "Commons",
