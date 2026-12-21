@@ -410,4 +410,20 @@ const MANUAL_ENTRIES = [
     context: 'Ofcom\'s notice sets the application window for the 1.4 GHz (1492–1517 MHz) auction at 10:00 to 16:00 UK time on 14 January 2027, with a deposit of £1,000,000 payable by 23:59 UK time that day. The Regulations came into force on 14 December 2026, and application forms were updated on 15 December 2026.',
     url:     'https://www.ofcom.org.uk/siteassets/resources/documents/spectrum/1.4-ghz-auction/reg-43-and-44-notice-website-application-process.pdf',
   },
+  {
+    source:  'Ofcom',
+    type:    'Notice',
+    date:    '2026-12-14',
+    title:   'BT\'s compliance assurances for certain migration to IP processes: December 2026 update',
+    context: 'BT confirmed in November 2026 that it had implemented the remaining improvements it committed to in Ofcom\'s assurances programme on protecting telecare customers during the move from analogue to digital landlines, including a point-of-order prompt for non-voluntary migrations, an Emergency Welfare restoration prompt and an updated Vulnerability Policy. Ofcom welcomed the improvements as strengthening protections for vulnerable customers.',
+    url:     'https://www.ofcom.org.uk/phones-and-broadband/vulnerable-customers/BT-compliance-assurances-for-certain-migration-to-IP-processes',
+  },
+  {
+    source:  'Ofcom',
+    type:    'Notice',
+    date:    '2026-12-16',
+    title:   'Open letter to communications providers from Dame Melanie Dawes: Ofcom\'s response to BT\'s acquisition of TalkTalk Group',
+    context: 'Responding to the Secretary of State clearing BT\'s acquisition of TalkTalk Group, Ofcom said it will hold BT and Openreach to their existing obligations, step up scrutiny of Openreach under its competition supervision programme, and monitor BT\'s new controls on altnets\' commercially sensitive information. It will also review competition in business markets where BT and PXC supply leased lines to other providers, engaging with industry from the new year.',
+    url:     'https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/public-correspondence/2026/open-letter-to-communications-providers-from-dame-melanie-dawes-ofcoms-response-to-bts-acquisition-of-talktalk-group-16-december-2026.pdf',
+  },
 ];
