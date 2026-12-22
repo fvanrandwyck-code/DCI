@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:58:45.818Z",
+  "generatedAt": "2026-12-22T11:03:56.706Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -14,17 +14,17 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS593"
     },
     {
-      "id": "PQ:52836",
+      "id": "PQ:52618",
       "contentType": "question",
       "house": "Commons",
-      "label": "MoD",
-      "memberName": "Tom Hayes",
-      "memberParty": "Lab",
-      "title": "Armed Forces: Satellite Communications",
+      "label": "DCMS",
+      "memberName": "Helen Maguire",
+      "memberParty": "LD",
+      "title": "5G: Standards",
       "date": "2026-12-14",
-      "dateAnswered": "2026-12-21",
-      "context": "Whether his Department has assessed the potential merits of the IRIS² programme providing an alternative to Starshield for UK military satellite communications.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52836"
+      "dateAnswered": "2026-12-22",
+      "context": "Culture, Media and Sport, what steps the Government is taking to address gaps in 5G mobile coverage across the UK, and what estimate it has made of the number of households and…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52618"
     },
     {
       "id": "PQ:52837",
@@ -38,6 +38,19 @@
       "dateAnswered": "2026-12-21",
       "context": "What discussions his Department has had with European counterparts on developing military satellite communications capabilities independent of the United States.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52837"
+    },
+    {
+      "id": "PQ:52836",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Tom Hayes",
+      "memberParty": "Lab",
+      "title": "Armed Forces: Satellite Communications",
+      "date": "2026-12-14",
+      "dateAnswered": "2026-12-21",
+      "context": "Whether his Department has assessed the potential merits of the IRIS² programme providing an alternative to Starshield for UK military satellite communications.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52836"
     },
     {
       "id": "PQ:52834",
@@ -454,19 +467,6 @@
       "dateAnswered": "2026-11-25",
       "context": "Whether the satellite connective technology that is set to be installed on Great Western Railways is the Formula-1 derived hybrid Wi-Fi system that was recently trialled in…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/44415"
-    },
-    {
-      "id": "PQ:HL5532",
-      "contentType": "question",
-      "house": "Lords",
-      "label": "DCMS",
-      "memberName": "Lord Elliott of Ballinamallard",
-      "memberParty": "UUP",
-      "title": "Telecommunications Cables: Atlantic Ocean",
-      "date": "2026-11-18",
-      "dateAnswered": "2026-12-14",
-      "context": "What role they play in the protection of telecommunications cables running across the Atlantic Ocean from the west coast of the Republic of Ireland.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-18/HL5532"
     },
     {
       "id": "WS:HCWS478",
@@ -2453,7 +2453,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-22T01:58:44.991Z",
+  "billsCheckedAt": "2026-12-22T11:03:56.448Z",
   "sittingStatus": [
     {
       "house": "Commons",
