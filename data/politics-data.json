@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:39:29.025Z",
+  "generatedAt": "2026-12-22T01:58:45.818Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -25,6 +25,32 @@
       "dateAnswered": "2026-12-21",
       "context": "Whether his Department has assessed the potential merits of the IRIS² programme providing an alternative to Starshield for UK military satellite communications.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52836"
+    },
+    {
+      "id": "PQ:52837",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Tom Hayes",
+      "memberParty": "Lab",
+      "title": "Armed Forces: Satellite Communications",
+      "date": "2026-12-14",
+      "dateAnswered": "2026-12-21",
+      "context": "What discussions his Department has had with European counterparts on developing military satellite communications capabilities independent of the United States.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52837"
+    },
+    {
+      "id": "PQ:52834",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Tom Hayes",
+      "memberParty": "Lab",
+      "title": "Armed Forces: Satellite Communications",
+      "date": "2026-12-14",
+      "dateAnswered": "2026-12-21",
+      "context": "What assessment his Department has made of the potential impact of the dependence of UK military satellite communications capabilities on US-based commercial providers on national…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52834"
     },
     {
       "id": "PQ:52252",
@@ -2427,7 +2453,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-21T17:39:28.577Z",
+  "billsCheckedAt": "2026-12-22T01:58:44.991Z",
   "sittingStatus": [
     {
       "house": "Commons",
