@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:13:12.874Z",
+  "generatedAt": "2026-12-23T11:14:25.496Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -14,17 +14,30 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS593"
     },
     {
-      "id": "PQ:52836",
+      "id": "PQ:53289",
       "contentType": "question",
       "house": "Commons",
-      "label": "MoD",
-      "memberName": "Tom Hayes",
-      "memberParty": "Lab",
-      "title": "Armed Forces: Satellite Communications",
+      "label": "DCMS",
+      "memberName": "Stuart Anderson",
+      "memberParty": "Con",
+      "title": "Business: Broadband",
+      "date": "2026-12-15",
+      "dateAnswered": "2026-12-22",
+      "context": "Culture, Media and Sport, what recent assessment she has made of the potential impact of poor connectivity on rural businesses.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53289"
+    },
+    {
+      "id": "PQ:52618",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Helen Maguire",
+      "memberParty": "LD",
+      "title": "5G: Standards",
       "date": "2026-12-14",
-      "dateAnswered": "2026-12-21",
-      "context": "Whether his Department has assessed the potential merits of the IRIS² programme providing an alternative to Starshield for UK military satellite communications.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52836"
+      "dateAnswered": "2026-12-22",
+      "context": "Culture, Media and Sport, what steps the Government is taking to address gaps in 5G mobile coverage across the UK, and what estimate it has made of the number of households and…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52618"
     },
     {
       "id": "PQ:52837",
@@ -40,6 +53,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52837"
     },
     {
+      "id": "PQ:52836",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Tom Hayes",
+      "memberParty": "Lab",
+      "title": "Armed Forces: Satellite Communications",
+      "date": "2026-12-14",
+      "dateAnswered": "2026-12-21",
+      "context": "Whether his Department has assessed the potential merits of the IRIS² programme providing an alternative to Starshield for UK military satellite communications.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52836"
+    },
+    {
       "id": "PQ:52834",
       "contentType": "question",
       "house": "Commons",
@@ -51,19 +77,6 @@
       "dateAnswered": "2026-12-21",
       "context": "What assessment his Department has made of the potential impact of the dependence of UK military satellite communications capabilities on US-based commercial providers on national…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52834"
-    },
-    {
-      "id": "PQ:52618",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Helen Maguire",
-      "memberParty": "LD",
-      "title": "5G: Standards",
-      "date": "2026-12-14",
-      "dateAnswered": "2026-12-22",
-      "context": "Culture, Media and Sport, what steps the Government is taking to address gaps in 5G mobile coverage across the UK, and what estimate it has made of the number of households and…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-14/52618"
     },
     {
       "id": "PQ:52252",
@@ -105,32 +118,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
     },
     {
-      "id": "PQ:51752",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
-    },
-    {
-      "id": "PQ:51751",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
-    },
-    {
       "id": "PQ:902639",
       "contentType": "question",
       "house": "Commons",
@@ -155,6 +142,32 @@
       "dateAnswered": "2026-12-17",
       "context": "Culture, Media and Sport, if she will set out the reasons for the time taken to commence section 70 of the Product Security and Telecommunications Infrastructure Act 2022.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755"
+    },
+    {
+      "id": "PQ:51752",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
+    },
+    {
+      "id": "PQ:51751",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
     },
     {
       "id": "PQ:51750",
@@ -2453,7 +2466,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-23T00:13:12.565Z",
+  "billsCheckedAt": "2026-12-23T11:14:23.272Z",
   "sittingStatus": [
     {
       "house": "Commons",
