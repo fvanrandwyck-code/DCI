@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:29:43.997Z",
+  "generatedAt": "2026-12-24T21:06:24.492Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -157,30 +157,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52250"
     },
     {
-      "id": "PQ:51752",
+      "id": "PQ:51690",
       "contentType": "question",
       "house": "Commons",
       "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
+      "memberName": "Ben Obese-Jecty",
+      "memberParty": "Con",
+      "title": "Voice over Internet Protocol",
       "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
-    },
-    {
-      "id": "PQ:51751",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
+      "dateAnswered": "2026-12-24",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact of retiring the (a) Public Switched Telephone Network and the (b) Integrated Services Digital…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51690"
     },
     {
       "id": "PQ:902639",
@@ -209,6 +196,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755"
     },
     {
+      "id": "PQ:51752",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
+    },
+    {
       "id": "PQ:51990",
       "contentType": "question",
       "house": "Commons",
@@ -220,6 +220,19 @@
       "dateAnswered": "2026-12-18",
       "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
+    },
+    {
+      "id": "PQ:51751",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
     },
     {
       "id": "PQ:51750",
@@ -376,6 +389,19 @@
       "dateAnswered": "2026-12-15",
       "context": "Commonwealth and Development Affairs, whether he discussed regulating EU roaming mobile charges as part of the EU reset deal.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49237"
+    },
+    {
+      "id": "PQ:48202",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Helen Morgan",
+      "memberParty": "LD",
+      "title": "5G: Standards",
+      "date": "2026-12-01",
+      "dateAnswered": "2026-12-24",
+      "context": "Culture, Media and Sport, what her Department's definition of a populated area is in relation to the Government's ambition for all populated areas to have access to higher quality…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-01/48202"
     },
     {
       "id": "PQ:46225",
@@ -2518,7 +2544,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-24T15:29:43.726Z",
+  "billsCheckedAt": "2026-12-24T21:06:21.176Z",
   "sittingStatus": [
     {
       "house": "Commons",
