@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:59:09.612Z",
+  "generatedAt": "2026-12-24T05:51:57.815Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -196,19 +196,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
     },
     {
-      "id": "PQ:51751",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
-    },
-    {
       "id": "PQ:51990",
       "contentType": "question",
       "house": "Commons",
@@ -220,6 +207,19 @@
       "dateAnswered": "2026-12-18",
       "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
+    },
+    {
+      "id": "PQ:51751",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
     },
     {
       "id": "PQ:51750",
@@ -1745,16 +1745,16 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-06-02/HLWS668"
     },
     {
-      "id": "WS:HCWS471",
+      "id": "WS:HLWS466",
       "contentType": "statement",
-      "house": "Commons and Lords",
+      "house": "Lords",
       "label": "DSIT",
-      "memberName": "Chris Bryant",
+      "memberName": "Baroness Jones of Whitchurch",
       "memberParty": "Lab",
       "title": "Digital Inclusion Action Plan – First Steps: An update on Government’s approach to Digital Inclusion",
       "date": "2025-02-26",
-      "context": "Today, the Government has laid before Parliament the Digital Inclusion Action Plan - First Steps, which includes a call for evidence on the government’s proposed focus areas.It is…",
-      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-02-26/HCWS471"
+      "context": "I am repeating the following Written Ministerial Statement made today in the other place by my Honourable Friend, the Minister of State for Data Protection and Telecoms, Chris…",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2025-02-26/HLWS466"
     }
   ],
   "debates": [
@@ -2518,7 +2518,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-23T23:59:09.093Z",
+  "billsCheckedAt": "2026-12-24T05:51:47.976Z",
   "sittingStatus": [
     {
       "house": "Commons",
