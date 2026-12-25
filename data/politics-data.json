@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:06:24.492Z",
+  "generatedAt": "2026-12-25T04:57:56.799Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -298,19 +298,6 @@
       "dateAnswered": "2026-12-16",
       "context": "Culture, Media and Sport, what steps she is taking with Ofcom and mobile network operators to ensure that rural communities retain reliable access to voice calls and emergency 999…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51393"
-    },
-    {
-      "id": "PQ:51168",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Chris Coghlan",
-      "memberParty": "LD",
-      "title": "Mobile Broadband: Standards",
-      "date": "2026-12-09",
-      "dateAnswered": "2026-12-15",
-      "context": "Culture, Media and Sport, whether she has made an assessment of the ability of Ofcom and private providers to address poor mobile connectivity issues during prolonged internet…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-09/51168"
     },
     {
       "id": "PQ:50694",
@@ -2544,19 +2531,8 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-24T21:06:21.176Z",
-  "sittingStatus": [
-    {
-      "house": "Commons",
-      "sitting": false,
-      "date": "2027-01-04"
-    },
-    {
-      "house": "Lords",
-      "sitting": false,
-      "date": "2027-01-04"
-    }
-  ],
+  "billsCheckedAt": "2026-12-25T04:57:56.116Z",
+  "sittingStatus": [],
   "committeeEvents": [
     {
       "id": "CHB:57685",
