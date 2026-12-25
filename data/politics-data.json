@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:57:56.799Z",
+  "generatedAt": "2026-12-25T15:30:47.613Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -209,19 +209,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
     },
     {
-      "id": "PQ:51990",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Freddie van Mierlo",
-      "memberParty": "LD",
-      "title": "Telecommunications Cables: Oxfordshire",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-18",
-      "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
-    },
-    {
       "id": "PQ:51751",
       "contentType": "question",
       "house": "Commons",
@@ -233,6 +220,19 @@
       "dateAnswered": "2026-12-17",
       "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
+    },
+    {
+      "id": "PQ:51990",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Freddie van Mierlo",
+      "memberParty": "LD",
+      "title": "Telecommunications Cables: Oxfordshire",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-18",
+      "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
     },
     {
       "id": "PQ:51750",
@@ -2531,8 +2531,19 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-25T04:57:56.116Z",
-  "sittingStatus": [],
+  "billsCheckedAt": "2026-12-25T15:30:47.255Z",
+  "sittingStatus": [
+    {
+      "house": "Commons",
+      "sitting": false,
+      "date": "2027-01-04"
+    },
+    {
+      "house": "Lords",
+      "sitting": false,
+      "date": "2027-01-04"
+    }
+  ],
   "committeeEvents": [
     {
       "id": "CHB:57685",
