@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T15:30:47.613Z",
+  "generatedAt": "2026-12-25T21:09:43.842Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -157,6 +157,32 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52250"
     },
     {
+      "id": "PQ:51752",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
+    },
+    {
+      "id": "PQ:51751",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
+    },
+    {
       "id": "PQ:51690",
       "contentType": "question",
       "house": "Commons",
@@ -194,32 +220,6 @@
       "dateAnswered": "2026-12-17",
       "context": "Culture, Media and Sport, if she will set out the reasons for the time taken to commence section 70 of the Product Security and Telecommunications Infrastructure Act 2022.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755"
-    },
-    {
-      "id": "PQ:51752",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
-    },
-    {
-      "id": "PQ:51751",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
     },
     {
       "id": "PQ:51990",
@@ -2531,7 +2531,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-25T15:30:47.255Z",
+  "billsCheckedAt": "2026-12-25T21:09:43.598Z",
   "sittingStatus": [
     {
       "house": "Commons",
