@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:09:43.842Z",
+  "generatedAt": "2026-12-26T04:52:05.607Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -12,6 +12,19 @@
       "date": "2026-12-16",
       "context": "I wish to inform the House of my decision under section 45 of the Enterprise Act 2002 concerning BT Group plc’s acquisition of TalkTalk Telecommunications Ltd and PlatformX…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS593"
+    },
+    {
+      "id": "PQ:52950",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Alex Mayer",
+      "memberParty": "Lab",
+      "title": "Mobile Market Review",
+      "date": "2026-12-15",
+      "dateAnswered": "2026-12-23",
+      "context": "Culture, Media and Sport, when her Department plans to publish the findings and next steps from the Mobile Market Review.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52950"
     },
     {
       "id": "PQ:52961",
@@ -40,19 +53,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52960"
     },
     {
-      "id": "PQ:53284",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "MoD",
-      "memberName": "Ben Obese-Jecty",
-      "memberParty": "Con",
-      "title": "Defence: Satellites",
-      "date": "2026-12-15",
-      "dateAnswered": "2026-12-23",
-      "context": "What assessment he has made of the level of the threat posed to the UK satellite network from co-orbital systems.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53284"
-    },
-    {
       "id": "PQ:53289",
       "contentType": "question",
       "house": "Commons",
@@ -66,17 +66,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53289"
     },
     {
-      "id": "PQ:52950",
+      "id": "PQ:53284",
       "contentType": "question",
       "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Alex Mayer",
-      "memberParty": "Lab",
-      "title": "Mobile Market Review",
+      "label": "MoD",
+      "memberName": "Ben Obese-Jecty",
+      "memberParty": "Con",
+      "title": "Defence: Satellites",
       "date": "2026-12-15",
       "dateAnswered": "2026-12-23",
-      "context": "Culture, Media and Sport, when her Department plans to publish the findings and next steps from the Mobile Market Review.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52950"
+      "context": "What assessment he has made of the level of the threat posed to the UK satellite network from co-orbital systems.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53284"
     },
     {
       "id": "PQ:52618",
@@ -157,32 +157,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52250"
     },
     {
-      "id": "PQ:51752",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
-    },
-    {
-      "id": "PQ:51751",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
-    },
-    {
       "id": "PQ:51690",
       "contentType": "question",
       "house": "Commons",
@@ -194,6 +168,19 @@
       "dateAnswered": "2026-12-24",
       "context": "Culture, Media and Sport, what assessment she has made of the potential impact of retiring the (a) Public Switched Telephone Network and the (b) Integrated Services Digital…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51690"
+    },
+    {
+      "id": "PQ:51990",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Freddie van Mierlo",
+      "memberParty": "LD",
+      "title": "Telecommunications Cables: Oxfordshire",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-18",
+      "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
     },
     {
       "id": "PQ:902639",
@@ -222,17 +209,30 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755"
     },
     {
-      "id": "PQ:51990",
+      "id": "PQ:51752",
       "contentType": "question",
       "house": "Commons",
       "label": "DCMS",
-      "memberName": "Freddie van Mierlo",
-      "memberParty": "LD",
-      "title": "Telecommunications Cables: Oxfordshire",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
       "date": "2026-12-10",
-      "dateAnswered": "2026-12-18",
-      "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
+    },
+    {
+      "id": "PQ:51751",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
     },
     {
       "id": "PQ:51750",
@@ -2531,7 +2531,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-25T21:09:43.598Z",
+  "billsCheckedAt": "2026-12-26T04:52:05.434Z",
   "sittingStatus": [
     {
       "house": "Commons",
