@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T14:44:40.501Z",
+  "generatedAt": "2026-12-26T19:58:25.203Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -12,19 +12,6 @@
       "date": "2026-12-16",
       "context": "I wish to inform the House of my decision under section 45 of the Enterprise Act 2002 concerning BT Group plc’s acquisition of TalkTalk Telecommunications Ltd and PlatformX…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS593"
-    },
-    {
-      "id": "PQ:52950",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Alex Mayer",
-      "memberParty": "Lab",
-      "title": "Mobile Market Review",
-      "date": "2026-12-15",
-      "dateAnswered": "2026-12-23",
-      "context": "Culture, Media and Sport, when her Department plans to publish the findings and next steps from the Mobile Market Review.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52950"
     },
     {
       "id": "PQ:52961",
@@ -53,6 +40,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52960"
     },
     {
+      "id": "PQ:53284",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Ben Obese-Jecty",
+      "memberParty": "Con",
+      "title": "Defence: Satellites",
+      "date": "2026-12-15",
+      "dateAnswered": "2026-12-23",
+      "context": "What assessment he has made of the level of the threat posed to the UK satellite network from co-orbital systems.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53284"
+    },
+    {
       "id": "PQ:53289",
       "contentType": "question",
       "house": "Commons",
@@ -66,17 +66,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53289"
     },
     {
-      "id": "PQ:53284",
+      "id": "PQ:52950",
       "contentType": "question",
       "house": "Commons",
-      "label": "MoD",
-      "memberName": "Ben Obese-Jecty",
-      "memberParty": "Con",
-      "title": "Defence: Satellites",
+      "label": "DCMS",
+      "memberName": "Alex Mayer",
+      "memberParty": "Lab",
+      "title": "Mobile Market Review",
       "date": "2026-12-15",
       "dateAnswered": "2026-12-23",
-      "context": "What assessment he has made of the level of the threat posed to the UK satellite network from co-orbital systems.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53284"
+      "context": "Culture, Media and Sport, when her Department plans to publish the findings and next steps from the Mobile Market Review.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52950"
     },
     {
       "id": "PQ:52618",
@@ -170,19 +170,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51690"
     },
     {
-      "id": "PQ:51990",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Freddie van Mierlo",
-      "memberParty": "LD",
-      "title": "Telecommunications Cables: Oxfordshire",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-18",
-      "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
-    },
-    {
       "id": "PQ:902639",
       "contentType": "question",
       "house": "Commons",
@@ -220,6 +207,19 @@
       "dateAnswered": "2026-12-17",
       "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
+    },
+    {
+      "id": "PQ:51990",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Freddie van Mierlo",
+      "memberParty": "LD",
+      "title": "Telecommunications Cables: Oxfordshire",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-18",
+      "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
     },
     {
       "id": "PQ:51751",
@@ -352,19 +352,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-07/50358"
     },
     {
-      "id": "PQ:49237",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "FCDO",
-      "memberName": "Dr Scott Arthur",
-      "memberParty": "Lab",
-      "title": "Mobile Phones: Fees and Charges",
-      "date": "2026-12-03",
-      "dateAnswered": "2026-12-15",
-      "context": "Commonwealth and Development Affairs, whether he discussed regulating EU roaming mobile charges as part of the EU reset deal.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49237"
-    },
-    {
       "id": "PQ:49255",
       "contentType": "question",
       "house": "Commons",
@@ -376,6 +363,19 @@
       "dateAnswered": "2026-12-14",
       "context": "Culture, Media and Sport, what assessment she has made of the adequacy of the resilience of UK telecommunications infrastructure to prolonged power outages.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49255"
+    },
+    {
+      "id": "PQ:49237",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "FCDO",
+      "memberName": "Dr Scott Arthur",
+      "memberParty": "Lab",
+      "title": "Mobile Phones: Fees and Charges",
+      "date": "2026-12-03",
+      "dateAnswered": "2026-12-15",
+      "context": "Commonwealth and Development Affairs, whether he discussed regulating EU roaming mobile charges as part of the EU reset deal.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49237"
     },
     {
       "id": "PQ:48202",
@@ -624,19 +624,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-10/41878"
     },
     {
-      "id": "PQ:39775",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Greg Smith",
-      "memberParty": "Con",
-      "title": "Digital Broadcasting: Radio",
-      "date": "2026-11-02",
-      "dateAnswered": "2026-11-06",
-      "context": "Culture, Media and Sport, what assessment she has made of the potential impact digital terrestrial television switch off in 2034 on terrestrial broadcast radio services in areas…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/39775"
-    },
-    {
       "id": "PQ:HL4778",
       "contentType": "question",
       "house": "Lords",
@@ -648,6 +635,19 @@
       "dateAnswered": "2026-11-10",
       "context": "In light of their decision to support a hybrid connectivity project in Papa Stour, Shetland, announced on 27 November 2024, what plans they have, if any, to support further hybrid…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/HL4778"
+    },
+    {
+      "id": "PQ:39775",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Greg Smith",
+      "memberParty": "Con",
+      "title": "Digital Broadcasting: Radio",
+      "date": "2026-11-02",
+      "dateAnswered": "2026-11-06",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential impact digital terrestrial television switch off in 2034 on terrestrial broadcast radio services in areas…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-02/39775"
     },
     {
       "id": "PQ:38784",
@@ -714,32 +714,6 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS358"
     },
     {
-      "id": "PQ:32129",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Cabinet Office",
-      "memberName": "Helen Morgan",
-      "memberParty": "LD",
-      "title": "Emergencies: Mobile Phones",
-      "date": "2026-10-09",
-      "dateAnswered": "2026-11-12",
-      "context": "Pursuant to the Answer of 30 September 2026 to Question 22121, how people in mobile signal blackspots would receive emergency alerts through other mechanisms such as \"text or…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32129"
-    },
-    {
-      "id": "PQ:31197",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sarah Champion",
-      "memberParty": "Lab",
-      "title": "Digital Broadcasting: Radio",
-      "date": "2026-10-09",
-      "dateAnswered": "2026-10-19",
-      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact of the closure of Digital Terrestrial Television services on the transmission costs of…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31197"
-    },
-    {
       "id": "PQ:31421",
       "contentType": "question",
       "house": "Commons",
@@ -779,6 +753,45 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32061"
     },
     {
+      "id": "PQ:32129",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Cabinet Office",
+      "memberName": "Helen Morgan",
+      "memberParty": "LD",
+      "title": "Emergencies: Mobile Phones",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-11-12",
+      "context": "Pursuant to the Answer of 30 September 2026 to Question 22121, how people in mobile signal blackspots would receive emergency alerts through other mechanisms such as \"text or…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32129"
+    },
+    {
+      "id": "PQ:31197",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sarah Champion",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Radio",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-10-19",
+      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact of the closure of Digital Terrestrial Television services on the transmission costs of…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31197"
+    },
+    {
+      "id": "PQ:29533",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "James Wild",
+      "memberParty": "Con",
+      "title": "Mobile Broadband: Rural Areas",
+      "date": "2026-09-14",
+      "dateAnswered": "2026-10-15",
+      "context": "Culture, Media and Sport, what assessment she has made of the potential effectiveness of the commercial rollout in filling remaining coverage gaps once the Shared Rural Network…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29533"
+    },
+    {
       "id": "PQ:29527",
       "contentType": "question",
       "house": "Commons",
@@ -816,19 +829,6 @@
       "dateAnswered": "2026-10-15",
       "context": "Culture, Media and Sport, what conditions must be met before a Digital Terrestrial Television switch-off in 2034 can proceed.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29525"
-    },
-    {
-      "id": "PQ:29533",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "James Wild",
-      "memberParty": "Con",
-      "title": "Mobile Broadband: Rural Areas",
-      "date": "2026-09-14",
-      "dateAnswered": "2026-10-15",
-      "context": "Culture, Media and Sport, what assessment she has made of the potential effectiveness of the commercial rollout in filling remaining coverage gaps once the Shared Rural Network…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-14/29533"
     },
     {
       "id": "PQ:28544",
@@ -896,58 +896,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26963"
     },
     {
-      "id": "PQ:22640",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Business, Innovation, Science and Trade ",
-      "memberName": "Mr Andrew Snowden",
-      "memberParty": "Con",
-      "title": "Satellite Communications: Finance",
-      "date": "2026-08-28",
-      "dateAnswered": "2026-09-08",
-      "context": "Innovation, Science and Trade, with reference to his Department's press notice entitled UK invests in homegrown space tech to boost national resilience, published on 20 July 2026,…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22640"
-    },
-    {
-      "id": "PQ:25865",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "James McMurdock",
-      "memberParty": "Ind",
-      "title": "Mobile Phones",
-      "date": "2026-08-28",
-      "dateAnswered": "2026-09-11",
-      "context": "Culture, Media and Sport, what steps she is taking to address persistent mobile signal blackspots.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/25865"
-    },
-    {
-      "id": "PQ:25864",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "James McMurdock",
-      "memberParty": "Ind",
-      "title": "Mobile Phones: Rural Areas",
-      "date": "2026-08-28",
-      "dateAnswered": "2026-09-11",
-      "context": "Culture, Media and Sport, what assessment she has made of the adequacy of mobile phone coverage in rural villages.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/25864"
-    },
-    {
-      "id": "PQ:22641",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Department for Business, Innovation, Science and Trade ",
-      "memberName": "Mr Andrew Snowden",
-      "memberParty": "Con",
-      "title": "Satellite Communications: Cost Effectiveness",
-      "date": "2026-08-28",
-      "dateAnswered": "2026-09-08",
-      "context": "Innovation, Science and Trade, what assessment he has made of the value for money of the C-LEO Programme.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22641"
-    },
-    {
       "id": "PQ:24390",
       "contentType": "question",
       "house": "Commons",
@@ -1013,6 +961,58 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/24388"
     },
     {
+      "id": "PQ:22640",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Business, Innovation, Science and Trade ",
+      "memberName": "Mr Andrew Snowden",
+      "memberParty": "Con",
+      "title": "Satellite Communications: Finance",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Innovation, Science and Trade, with reference to his Department's press notice entitled UK invests in homegrown space tech to boost national resilience, published on 20 July 2026,…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22640"
+    },
+    {
+      "id": "PQ:25865",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "James McMurdock",
+      "memberParty": "Ind",
+      "title": "Mobile Phones",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-11",
+      "context": "Culture, Media and Sport, what steps she is taking to address persistent mobile signal blackspots.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/25865"
+    },
+    {
+      "id": "PQ:25864",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "James McMurdock",
+      "memberParty": "Ind",
+      "title": "Mobile Phones: Rural Areas",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-11",
+      "context": "Culture, Media and Sport, what assessment she has made of the adequacy of mobile phone coverage in rural villages.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/25864"
+    },
+    {
+      "id": "PQ:22641",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Department for Business, Innovation, Science and Trade ",
+      "memberName": "Mr Andrew Snowden",
+      "memberParty": "Con",
+      "title": "Satellite Communications: Cost Effectiveness",
+      "date": "2026-08-28",
+      "dateAnswered": "2026-09-08",
+      "context": "Innovation, Science and Trade, what assessment he has made of the value for money of the C-LEO Programme.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22641"
+    },
+    {
       "id": "PQ:901169",
       "contentType": "question",
       "house": "Commons",
@@ -1063,19 +1063,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-14/18587"
     },
     {
-      "id": "PQ:17696",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Dan Norris",
-      "memberParty": "Ind",
-      "title": "Great Western Railway: Mobile Phones",
-      "date": "2026-07-10",
-      "dateAnswered": "2026-08-04",
-      "context": "What assessment she has made of the adequacy of mobile signal coverage on GWR trains.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17696"
-    },
-    {
       "id": "PQ:17697",
       "contentType": "question",
       "house": "Commons",
@@ -1087,6 +1074,19 @@
       "dateAnswered": "2026-07-20",
       "context": "Innovation and Technology, what assessment she has made of trends in the level of digital exclusion among older people.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17697"
+    },
+    {
+      "id": "PQ:17696",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Dan Norris",
+      "memberParty": "Ind",
+      "title": "Great Western Railway: Mobile Phones",
+      "date": "2026-07-10",
+      "dateAnswered": "2026-08-04",
+      "context": "What assessment she has made of the adequacy of mobile signal coverage on GWR trains.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-07-10/17696"
     },
     {
       "id": "PQ:16230",
@@ -1154,19 +1154,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-25/13125"
     },
     {
-      "id": "PQ:8006",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DSIT",
-      "memberName": "Sir John Hayes",
-      "memberParty": "Con",
-      "title": "Broadband: Lincolnshire",
-      "date": "2026-06-09",
-      "dateAnswered": "2026-06-18",
-      "context": "Innovation and Technology, what steps her Department is taking to improve mobile connectivity in hard-to-reach rural communities in Lincolnshire.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8006"
-    },
-    {
       "id": "PQ:8351",
       "contentType": "question",
       "house": "Commons",
@@ -1178,6 +1165,19 @@
       "dateAnswered": "2026-06-16",
       "context": "What steps his Department is taking to prevent digital exclusion from increasing health inequalities in the context of the Health Bill.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8351"
+    },
+    {
+      "id": "PQ:8006",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DSIT",
+      "memberName": "Sir John Hayes",
+      "memberParty": "Con",
+      "title": "Broadband: Lincolnshire",
+      "date": "2026-06-09",
+      "dateAnswered": "2026-06-18",
+      "context": "Innovation and Technology, what steps her Department is taking to improve mobile connectivity in hard-to-reach rural communities in Lincolnshire.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8006"
     },
     {
       "id": "PQ:7891",
@@ -1398,6 +1398,45 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-26/124175"
     },
     {
+      "id": "PQ:123881",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Martin Wrigley",
+      "memberParty": "LD",
+      "title": "Railways: South West",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-13",
+      "context": "What assessment her Department made of the potential impact of onboard connectivity and mobile signal coverage on productivity and passenger experience on long-distance rail…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123881"
+    },
+    {
+      "id": "PQ:123880",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Martin Wrigley",
+      "memberParty": "LD",
+      "title": "Great Western Railway: WiFi",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-13",
+      "context": "Whether her Department plans to support the rollout of enhanced onboard Wi-Fi services across Great Western Railway routes.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123880"
+    },
+    {
+      "id": "PQ:123879",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DfT",
+      "memberName": "Martin Wrigley",
+      "memberParty": "LD",
+      "title": "Great Western Railway: South Wales and South West",
+      "date": "2026-03-25",
+      "dateAnswered": "2026-04-13",
+      "context": "What assessment her Department has made of the effectiveness of the pilot of enhanced onboard Wi-Fi services on Great Western Railway routes in the South West and South Wales.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123879"
+    },
+    {
       "id": "PQ:123658",
       "contentType": "question",
       "house": "Commons",
@@ -1461,45 +1500,6 @@
       "dateAnswered": "2026-04-14",
       "context": "Media and Sport, what assessment she has made of the potential impact on household costs of a transition from digital terrestrial television to IPTV, in the context of the…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123659"
-    },
-    {
-      "id": "PQ:123881",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Martin Wrigley",
-      "memberParty": "LD",
-      "title": "Railways: South West",
-      "date": "2026-03-25",
-      "dateAnswered": "2026-04-13",
-      "context": "What assessment her Department made of the potential impact of onboard connectivity and mobile signal coverage on productivity and passenger experience on long-distance rail…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123881"
-    },
-    {
-      "id": "PQ:123880",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Martin Wrigley",
-      "memberParty": "LD",
-      "title": "Great Western Railway: WiFi",
-      "date": "2026-03-25",
-      "dateAnswered": "2026-04-13",
-      "context": "Whether her Department plans to support the rollout of enhanced onboard Wi-Fi services across Great Western Railway routes.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123880"
-    },
-    {
-      "id": "PQ:123879",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DfT",
-      "memberName": "Martin Wrigley",
-      "memberParty": "LD",
-      "title": "Great Western Railway: South Wales and South West",
-      "date": "2026-03-25",
-      "dateAnswered": "2026-04-13",
-      "context": "What assessment her Department has made of the effectiveness of the pilot of enhanced onboard Wi-Fi services on Great Western Railway routes in the South West and South Wales.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-25/123879"
     },
     {
       "id": "WS:HCWS1437",
@@ -1566,19 +1566,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-12/120363"
     },
     {
-      "id": "PQ:119714",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Jayne Kirkham",
-      "memberParty": "Lab",
-      "title": "Digital Broadcasting: Television",
-      "date": "2026-03-10",
-      "dateAnswered": "2026-03-16",
-      "context": "Media and Sport, whether any decision-making process regarding switching off the UK's digital terrestrial television will take into account the impact on rural areas with poor…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-10/119714"
-    },
-    {
       "id": "PQ:119534",
       "contentType": "question",
       "house": "Commons",
@@ -1590,6 +1577,19 @@
       "dateAnswered": "2026-03-17",
       "context": "Innovation and Technology, what steps her Department is taking to improve the quality of 5G available on rail networks.",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-10/119534"
+    },
+    {
+      "id": "PQ:119714",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Jayne Kirkham",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Television",
+      "date": "2026-03-10",
+      "dateAnswered": "2026-03-16",
+      "context": "Media and Sport, whether any decision-making process regarding switching off the UK's digital terrestrial television will take into account the impact on rural areas with poor…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-03-10/119714"
     },
     {
       "id": "PQ:114559",
@@ -2531,7 +2531,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-26T14:44:40.254Z",
+  "billsCheckedAt": "2026-12-26T19:58:23.477Z",
   "sittingStatus": [
     {
       "house": "Commons",
