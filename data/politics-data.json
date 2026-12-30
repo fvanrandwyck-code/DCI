@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:02:55.029Z",
+  "generatedAt": "2026-12-30T05:15:59.845Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -157,32 +157,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52250"
     },
     {
-      "id": "PQ:51752",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
-    },
-    {
-      "id": "PQ:51751",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Ben Lake",
-      "memberParty": "PC",
-      "title": "Telecommunications: Infrastructure",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-17",
-      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
-    },
-    {
       "id": "PQ:51690",
       "contentType": "question",
       "house": "Commons",
@@ -222,6 +196,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51755"
     },
     {
+      "id": "PQ:51752",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, whether she plans to review the effectiveness of the changes made to the Electronic Communications Code by the Digital Economy Act 2017, including their…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51752"
+    },
+    {
       "id": "PQ:51990",
       "contentType": "question",
       "house": "Commons",
@@ -233,6 +220,19 @@
       "dateAnswered": "2026-12-18",
       "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
+    },
+    {
+      "id": "PQ:51751",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Ben Lake",
+      "memberParty": "PC",
+      "title": "Telecommunications: Infrastructure",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-17",
+      "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
     },
     {
       "id": "PQ:51750",
@@ -2531,7 +2531,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-29T22:02:54.831Z",
+  "billsCheckedAt": "2026-12-30T05:15:59.613Z",
   "sittingStatus": [
     {
       "house": "Commons",
