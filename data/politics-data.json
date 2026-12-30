@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:50:32.231Z",
+  "generatedAt": "2026-12-30T21:52:08.002Z",
   "items": [
     {
       "id": "WS:HCWS593",
@@ -12,19 +12,6 @@
       "date": "2026-12-16",
       "context": "I wish to inform the House of my decision under section 45 of the Enterprise Act 2002 concerning BT Group plc’s acquisition of TalkTalk Telecommunications Ltd and PlatformX…",
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-16/HCWS593"
-    },
-    {
-      "id": "PQ:52950",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Alex Mayer",
-      "memberParty": "Lab",
-      "title": "Mobile Market Review",
-      "date": "2026-12-15",
-      "dateAnswered": "2026-12-23",
-      "context": "Culture, Media and Sport, when her Department plans to publish the findings and next steps from the Mobile Market Review.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52950"
     },
     {
       "id": "PQ:52961",
@@ -53,6 +40,19 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52960"
     },
     {
+      "id": "PQ:53284",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "MoD",
+      "memberName": "Ben Obese-Jecty",
+      "memberParty": "Con",
+      "title": "Defence: Satellites",
+      "date": "2026-12-15",
+      "dateAnswered": "2026-12-23",
+      "context": "What assessment he has made of the level of the threat posed to the UK satellite network from co-orbital systems.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53284"
+    },
+    {
       "id": "PQ:53289",
       "contentType": "question",
       "house": "Commons",
@@ -66,17 +66,17 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53289"
     },
     {
-      "id": "PQ:53284",
+      "id": "PQ:52950",
       "contentType": "question",
       "house": "Commons",
-      "label": "MoD",
-      "memberName": "Ben Obese-Jecty",
-      "memberParty": "Con",
-      "title": "Defence: Satellites",
+      "label": "DCMS",
+      "memberName": "Alex Mayer",
+      "memberParty": "Lab",
+      "title": "Mobile Market Review",
       "date": "2026-12-15",
       "dateAnswered": "2026-12-23",
-      "context": "What assessment he has made of the level of the threat posed to the UK satellite network from co-orbital systems.",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53284"
+      "context": "Culture, Media and Sport, when her Department plans to publish the findings and next steps from the Mobile Market Review.",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/52950"
     },
     {
       "id": "PQ:52618",
@@ -170,19 +170,6 @@
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51690"
     },
     {
-      "id": "PQ:51990",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Freddie van Mierlo",
-      "memberParty": "LD",
-      "title": "Telecommunications Cables: Oxfordshire",
-      "date": "2026-12-10",
-      "dateAnswered": "2026-12-18",
-      "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
-    },
-    {
       "id": "PQ:902639",
       "contentType": "question",
       "house": "Commons",
@@ -233,6 +220,19 @@
       "dateAnswered": "2026-12-17",
       "context": "Culture, Media and Sport, what assessment she has made of the impact of the valuation provisions in paragraph 24 of the Electronic Communications Code on (a) the income of farmers…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51751"
+    },
+    {
+      "id": "PQ:51990",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Freddie van Mierlo",
+      "memberParty": "LD",
+      "title": "Telecommunications Cables: Oxfordshire",
+      "date": "2026-12-10",
+      "dateAnswered": "2026-12-18",
+      "context": "Culture, Media and Sport, how many premises in Oxfordshire remain connected to the public switched telephone network via copper telephone lines and have not been upgraded as part…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-10/51990"
     },
     {
       "id": "PQ:51750",
@@ -714,32 +714,6 @@
       "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-10-12/HCWS358"
     },
     {
-      "id": "PQ:32129",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "Cabinet Office",
-      "memberName": "Helen Morgan",
-      "memberParty": "LD",
-      "title": "Emergencies: Mobile Phones",
-      "date": "2026-10-09",
-      "dateAnswered": "2026-11-12",
-      "context": "Pursuant to the Answer of 30 September 2026 to Question 22121, how people in mobile signal blackspots would receive emergency alerts through other mechanisms such as \"text or…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32129"
-    },
-    {
-      "id": "PQ:31197",
-      "contentType": "question",
-      "house": "Commons",
-      "label": "DCMS",
-      "memberName": "Sarah Champion",
-      "memberParty": "Lab",
-      "title": "Digital Broadcasting: Radio",
-      "date": "2026-10-09",
-      "dateAnswered": "2026-10-19",
-      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact of the closure of Digital Terrestrial Television services on the transmission costs of…",
-      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31197"
-    },
-    {
       "id": "PQ:31421",
       "contentType": "question",
       "house": "Commons",
@@ -777,6 +751,32 @@
       "dateAnswered": "2026-10-19",
       "context": "Culture, Media and Sport, what assessment she has made of the potential impact of renters being excluded from proposed measures to facilitate access to full fibre broadband on the…",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32061"
+    },
+    {
+      "id": "PQ:32129",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "Cabinet Office",
+      "memberName": "Helen Morgan",
+      "memberParty": "LD",
+      "title": "Emergencies: Mobile Phones",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-11-12",
+      "context": "Pursuant to the Answer of 30 September 2026 to Question 22121, how people in mobile signal blackspots would receive emergency alerts through other mechanisms such as \"text or…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/32129"
+    },
+    {
+      "id": "PQ:31197",
+      "contentType": "question",
+      "house": "Commons",
+      "label": "DCMS",
+      "memberName": "Sarah Champion",
+      "memberParty": "Lab",
+      "title": "Digital Broadcasting: Radio",
+      "date": "2026-10-09",
+      "dateAnswered": "2026-10-19",
+      "context": "Culture, Media and Sport, what assessment her Department has made of the potential impact of the closure of Digital Terrestrial Television services on the transmission costs of…",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-10-09/31197"
     },
     {
       "id": "PQ:29527",
@@ -2531,7 +2531,7 @@
       "url": "https://bills.parliament.uk/bills/3800"
     }
   ],
-  "billsCheckedAt": "2026-12-30T15:50:32.028Z",
+  "billsCheckedAt": "2026-12-30T21:52:07.809Z",
   "sittingStatus": [
     {
       "house": "Commons",
